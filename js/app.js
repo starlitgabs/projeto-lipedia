@@ -162,6 +162,10 @@ async function bootstrap() {
       renderTimeline();
       return;
     }
+    if (reason === 'drawer-kpi-toggle') {
+      renderDrawer();
+      return;
+    }
     if (reason === 'lang' || reason === 'data-loaded') {
       applyStaticI18n();
     }

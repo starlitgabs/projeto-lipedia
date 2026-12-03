@@ -38,6 +38,7 @@ projeto-lipedia/
 │   ├── components.css          # Estilos visuais dos componentes (cards, chips, slider duplo, tooltip, abas, publicações, modal, toast)
 │   ├── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
 │   ├── groups.css              # Botões e cards detalhados de subgrupos (Grupo Serra Geral / Grupo Etendeka)
+│   ├── drawer-kpis.css         # Estilos da seção recolhível de KPIs (métricas principais) no drawer
 │   └── mobile.css              # Layout responsivo mobile (<= 900px / <= 440px): HUD 1 linha, popovers e bottom-sheet 3 níveis
 │
 ├── js/
@@ -48,6 +49,7 @@ projeto-lipedia/
 │   ├── controls.js             # HUD superior, busca global, sidebar esquerda, legenda interativa, timeline e controles mobile
 │   ├── drawer.js               # Painel lateral direito: KPIs, abas (Características, Trabalhos, Comparar & Dados), APA/BibTeX e exportação
 │   ├── drawer-groups.js        # Renderizador dos botões e dados individuais dos grupos da província (Serra Geral / Etendeka)
+│   ├── drawer-kpis.js          # Seção recolhível de KPIs (área, idade, volume, espessura) com resumo compacto
 │   └── mobile-sheet.js         # Controlador do bottom-sheet mobile: gestos verticais e níveis peek / half / full
 │
 ├── data/
@@ -164,7 +166,8 @@ Ordem de carregamento em `index.html`:
 3. `css/components.css` — aparência granular de botões, cards, badges, sliders, tooltips, abas, tabelas e modal.
 4. `css/notice.css` — estilos específicos do modal de aviso inicial de projeto em andamento (`#wip-modal`).
 5. `css/groups.css` — estilos dos botões e painel de dados dos grupos da província (`Grupo Serra Geral` / `Grupo Etendeka`).
-6. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
+6. `css/drawer-kpis.css` — estilos do botão e resumo compacto da seção recolhível de KPIs no drawer.
+7. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
 
 ---
 

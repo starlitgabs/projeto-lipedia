@@ -40,6 +40,7 @@ const state = {
   pubSearchQuery: '',
 
   explorerOpen: window.innerWidth > 900,
+  kpiCollapsed: false,
   drawerSnap: 'half', // 'peek' | 'half' | 'full' (mobile <= 900px)
   mobileTimelineOpen: false,
   mobileSearchOpen: false,

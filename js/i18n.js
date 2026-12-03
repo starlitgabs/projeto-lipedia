@@ -107,6 +107,9 @@ export const STRINGS = {
     kpiAge: 'Idade Principal',
     kpiThickness: 'Espessura Máx.',
     kpiDuration: 'Pulso',
+    kpiSectionTitle: 'Métricas principais',
+    kpiCollapse: 'Recolher',
+    kpiExpand: 'Expandir',
 
     tabOverview: 'Características',
     tabPublications: 'Trabalhos',
@@ -265,6 +268,9 @@ export const STRINGS = {
     kpiAge: 'Peak Age',
     kpiThickness: 'Max Thickness',
     kpiDuration: 'Pulse',
+    kpiSectionTitle: 'Key metrics',
+    kpiCollapse: 'Collapse',
+    kpiExpand: 'Expand',
 
     tabOverview: 'Characteristics',
     tabPublications: 'Studies',

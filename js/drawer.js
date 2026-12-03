@@ -12,16 +12,9 @@ import {
 } from './i18n.js';
 import { getState, setState } from './state.js';
 import { renderGroupsSection } from './drawer-groups.js';
+import { renderKpiSection, escapeHtml } from './drawer-kpis.js';
 
 let callbacks = {};
-
-function escapeHtml(str) {
-  return String(str ?? '')
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;');
-}
 
 function formatApa(pub) {
   const authors = pub.authors.join(', ');
@@ -332,11 +325,17 @@ export function renderDrawer() {
   if (!selectedProvinceId) {
     shell.classList.remove('drawer-open');
     drawer.setAttribute('aria-hidden', 'true');
+    delete content.dataset.renderKey;
     return;
   }
 
   const prov = state.provincesById.get(selectedProvinceId);
   if (!prov) return;
+
+  const renderKey = `${selectedProvinceId}:${activeTab}`;
+  const preserveScroll = content.dataset.renderKey === renderKey;
+  const prevBodyScroll = preserveScroll ? content.querySelector('.drawer-body')?.scrollTop || 0 : 0;
+  const prevMobileScroll = preserveScroll ? content.querySelector('.drawer-scroll-mobile')?.scrollTop || 0 : 0;
 
   shell.classList.add('drawer-open');
   drawer.setAttribute('aria-hidden', 'false');
@@ -400,28 +399,7 @@ export function renderDrawer() {
         </div>
       </div>
 
-      <div class="kpi-grid">
-        <div class="kpi-card">
-          <div class="kpi-label">${t('kpiArea', lang)}</div>
-          <div class="kpi-value">${formatArea(prov.areaKm2, lang)}</div>
-          <div class="kpi-sub">${t('kpiOrigArea', lang)}: ${formatArea(prov.originalAreaKm2, lang)}</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">${t('kpiAge', lang)}</div>
-          <div class="kpi-value">~${prov.ageMa.peak} Ma</div>
-          <div class="kpi-sub">${escapeHtml(pick(prov.geologicalPeriod, lang))}</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">${t('kpiVolume', lang)}</div>
-          <div class="kpi-value">${formatVolume(prov.volumeKm3, lang)}</div>
-          <div class="kpi-sub">${t('kpiDuration', lang)}: ~${prov.ageMa.durationMyr} Myr</div>
-        </div>
-        <div class="kpi-card">
-          <div class="kpi-label">${t('kpiThickness', lang)}</div>
-          <div class="kpi-value">${formatThickness(prov.maxThicknessM, lang)}</div>
-          <div class="kpi-sub">${prov.ageMa.min}–${prov.ageMa.max} Ma</div>
-        </div>
-      </div>
+      ${renderKpiSection(prov, state.kpiCollapsed, lang)}
 
       <div class="drawer-tabs" role="tablist">
         <button type="button" role="tab" class="tab-btn ${activeTab === 'overview' ? 'is-active' : ''}" data-drawer-tab="overview">
@@ -441,6 +419,14 @@ export function renderDrawer() {
       </div>
     </div>
   `;
+
+  content.dataset.renderKey = renderKey;
+  if (preserveScroll) {
+    const bodyEl = content.querySelector('.drawer-body');
+    const mobileEl = content.querySelector('.drawer-scroll-mobile');
+    if (bodyEl) bodyEl.scrollTop = prevBodyScroll;
+    if (mobileEl) mobileEl.scrollTop = prevMobileScroll;
+  }
 }
 
 export function bindDrawerEvents(cbs) {
@@ -471,6 +457,11 @@ export function bindDrawerEvents(cbs) {
     if (e.target.closest('#share-province-btn')) {
       const shareUrl = `${window.location.origin}${window.location.pathname}#province=${prov.id}`;
       copyText(shareUrl, 'toastLinkCopied');
+      return;
+    }
+
+    if (e.target.closest('#kpi-toggle-btn')) {
+      setState({ kpiCollapsed: !state.kpiCollapsed }, 'drawer-kpi-toggle');
       return;
     }
 
