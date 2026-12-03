@@ -23,7 +23,7 @@ export const ERAS = ['cenozoic', 'mesozoic', 'paleozoic', 'proterozoic'];
 export const STRINGS = {
   pt: {
     brandSubtitle: 'Atlas de Grandes Províncias Ígneas',
-    featuredPill: 'Paraná–Etendeka (Serra Geral)',
+    featuredPill: 'Paraná-Etendeka (PMPE)',
     searchPlaceholder: 'Buscar província, região ou trabalho...',
     basemapDark: 'Escuro Científico',
     basemapRelief: 'Relevo & Batimetria',
@@ -113,6 +113,12 @@ export const STRINGS = {
     tabCompare: 'Comparar & Dados',
 
     secSummary: 'Visão Geral',
+    secSubgroups: 'Grupos da Província',
+    groupSelectHint: 'Clique em um dos grupos abaixo para explorar seus dados específicos:',
+    groupShare: 'Participação no volume',
+    groupFocusMap: 'Enquadrar grupo no mapa',
+    groupRegionLabel: 'Área de ocorrência',
+    groupStratigraphy: 'Estratigrafia & Unidades Principais',
     secStratigraphy: 'Estratigrafia & Unidades Principais',
     secLithology: 'Litologias & Geoquímica',
     secGeodynamics: 'Origem & Contexto Geodinâmico',
@@ -156,7 +162,7 @@ export const STRINGS = {
 
     milestones: [
       { label: 'K–Pg (Deccan)', age: '66 Ma', provinceId: 'deccan-traps' },
-      { label: 'Serra Geral', age: '134 Ma', provinceId: 'parana-etendeka' },
+      { label: 'PMPE (Serra Geral)', age: '134 Ma', provinceId: 'parana-etendeka' },
       { label: 'OAE-1a (OJP)', age: '122 Ma', provinceId: 'ontong-java' },
       { label: 'Toarciano (Karoo)', age: '183 Ma', provinceId: 'karoo-ferrar' },
       { label: 'T–J (CAMP)', age: '201 Ma', provinceId: 'camp' },
@@ -164,7 +170,7 @@ export const STRINGS = {
     ],
 
     aboutHtml: `
-      <p>O <strong>LIPedia</strong> é um atlas interativo voltado à exploração espacial e bibliográfica de <strong>Grandes Províncias Ígneas (Large Igneous Provinces — LIPs)</strong>, com foco especial inicial na <strong>Província Paraná–Etendeka e no Grupo Serra Geral</strong>.</p>
+      <p>O <strong>LIPedia</strong> é um atlas interativo voltado à exploração espacial e bibliográfica de <strong>Grandes Províncias Ígneas (Large Igneous Provinces — LIPs)</strong>, com foco especial inicial na <strong>Província Magmática Paraná-Etendeka (PMPE)</strong> (Grupos Serra Geral e Etendeka).</p>
       <h3>O que define uma Grande Província Ígnea?</h3>
       <p>Segundo os critérios amplamente adotados de <em>Bryan &amp; Ernst (2008)</em> e <em>Ernst (2014)</em>, LIPs são eventos magmáticos intraplacas (predominantemente máficos, mas incluindo equivalentes silicosos — SLIPs) com área superior a <strong>100.000 km²</strong> e volume maior que <strong>100.000 km³</strong>, emplacados em pulsos geologicamente breves (&lt;1–5 Ma, ou duração total &lt;50 Ma).</p>
       <h3>Base de Dados &amp; Arquitetura Aberta</h3>
@@ -175,7 +181,7 @@ export const STRINGS = {
 
   en: {
     brandSubtitle: 'Large Igneous Provinces Atlas',
-    featuredPill: 'Paraná–Etendeka (Serra Geral)',
+    featuredPill: 'Paraná-Etendeka (PEMP)',
     searchPlaceholder: 'Search province, region, or study...',
     basemapDark: 'Scientific Dark',
     basemapRelief: 'Relief & Bathymetry',
@@ -265,6 +271,12 @@ export const STRINGS = {
     tabCompare: 'Compare & Data',
 
     secSummary: 'Overview',
+    secSubgroups: 'Province Groups',
+    groupSelectHint: 'Click one of the groups below to inspect its specific data:',
+    groupShare: 'Volume share',
+    groupFocusMap: 'Focus group on map',
+    groupRegionLabel: 'Occurrence area',
+    groupStratigraphy: 'Stratigraphy & Key Units',
     secStratigraphy: 'Stratigraphy & Key Units',
     secLithology: 'Lithology & Geochemistry',
     secGeodynamics: 'Origin & Geodynamic Setting',
@@ -308,7 +320,7 @@ export const STRINGS = {
 
     milestones: [
       { label: 'K–Pg (Deccan)', age: '66 Ma', provinceId: 'deccan-traps' },
-      { label: 'Serra Geral', age: '134 Ma', provinceId: 'parana-etendeka' },
+      { label: 'PEMP (Serra Geral)', age: '134 Ma', provinceId: 'parana-etendeka' },
       { label: 'OAE-1a (OJP)', age: '122 Ma', provinceId: 'ontong-java' },
       { label: 'Toarcian (Karoo)', age: '183 Ma', provinceId: 'karoo-ferrar' },
       { label: 'T–J (CAMP)', age: '201 Ma', provinceId: 'camp' },
@@ -316,7 +328,7 @@ export const STRINGS = {
     ],
 
     aboutHtml: `
-      <p><strong>LIPedia</strong> is an interactive cartographic and bibliographic atlas of <strong>Large Igneous Provinces (LIPs)</strong>, with special emphasis on the <strong>Paraná–Etendeka Province and Serra Geral Group</strong>.</p>
+      <p><strong>LIPedia</strong> is an interactive cartographic and bibliographic atlas of <strong>Large Igneous Provinces (LIPs)</strong>, with special emphasis on the <strong>Paraná-Etendeka Magmatic Province (PEMP)</strong> (Serra Geral and Etendeka groups).</p>
       <h3>What Defines a Large Igneous Province?</h3>
       <p>Following <em>Bryan &amp; Ernst (2008)</em> and <em>Ernst (2014)</em>, LIPs are intraplate magmatic provinces (predominantly mafic, plus silicic equivalents — SLIPs) exceeding <strong>100,000 km²</strong> in areal extent and <strong>100,000 km³</strong> in volume, emplaced in geologically short pulses (&lt;1–5 Myr, or total duration &lt;50 Myr).</p>
       <h3>Open Data Architecture</h3>

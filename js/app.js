@@ -75,6 +75,7 @@ function selectProvince(provinceId, options = {}) {
   setState(
     {
       selectedProvinceId: provinceId,
+      selectedGroupId: isSame ? state.selectedGroupId : null,
       activeTab: options.tab || (isSame ? state.activeTab : 'overview'),
       pubTopicFilter: isSame ? state.pubTopicFilter : 'all',
       pubSearchQuery: isSame ? state.pubSearchQuery : '',
@@ -132,7 +133,7 @@ async function bootstrap() {
 
   bindDrawerEvents({
     onClose: closeDrawer,
-    onFitProvince: (prov, useFocus) => fitProvinceBounds(prov, useFocus),
+    onFitProvince: (prov, useFocus, customBbox) => fitProvinceBounds(prov, useFocus, customBbox),
     onToast: showToast,
   });
 

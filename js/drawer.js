@@ -11,6 +11,7 @@ import {
   formatThickness,
 } from './i18n.js';
 import { getState, setState } from './state.js';
+import { renderGroupsSection } from './drawer-groups.js';
 
 let callbacks = {};
 
@@ -63,14 +64,17 @@ function downloadBlob(filename, content, mimeType) {
 }
 
 function renderOverviewTab(prov, lang) {
-  const { provinces } = getState();
+  const { provinces, selectedGroupId } = getState();
   const maxArea = Math.max(...provinces.map((p) => p.areaKm2));
   const maxVol = Math.max(...provinces.map((p) => p.volumeKm3));
   const areaPct = Math.max(4, Math.round((prov.areaKm2 / maxArea) * 100));
   const volPct = Math.max(4, Math.round((Math.log10(prov.volumeKm3 + 1) / Math.log10(maxVol + 1)) * 100));
 
-  const subunitsHtml = prov.subunits?.length
-    ? `
+  const groupsHtml = renderGroupsSection(prov, selectedGroupId, lang);
+
+  const subunitsHtml =
+    !prov.groups?.length && prov.subunits?.length
+      ? `
       <section class="info-block">
         <h3>${t('secStratigraphy', lang)}</h3>
         <div class="subunit-list">
@@ -87,13 +91,15 @@ function renderOverviewTab(prov, lang) {
         </div>
       </section>
     `
-    : '';
+      : '';
 
   return `
     <section class="info-block">
       <h3>${t('secSummary', lang)}</h3>
       <p>${escapeHtml(pick(prov.summary, lang))}</p>
     </section>
+
+    ${groupsHtml}
 
     ${subunitsHtml}
 
@@ -471,6 +477,21 @@ export function bindDrawerEvents(cbs) {
     const tabBtn = e.target.closest('[data-drawer-tab]');
     if (tabBtn) {
       setState({ activeTab: tabBtn.getAttribute('data-drawer-tab') }, 'drawer-tab');
+      return;
+    }
+
+    const groupBtn = e.target.closest('[data-province-group]');
+    if (groupBtn) {
+      const gid = groupBtn.getAttribute('data-province-group');
+      setState({ selectedGroupId: state.selectedGroupId === gid ? null : gid }, 'drawer-group');
+      return;
+    }
+
+    const focusGroupBtn = e.target.closest('[data-focus-group]');
+    if (focusGroupBtn) {
+      const gid = focusGroupBtn.getAttribute('data-focus-group');
+      const grp = prov.groups?.find((g) => g.id === gid);
+      if (grp?.bbox) callbacks.onFitProvince?.(prov, false, grp.bbox);
       return;
     }
 

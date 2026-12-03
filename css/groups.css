@@ -1,0 +1,145 @@
+/* ==========================================================================
+   LIPedia Province Group Selector & Group Details Card
+   ========================================================================== */
+
+.group-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.group-hint {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.group-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.group-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: rgba(15, 23, 42, 0.72);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.15s ease;
+}
+
+.group-btn:hover {
+  border-color: var(--accent-lava);
+  background: rgba(249, 115, 22, 0.12);
+  transform: translateY(-1px);
+}
+
+.group-btn.is-active {
+  border-color: var(--accent-lava);
+  background: linear-gradient(135deg, rgba(249, 115, 22, 0.24), rgba(245, 158, 11, 0.12));
+  box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.32);
+}
+
+.group-btn-title {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.group-btn-sub {
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--text-secondary);
+}
+
+.group-detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 2px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(11, 17, 30, 0.86);
+  border: 1px solid rgba(249, 115, 22, 0.36);
+}
+
+.group-detail-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.group-detail-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #ffedd5;
+}
+
+.group-detail-sub {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+}
+
+.group-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.group-kpi {
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  background: rgba(22, 31, 49, 0.72);
+  border: 1px solid var(--border-subtle);
+}
+
+.group-kpi-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.group-kpi-val {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.group-subblock h4 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fdba74;
+}
+
+.group-subblock p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.54;
+  color: #e2e8f0;
+}
+
+@media (max-width: 440px) {
+  .group-btn-grid {
+    grid-template-columns: 1fr;
+  }
+}

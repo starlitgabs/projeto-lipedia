@@ -37,6 +37,7 @@ projeto-lipedia/
 │   ├── layout.css              # Grid/posicionamento full-bleed (mapa, HUD superior, sidebar, timeline, drawer e breakpoints)
 │   ├── components.css          # Estilos visuais dos componentes (cards, chips, slider duplo, tooltip, abas, publicações, modal, toast)
 │   ├── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
+│   ├── groups.css              # Botões e cards detalhados de subgrupos (Grupo Serra Geral / Grupo Etendeka)
 │   └── mobile.css              # Layout responsivo mobile (<= 900px / <= 440px): HUD 1 linha, popovers e bottom-sheet 3 níveis
 │
 ├── js/
@@ -46,6 +47,7 @@ projeto-lipedia/
 │   ├── map.js                  # Motor MapLibre GL JS: basemaps Esri, projeção 2D/3D, camadas GeoJSON, hover tooltip e fitBounds
 │   ├── controls.js             # HUD superior, busca global, sidebar esquerda, legenda interativa, timeline e controles mobile
 │   ├── drawer.js               # Painel lateral direito: KPIs, abas (Características, Trabalhos, Comparar & Dados), APA/BibTeX e exportação
+│   ├── drawer-groups.js        # Renderizador dos botões e dados individuais dos grupos da província (Serra Geral / Etendeka)
 │   └── mobile-sheet.js         # Controlador do bottom-sheet mobile: gestos verticais e níveis peek / half / full
 │
 ├── data/
@@ -148,9 +150,9 @@ flowchart TB
 - **Legenda Interativa (`renderExplorer`):** alterna entre modo `Tipo` e `Era`; os chips funcionam tanto como legenda visual quanto como filtros liga/desliga.
 - **Linha do Tempo (`renderTimeline`):** sincroniza o slider duplo (`0 – 2.100 Ma`), presets de eras geológicas (`ERA_RANGES`) e marcos clicáveis (`milestones` em `i18n.js`).
 
-### 4.5 Painel de Detalhes Científicos (`js/drawer.js` e `js/mobile-sheet.js`)
-- Renderiza cabeçalho com ações rápidas (`focus-primary-btn` para Paraná–Etendeka/Serra Geral, enquadramento completo e cópia do link `#province=...`), grade de 4 KPIs e 3 abas:
-  1. **Características (`overview`):** visão geral, subunidades estratigráficas (`subunits`), litologias/geoquímica, geodinâmica, impactos ambientais/extinções, recursos minerais e barras de escala relativa.
+### 4.5 Painel de Detalhes Científicos (`js/drawer.js`, `js/drawer-groups.js` e `js/mobile-sheet.js`)
+- Renderiza cabeçalho com ações rápidas (`focus-primary-btn` para PMPE/Serra Geral, enquadramento completo e cópia do link `#province=...`), grade de 4 KPIs e 3 abas:
+  1. **Características (`overview`):** visão geral, seletor de grupos (`js/drawer-groups.js`, com botões *Grupo Serra Geral* e *Grupo Etendeka* e seus respectivos dados/enquadramento), subunidades estratigráficas (`subunits`), litologias/geoquímica, geodinâmica, impactos ambientais/extinções, recursos minerais e barras de escala relativa.
   2. **Trabalhos (`publications`):** busca interna (atualiza apenas `#pub-cards-list` via `setState` com `reason='drawer-pub-search'` para preservar o foco do campo), filtro por tags temáticas, link DOI/Scholar e cópia para área de transferência em **APA** (`formatApa`) e **BibTeX** (`formatBibtex`).
   3. **Comparar & Dados (`compare`):** tabela comparativa lado a lado com qualquer outra LIP (tendo Paraná–Etendeka como comparação padrão ao visualizar outras províncias) e download client-side via `Blob` de `<id>-lipedia.json` e `<id>.geojson`.
 - No mobile (`<= 900px`), `js/mobile-sheet.js` gerencia o bottom-sheet em 3 níveis (`peek` ~86px, `half` ~48dvh padrão e `full` ~calc(100dvh - 72px)) via gestos verticais ou botões, mantendo scroll unificado dentro de `.drawer-scroll-mobile`.
@@ -161,7 +163,8 @@ Ordem de carregamento em `index.html`:
 2. `css/layout.css` — posicionamento fixo do HUD superior, sidebar esquerda, timeline inferior, drawer direito e media queries (`1320px`, `1180px`, `900px`).
 3. `css/components.css` — aparência granular de botões, cards, badges, sliders, tooltips, abas, tabelas e modal.
 4. `css/notice.css` — estilos específicos do modal de aviso inicial de projeto em andamento (`#wip-modal`).
-5. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
+5. `css/groups.css` — estilos dos botões e painel de dados dos grupos da província (`Grupo Serra Geral` / `Grupo Etendeka`).
+6. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
 
 ---
 
@@ -174,7 +177,7 @@ Todos os arquivos de dados são interligados pelo slug `id` da província:
 - **`data/provinces.json` (`Province[]`)**
   - Chave primária: `id` (correspondência obrigatória 1:1 com `lips.geojson`).
   - Campos estruturais: `featured` (boolean), `acronym`, `type` (`cfb` | `oceanic_plateau` | `volcanic_margin` | `silicic` | `intrusive_dike`), `era` (`cenozoic` | `mesozoic` | `paleozoic` | `proterozoic`), `ageMa` (`{ peak, min, max, durationMyr }`), `areaKm2`, `originalAreaKm2`, `volumeKm3`, `maxThicknessM`, `bbox`, `focusBbox` (opcional).
-  - Campos bilíngues obrigatórios (`{ pt, en }`): `name`, `region`, `geologicalPeriod`, `summary`, `lithology`, `geodynamics`, `environmentalImpact`, `mineralResources`, além de `subunits[]` opcional (`{ name: {pt, en}, detail: {pt, en} }`).
+  - Campos bilíngues obrigatórios (`{ pt, en }`): `name`, `region`, `geologicalPeriod`, `summary`, `lithology`, `geodynamics`, `environmentalImpact`, `mineralResources`, além de `subunits[]` opcional (`{ name: {pt, en}, detail: {pt, en} }`) e `groups[]` opcional (`{ id, name, subtitle, bbox, metrics, region, summary, lithology, stratigraphy[], mineralResources }`).
 - **`data/publications.json` (`Publication[]`)**
   - Chave primária: `id`; chave estrangeira obrigatória: `provinceId`.
   - Campos: `title`, `authors[]`, `year`, `journal`, `doi` (ou `null` quando `url` for fornecida), `url` (opcional se `doi` existir), `topics[]` (lista controlada em `VALID_TOPICS`), `contribution: { pt, en }`.
@@ -213,3 +216,4 @@ Use esta tabela para encontrar rapidamente onde editar cada parte do sistema:
 | :--- | :---: | :--- |
 | **2026-12-02** | `1.0` | Arquitetura inicial zero-build em ES Modules + MapLibre GL JS v5 (2D/3D), 4 mapas base Esri sem API key, dados separados (`lips.geojson`, `provinces.json`, `publications.json`) com 18 LIPs e 62 publicações (destaque para Paraná–Etendeka / Grupo Serra Geral), interface bilíngue PT/EN e validador `scripts/validate_data.py`. |
 | **2026-12-03** | `1.1` | Experiência mobile dedicada via `css/mobile.css` e `js/mobile-sheet.js`: bottom-sheet em 3 níveis (`peek`/`half`/`full`) com arraste e scroll unificado, HUD em linha única com busca/camadas em popover, timeline recolhível e exclusividade entre catálogo e detalhes da LIP. |
+| **2026-12-03** | `1.2` | Renomeada a província para *Província Magmática Paraná-Etendeka (PMPE)* / *Paraná-Etendeka Magmatic Province (PEMP)* e adicionada subdivisão interativa em dois botões abaixo da descrição (`Grupo Serra Geral` e `Grupo Etendeka`) via `js/drawer-groups.js` e `css/groups.css`. |

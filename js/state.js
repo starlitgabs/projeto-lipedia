@@ -33,6 +33,7 @@ const state = {
   sortBy: 'featured',
 
   selectedProvinceId: null,
+  selectedGroupId: null,
   activeTab: 'overview',
   compareWithId: null,
   pubTopicFilter: 'all',

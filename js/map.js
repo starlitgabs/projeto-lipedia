@@ -332,9 +332,9 @@ export function applyProjection(projectionType) {
   }
 }
 
-export function fitProvinceBounds(province, useFocusBbox = false) {
+export function fitProvinceBounds(province, useFocusBbox = false, customBbox = null) {
   if (!map || !province) return;
-  const box = useFocusBbox && province.focusBbox ? province.focusBbox : province.bbox;
+  const box = customBbox || (useFocusBbox && province.focusBbox ? province.focusBbox : province.bbox);
   if (!box || box.length !== 4) return;
 
   const state = getState();

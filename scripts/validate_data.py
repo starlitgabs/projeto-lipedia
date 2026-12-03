@@ -58,6 +58,25 @@ def validate_bilingual(obj: object, label: str, errors: list[str]) -> None:
             errors.append(f"{label}.{lang} está ausente ou vazio")
 
 
+def validate_groups(groups: object, pid: str, errors: list[str]) -> None:
+    if not isinstance(groups, list) or not groups:
+        errors.append(f"province '{pid}'.groups deve ser uma lista não vazia")
+        return
+    for j, grp in enumerate(groups):
+        prefix = f"province '{pid}'.groups[{j}]"
+        if not isinstance(grp.get("id"), str) or not grp["id"].strip():
+            errors.append(f"{prefix}.id inválido")
+        for field in ("name", "subtitle", "region", "summary", "lithology", "mineralResources"):
+            validate_bilingual(grp.get(field), f"{prefix}.{field}", errors)
+        strat = grp.get("stratigraphy")
+        if not isinstance(strat, list) or not strat:
+            errors.append(f"{prefix}.stratigraphy deve ser lista não vazia")
+        else:
+            for k, item in enumerate(strat):
+                validate_bilingual(item.get("name"), f"{prefix}.stratigraphy[{k}].name", errors)
+                validate_bilingual(item.get("detail"), f"{prefix}.stratigraphy[{k}].detail", errors)
+
+
 def validate_ring(ring: list, label: str, errors: list[str]) -> None:
     if not isinstance(ring, list) or len(ring) < 4:
         errors.append(f"{label}: anel deve ter pelo menos 4 coordenadas")
@@ -125,6 +144,9 @@ def main() -> int:
                 for j, sub in enumerate(prov["subunits"]):
                     validate_bilingual(sub.get("name"), f"province '{pid}'.subunits[{j}].name", errors)
                     validate_bilingual(sub.get("detail"), f"province '{pid}'.subunits[{j}].detail", errors)
+
+        if "groups" in prov:
+            validate_groups(prov["groups"], pid, errors)
 
     # 2. Validar lips.geojson
     geo_ids: set[str] = set()

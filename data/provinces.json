@@ -2,7 +2,7 @@
   {
     "id": "parana-etendeka",
     "featured": true,
-    "acronym": "PEIP / GSG",
+    "acronym": "PMPE",
     "type": "cfb",
     "era": "mesozoic",
     "ageMa": {
@@ -18,8 +18,8 @@
     "bbox": [-58.5, -33.2, 16.0, -14.0],
     "focusBbox": [-58.5, -33.0, -46.2, -16.2],
     "name": {
-      "pt": "Província Paraná–Etendeka (Grupo Serra Geral)",
-      "en": "Paraná–Etendeka Province (Serra Geral Group)"
+      "pt": "Província Magmática Paraná-Etendeka (PMPE)",
+      "en": "Paraná-Etendeka Magmatic Province (PEMP)"
     },
     "region": {
       "pt": "Bacia do Paraná (Brasil, Paraguai, Uruguai, Argentina) e Margem de Etendeka (Namíbia e Angola)",
@@ -99,6 +99,170 @@
           "pt": "Basaltos Tafelkop/Awahab, quartz-latitos Goboboseb/Springbok e complexos anelares anorogênicos (Brandberg, Messum, Erongo) na margem africana conjugada.",
           "en": "Tafelkop/Awahab basalts, Goboboseb/Springbok quartz latites, and anorogenic ring complexes (Brandberg, Messum, Erongo) along the conjugate African margin."
         }
+      }
+    ],
+    "groups": [
+      {
+        "id": "serra-geral",
+        "name": {
+          "pt": "Grupo Serra Geral",
+          "en": "Serra Geral Group"
+        },
+        "subtitle": {
+          "pt": "Segmento Sul-Americano • Bacia do Paraná (~95% do volume)",
+          "en": "South American Segment • Paraná Basin (~95% of volume)"
+        },
+        "bbox": [-58.5, -33.0, -46.2, -16.2],
+        "metrics": {
+          "areaKm2": 1120000,
+          "volumeShare": "~95%",
+          "maxThicknessM": 1750,
+          "ageRange": "135.5–132.0 Ma"
+        },
+        "region": {
+          "pt": "Centro-Sul do Brasil (RS, SC, PR, SP, MS, MG, GO, MT), leste do Paraguai, norte do Uruguai e nordeste da Argentina",
+          "en": "Southern & Central-West Brazil (RS, SC, PR, SP, MS, MG, GO, MT), eastern Paraguay, northern Uruguay, and NE Argentina"
+        },
+        "summary": {
+          "pt": "Reúne cerca de 95% de toda a Província Magmática Paraná-Etendeka, formando um dos maiores pacotes de derrames continentais preservados do planeta. Recobre os arenitos eólicos da Formação Botucatu em toda a Bacia do Paraná e atinge até 1.750 m de espessura no depocentro norte.",
+          "en": "Comprises ~95% of the entire Paraná-Etendeka Magmatic Province, forming one of Earth's largest preserved continental flood basalt successions. It blankets the Botucatu aeolian sandstones across the Paraná Basin and reaches up to 1,750 m thick in the northern depocenter."
+        },
+        "lithology": {
+          "pt": "Basaltos e andesitos basálticos toleíticos (~97%) divididos nos magmatipos Baixo-Ti (Gramado, Esmeralda, Ribeira — sul) e Alto-Ti (Pitanga, Paranapanema, Urubici — norte/centro-norte), além de ~3% de riolitos e dacitos das suítes Palmas (Baixo-Ti) e Chapecó (Alto-Ti), soleiras de diabásio e enxames de diques.",
+          "en": "Tholeiitic basalts and basaltic andesites (~97%) grouped into Low-Ti (Gramado, Esmeralda, Ribeira — south) and High-Ti (Pitanga, Paranapanema, Urubici — north/central) magma types, plus ~3% Palmas (Low-Ti) and Chapecó (High-Ti) rhyolites/dacites, diabase sills, and dike swarms."
+        },
+        "mineralResources": {
+          "pt": "Principais depósitos mundiais de geodos de ametista e ágata (Ametista do Sul/RS e Artigas/Uruguai) em derrames basais, Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos e rocha selante sobre o Aquífero Guarani.",
+          "en": "World-premier amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) in basal lava flows, the fractured Serra Geral Aquifer System, native copper occurrences, and the confining cap over the Guarani Aquifer."
+        },
+        "stratigraphy": [
+          {
+            "name": {
+              "pt": "Formações Torres & Vale do Sol (Baixo-Ti / Gramado)",
+              "en": "Torres & Vale do Sol Fms (Low-Ti / Gramado)"
+            },
+            "detail": {
+              "pt": "Derrames pahoehoe compostos e tabulares na base sul da bacia em interação com dunas da Fm. Botucatu; principais hospedeiros de geodos de ametista.",
+              "en": "Compound pahoehoe and tabular flows at the southern base interacting with Botucatu dunes; primary amethyst geode hosts."
+            }
+          },
+          {
+            "name": {
+              "pt": "Formações Pitanga & Paranapanema (Alto-Ti)",
+              "en": "Pitanga & Paranapanema Fms (High-Ti)"
+            },
+            "detail": {
+              "pt": "Espessos derrames tabulares enriquecidos em TiO₂ (>2%) dominantes no norte do PR, SP, MS, MG, GO e Paraguai.",
+              "en": "Thick TiO₂-enriched (>2%) tabular flows dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay."
+            }
+          },
+          {
+            "name": {
+              "pt": "Unidades Esmeralda & Urubici",
+              "en": "Esmeralda & Urubici Units"
+            },
+            "detail": {
+              "pt": "Esmeralda (Baixo-Ti tardio) no centro-sul; Urubici (Alto-Ti e Alto-Sr) no sudeste de SC/RS, correlacionada diretamente à unidade Khumib na Namíbia.",
+              "en": "Esmeralda (late Low-Ti) across central-south; Urubici (High-Ti, High-Sr) in SE Santa Catarina/RS, directly correlated with Namibia's Khumib unit."
+            }
+          },
+          {
+            "name": {
+              "pt": "Unidades Ácidas Palmas & Chapecó",
+              "en": "Palmas & Chapecó Silicic Units"
+            },
+            "detail": {
+              "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura no topo da sequência vulcânica (133,8–133,2 Ma U-Pb).",
+              "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile (133.8–133.2 Ma U–Pb)."
+            }
+          },
+          {
+            "name": {
+              "pt": "Enxames de Diques (Ponta Grossa, Serra do Mar & Florianópolis)",
+              "en": "Dike Swarms (Ponta Grossa, Serra do Mar & Florianópolis)"
+            },
+            "detail": {
+              "pt": "Principais condutos alimentadores fissurais da Bacia do Paraná e marcadores da abertura do Atlântico Sul.",
+              "en": "Major fissure feeder conduits of the Paraná Basin recording South Atlantic rifting."
+            }
+          }
+        ]
+      },
+      {
+        "id": "etendeka",
+        "name": {
+          "pt": "Grupo Etendeka",
+          "en": "Etendeka Group"
+        },
+        "subtitle": {
+          "pt": "Segmento Africano Conjugado • Namíbia e Angola (~5% do volume)",
+          "en": "Conjugate African Segment • Namibia & Angola (~5% of volume)"
+        },
+        "bbox": [11.8, -22.2, 16.0, -14.2],
+        "metrics": {
+          "areaKm2": 80000,
+          "volumeShare": "~5%",
+          "maxThicknessM": 900,
+          "ageRange": "134.5–131.5 Ma"
+        },
+        "region": {
+          "pt": "Noroeste da Namíbia (Bacia de Huab / Damaraland e Planalto de Etendeka) e sudoeste de Angola (Bacia do Namibe)",
+          "en": "Northwestern Namibia (Huab Basin / Damaraland & Etendeka Plateau) and southwestern Angola (Namibe Basin)"
+        },
+        "summary": {
+          "pt": "Representa a contraparte africana conjugada da PMPE, separada da Bacia do Paraná durante a abertura do Oceano Atlântico Sul. Embora corresponda a ~5% do volume preservado em terra, possui exposição excepcional em clima árido, exibindo claramente o contato com dunas eólicas (Arenito Twyfelfontein), correlações transatlânticas camada-a-camada e mais de 20 complexos intrusivos anelares.",
+          "en": "Represents the conjugate African counterpart of the PEMP, rifted away from the Paraná Basin during South Atlantic opening. Although accounting for ~5% of onshore preserved volume, arid exposures reveal exceptional contacts with aeolian dunes (Twyfelfontein Sandstone), bed-by-bed trans-Atlantic correlations, and >20 anorogenic ring complexes."
+        },
+        "lithology": {
+          "pt": "Basaltos toleíticos de Baixo-Ti (Tafelkop, Awahab — correlatos ao magmatipo Gramado) e Alto-Ti (Khumib — correlato ao Urubici), volumosos quartz-latitos de alta temperatura (Goboboseb, Springbok, Sarusas — equivalentes às unidades Palmas e Chapecó), além de picritos/ferropicritos e complexos plutônicos alcalino-carbonatíticos e graníticos.",
+          "en": "Low-Ti (Tafelkop, Awahab — Gramado correlates) and High-Ti (Khumib — Urubici correlate) tholeiitic basalts, voluminous high-temperature quartz latites (Goboboseb, Springbok, Sarusas — Palmas/Chapecó equivalents), plus picrites/ferropicrites and alkaline-carbonatite to granitic ring complexes."
+        },
+        "mineralResources": {
+          "pt": "Mineralizações de estanho, tungstênio e berilo/turmalina em pegmatitos e cúpulas graníticas dos complexos anorogênicos (ex.: Brandberg, Erongo, Spitzkoppe), terras raras/nióbio em carbonatitos (Kalkfeld, Okorusu — fluorita) e sítios geoturísticos de patrimônio geológico mundial.",
+          "en": "Tin, tungsten, and gem tourmaline/beryl mineralization in granitic ring complexes (e.g., Brandberg, Erongo, Spitzkoppe), REE–Nb–fluorite deposits in carbonatites (Kalkfeld, Okorusu), and world-renowned geoheritage sites."
+        },
+        "stratigraphy": [
+          {
+            "name": {
+              "pt": "Basaltos Tafelkop & Awahab (Baixo-Ti)",
+              "en": "Tafelkop & Awahab Basalts (Low-Ti)"
+            },
+            "detail": {
+              "pt": "Sequências basálticas inferiores intercaladas ao Arenito eólico Twyfelfontein, quimicamente equivalentes ao magmatipo Gramado do Grupo Serra Geral.",
+              "en": "Lower basalt successions interbedded with aeolian Twyfelfontein Sandstone, geochemically equivalent to Serra Geral Gramado magma types."
+            }
+          },
+          {
+            "name": {
+              "pt": "Unidade Khumib (Alto-Ti)",
+              "en": "Khumib Unit (High-Ti)"
+            },
+            "detail": {
+              "pt": "Derrames basálticos de alto-Ti e alto-Sr no norte de Etendeka/Angola, correlatos diretos aos basaltos Urubici do sul do Brasil.",
+              "en": "High-Ti, high-Sr basalt flows in northern Etendeka and Angola, directly correlated with Urubici basalts of southern Brazil."
+            }
+          },
+          {
+            "name": {
+              "pt": "Quartz-Latitos Goboboseb, Springbok & Sarusas",
+              "en": "Goboboseb, Springbok & Sarusas Quartz Latites"
+            },
+            "detail": {
+              "pt": "Extensos lençóis vulcânicos silicosos correlacionados diretamente às unidades ácidas Palmas e Chapecó através do Atlântico Sul.",
+              "en": "Extensive silicic volcanic sheets correlated directly across the South Atlantic with Palmas and Chapecó units."
+            }
+          },
+          {
+            "name": {
+              "pt": "Complexos Anelares de Damaraland (Messum, Brandberg, Erongo)",
+              "en": "Damaraland Ring Complexes (Messum, Brandberg, Erongo)"
+            },
+            "detail": {
+              "pt": "Mais de 20 intrusões anorogênicas gabro-graníticas e carbonatíticas alinhadas ao longo do antigo corredor de rifteamento (Messum considerado foco eruptivo de quartz-latitos).",
+              "en": "Over 20 gabbro-granitic and carbonatitic anorogenic intrusions along the rifted margin (Messum interpreted as a major quartz-latite eruptive center)."
+            }
+          }
+        ]
       }
     ]
   },
