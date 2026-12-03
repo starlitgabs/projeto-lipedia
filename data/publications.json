@@ -140,6 +140,34 @@
     }
   },
   {
+    "id": "pe-rossetti-2025",
+    "provinceId": "parana-etendeka",
+    "title": "Subsurface Geology of the Paraná–Etendeka Large Igneous Province: Implications to Province Stratigraphy and CO2 Storage",
+    "authors": ["Rossetti, L. M. M.", "Millett, J. M.", "Rossetti, M. M. M.", "Marins, G. M.", "Simões, M. S.", "Manton, B.", "Carmo, I. de O.", "Lima, E. F. de"],
+    "year": 2025,
+    "journal": "Basin Research, 37(3), e70038",
+    "doi": "10.1111/bre.70038",
+    "topics": ["stratigraphy", "geodynamics"],
+    "contribution": {
+      "pt": "Investiga a anatomia e a correlação estratigráfica regional das sequências vulcânicas da Província Paraná–Etendeka em subsuperfície por meio de dados geofísicos e de poços, avaliando a distribuição de fácies, propriedades de reservatório e perspectivas para armazenamento geológico de CO₂ (CCS).",
+      "en": "Investigates the subsurface anatomy and regional stratigraphic correlation of Paraná–Etendeka LIP volcanic sequences using geophysical and borehole data, evaluating facies architecture, reservoir properties, and prospects for geological CO₂ storage (CCS)."
+    }
+  },
+  {
+    "id": "pe-zanelatto-2025",
+    "provinceId": "parana-etendeka",
+    "title": "Expandindo a estratigrafia do Grupo Serra Geral no setor norte da Bacia do Paraná",
+    "authors": ["Zanelatto, G. C.", "Rossetti, L. de M. M.", "Carmo, I. de O.", "Barbieri, N. C.", "Souza, A. B. T. e", "Prudêncio, R. A."],
+    "year": 2025,
+    "journal": "Boletim Paranaense de Geociências, 83(2), 1–8",
+    "doi": "10.5380/bpg.v83i2.99854",
+    "topics": ["stratigraphy", "geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Expande o arcabouço estratigráfico do Grupo Serra Geral para o setor norte da Bacia do Paraná, correlacionando derrames vulcânicos das formações Pitanga e Paranapanema em poços exploratórios (2-TL-1-MS e 2-PE-1-SP) com base na integração de dados geoquímicos, petrográficos e petrofísicos.",
+      "en": "Expands the stratigraphic framework of the Serra Geral Group into the northern Paraná Basin, correlating Pitanga and Paranapanema volcanic flows across exploratory boreholes (2-TL-1-MS and 2-PE-1-SP) by integrating geochemical, petrographic, and petrophysical data."
+    }
+  },
+  {
     "id": "st-campbell-1992",
     "provinceId": "siberian-traps",
     "title": "Synchronism of the Siberian Traps and the Permian-Triassic Boundary",
