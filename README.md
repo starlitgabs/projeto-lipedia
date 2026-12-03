@@ -44,3 +44,7 @@ python scripts/validate_data.py
 Por ser 100% estático (HTML/CSS/JS + GeoJSON/JSON), o projeto pode ser publicado diretamente sem etapa de build em:
 - **GitHub Pages** (basta ativar Pages apontando para a branch principal `/` raiz)
 - **Cloudflare Pages** ou **Netlify** (deploy direto da pasta do repositório)
+
+## Licença
+
+Este projeto está licenciado sob a [Licença MIT](LICENSE).

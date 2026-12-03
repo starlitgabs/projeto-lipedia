@@ -28,6 +28,7 @@ d:\projeto-lipedia\
 ├── index.html                  # Shell HTML, carregamento do MapLibre GL JS, fontes e containers de UI
 ├── README.md                   # Guia rápido de uso local, contribuição de dados e deploy estático
 ├── architecture.md             # Este documento (arquitetura, fluxos e guia de localização no código)
+├── LICENSE                     # Licença MIT do projeto
 │
 ├── css/
 │   ├── tokens.css              # Design System: fontes, cores de superfícies, paleta por Tipo de LIP e Era Geológica
