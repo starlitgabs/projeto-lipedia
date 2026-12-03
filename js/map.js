@@ -42,6 +42,7 @@ const INITIAL_VIEW = {
 };
 
 let map = null;
+let mapLoaded = false;
 let hoveredId = null;
 let onSelectCallback = null;
 let tooltipEl = null;
@@ -267,8 +268,9 @@ function bindMapEvents() {
     hideTooltip();
   });
 
-  map.on('click', 'lips-fill', (e) => {
-    const feature = e.features?.[0];
+  map.on('click', (e) => {
+    const features = map.queryRenderedFeatures(e.point, { layers: ['lips-fill'] });
+    const feature = features?.[0];
     if (!feature) return;
     hideTooltip();
     if (onSelectCallback) {
@@ -296,7 +298,12 @@ export function initMap(containerId, onSelectProvince) {
   map.addControl(new maplibregl.NavigationControl({ showCompass: true }), 'bottom-right');
 
   map.on('load', () => {
+    mapLoaded = true;
     addLipLayers();
+    const currentBasemap = getState().basemap;
+    if (currentBasemap !== 'dark') {
+      setBasemap(currentBasemap);
+    }
     applyProjection(getState().projection);
   });
 
@@ -313,14 +320,33 @@ export function syncMapData() {
 }
 
 export function setBasemap(basemapKey) {
-  if (!map) return;
+  if (!map || !mapLoaded) return;
+  const cfg = BASEMAP_CONFIGS[basemapKey] || BASEMAP_CONFIGS.dark;
   hoveredId = null;
   hideTooltip();
-  map.setStyle(buildStyle(basemapKey));
-  map.once('style.load', () => {
-    addLipLayers();
-    applyProjection(getState().projection);
+
+  if (map.getLayer('basemap-layer')) map.removeLayer('basemap-layer');
+  if (map.getSource('basemap')) map.removeSource('basemap');
+
+  map.addSource('basemap', {
+    type: 'raster',
+    tiles: cfg.tiles,
+    tileSize: 256,
+    maxzoom: cfg.maxzoom,
+    attribution: cfg.attribution,
   });
+
+  const beforeId = map.getLayer('lips-glow') ? 'lips-glow' : undefined;
+  map.addLayer(
+    {
+      id: 'basemap-layer',
+      type: 'raster',
+      source: 'basemap',
+      paint: { 'raster-fade-duration': 200 },
+    },
+    beforeId
+  );
+  map.triggerRepaint();
 }
 
 export function applyProjection(projectionType) {
