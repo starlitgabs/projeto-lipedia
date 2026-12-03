@@ -339,9 +339,11 @@ export function fitProvinceBounds(province, useFocusBbox = false) {
 
   const state = getState();
   const isMobile = window.innerWidth <= 900;
+  const mobileBottomPad =
+    state.drawerSnap === 'peek' ? 110 : Math.round(window.innerHeight * 0.52);
 
   const padding = isMobile
-    ? { top: 120, bottom: Math.round(window.innerHeight * 0.55), left: 28, right: 28 }
+    ? { top: 72, bottom: mobileBottomPad, left: 22, right: 22 }
     : {
         top: 96,
         bottom: 118,

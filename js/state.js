@@ -39,6 +39,10 @@ const state = {
   pubSearchQuery: '',
 
   explorerOpen: window.innerWidth > 900,
+  drawerSnap: 'half', // 'peek' | 'half' | 'full' (mobile <= 900px)
+  mobileTimelineOpen: false,
+  mobileSearchOpen: false,
+  mobileLayersOpen: false,
 };
 
 const listeners = new Set();

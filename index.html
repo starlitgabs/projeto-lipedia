@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/notice.css" />
+  <link rel="stylesheet" href="css/mobile.css" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -89,13 +90,29 @@
 
       <!-- Map Controls & Language -->
       <div class="hud-right">
-        <div class="control-group" role="group" aria-label="Mapa Base">
+        <button id="mobile-search-btn" class="icon-btn mobile-only" type="button" data-i18n-title="mobileSearchLabel" aria-label="Buscar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button id="mobile-layers-btn" class="icon-btn mobile-only" type="button" data-i18n-title="mobileLayersLabel" aria-label="Camadas do mapa">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </button>
+
+        <div id="basemap-popover" class="control-group" role="group" aria-label="Mapa Base">
           <select id="basemap-select" class="hud-select" aria-label="Estilo do mapa base">
             <option value="dark" data-i18n="basemapDark">Escuro Científico</option>
             <option value="relief" data-i18n="basemapRelief">Relevo & Batimetria</option>
             <option value="satellite" data-i18n="basemapSatellite">Satélite</option>
             <option value="light" data-i18n="basemapLight">Claro Editorial</option>
           </select>
+          <button id="mobile-reset-btn" class="action-pill mobile-only mobile-reset-pill" type="button" data-i18n="resetView">Resetar visão global</button>
         </div>
 
         <div class="segmented" role="group" aria-label="Projeção do mapa">
@@ -126,8 +143,15 @@
       </div>
     </header>
 
+    <!-- Mobile Backdrop -->
+    <div id="mobile-backdrop" class="mobile-backdrop" hidden></div>
+
     <!-- Left Collapsible Explorer Panel -->
     <aside id="explorer-panel" class="explorer-panel" aria-label="Filtros e Catálogo de Províncias">
+      <div class="mobile-panel-header mobile-only">
+        <span class="section-label" data-i18n="mobileCatalogHeader">Filtros &amp; Províncias</span>
+        <button id="explorer-close-btn" class="icon-btn" type="button" data-i18n-title="closePanel" aria-label="Fechar">&times;</button>
+      </div>
       <div class="panel-section stats-strip">
         <div class="mini-stat">
           <span class="mini-stat-value" id="stat-provinces">0</span>
@@ -170,24 +194,31 @@
 
     <!-- Bottom Geological Timeline Bar -->
     <section class="timeline-bar" aria-label="Linha do Tempo Geológica">
-      <div class="timeline-top">
-        <div class="timeline-title-group">
-          <span class="timeline-heading" data-i18n="timelineHeading">Idade Geológica</span>
-          <span id="age-range-label" class="age-badge">0 – 2.100 Ma</span>
-        </div>
-        <div id="era-presets" class="era-presets"></div>
-      </div>
+      <button id="mobile-timeline-toggle" class="mobile-timeline-toggle mobile-only" type="button" aria-expanded="false">
+        <span class="timeline-heading" data-i18n="timelineHeading">Idade Geológica</span>
+        <span id="mobile-age-pill" class="age-badge">0 – 2.100 Ma</span>
+      </button>
 
-      <div class="timeline-slider-row">
-        <span class="axis-tick">0 Ma</span>
-        <div class="dual-range">
-          <input id="age-min-slider" type="range" min="0" max="2100" step="5" value="0" aria-label="Idade mínima em Ma" />
-          <input id="age-max-slider" type="range" min="0" max="2100" step="5" value="2100" aria-label="Idade máxima em Ma" />
+      <div class="timeline-body">
+        <div class="timeline-top">
+          <div class="timeline-title-group">
+            <span class="timeline-heading" data-i18n="timelineHeading">Idade Geológica</span>
+            <span id="age-range-label" class="age-badge">0 – 2.100 Ma</span>
+          </div>
+          <div id="era-presets" class="era-presets"></div>
         </div>
-        <span class="axis-tick">2.100 Ma</span>
-      </div>
 
-      <div class="timeline-milestones" id="timeline-milestones"></div>
+        <div class="timeline-slider-row">
+          <span class="axis-tick">0 Ma</span>
+          <div class="dual-range">
+            <input id="age-min-slider" type="range" min="0" max="2100" step="5" value="0" aria-label="Idade mínima em Ma" />
+            <input id="age-max-slider" type="range" min="0" max="2100" step="5" value="2100" aria-label="Idade máxima em Ma" />
+          </div>
+          <span class="axis-tick">2.100 Ma</span>
+        </div>
+
+        <div class="timeline-milestones" id="timeline-milestones"></div>
+      </div>
     </section>
 
     <!-- Right Slide-Over Province Details Drawer -->

@@ -6,6 +6,7 @@
   position: relative;
   width: 100vw;
   height: 100vh;
+  height: 100dvh;
   overflow: hidden;
 }
 
@@ -224,55 +225,11 @@
 }
 
 @media (max-width: 900px) {
-  .top-hud {
-    flex-wrap: wrap;
-    padding: 8px 10px;
-    gap: 8px;
-  }
-
-  .hud-search {
-    order: 3;
-    flex-basis: 100%;
-    max-width: none;
-  }
-
   .brand-subtitle {
     display: none;
   }
 
-  .explorer-panel {
-    top: 112px;
-    width: min(320px, calc(100vw - 24px));
-  }
-
-  .timeline-bar {
-    left: 12px !important;
-    right: 12px !important;
-    bottom: 10px;
-    max-width: none;
-  }
-
-  .timeline-milestones {
-    display: none;
-  }
-
-  /* Drawer becomes an expandable bottom sheet on mobile */
-  .detail-drawer {
-    top: auto;
-    left: 8px;
-    right: 8px;
-    bottom: 8px;
-    width: auto;
-    height: 76vh;
-    max-width: none;
-    transform: translateY(calc(100% + 20px));
-  }
-
-  .app-shell.drawer-open .detail-drawer {
-    transform: translateY(0);
-  }
-
   .app-shell.drawer-open .maplibregl-ctrl-bottom-right {
-    right: 14px;
+    right: 12px;
   }
 }

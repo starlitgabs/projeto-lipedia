@@ -1,0 +1,401 @@
+/* ==========================================================================
+   LIPedia Mobile Responsive Layout & 3-Snap Bottom Sheet (<= 900px)
+   ========================================================================== */
+
+.mobile-only {
+  display: none !important;
+}
+
+.mobile-backdrop {
+  display: none;
+}
+
+.sheet-handle-bar {
+  display: none;
+}
+
+/* On desktop, wrapper disappears from layout so header/KPI/tabs stay fixed */
+.drawer-scroll-mobile {
+  display: contents;
+}
+
+.compare-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .map-tooltip {
+    display: none !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .mobile-only {
+    display: inline-flex !important;
+  }
+
+  #reset-view-btn,
+  .featured-pill {
+    display: none;
+  }
+
+  /* Single-row compact top HUD */
+  .top-hud {
+    top: 8px;
+    left: 8px;
+    right: 8px;
+    min-height: 48px;
+    padding: 6px 8px;
+    gap: 6px;
+    flex-wrap: nowrap;
+  }
+
+  .hud-left,
+  .hud-right {
+    gap: 5px;
+  }
+
+  /* Collapsible mobile search bar below HUD */
+  .hud-search {
+    display: none;
+    position: fixed;
+    top: 62px;
+    left: 8px;
+    right: 8px;
+    max-width: none;
+    z-index: 34;
+    padding: 8px;
+    background: var(--surface-glass-strong);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-hud);
+  }
+
+  .app-shell.mobile-search-open .hud-search {
+    display: block;
+  }
+
+  /* Basemap & Reset popover below HUD */
+  #basemap-popover {
+    display: none;
+  }
+
+  .app-shell.mobile-layers-open #basemap-popover {
+    position: fixed;
+    top: 62px;
+    right: 8px;
+    z-index: 34;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: min(230px, calc(100vw - 16px));
+    padding: 10px;
+    background: var(--surface-glass-strong);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-hud);
+  }
+
+  #basemap-popover .hud-select {
+    width: 100%;
+  }
+
+  .mobile-reset-pill {
+    justify-content: center;
+    padding: 7px 10px;
+  }
+
+  .mobile-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 19;
+    background: rgba(2, 6, 14, 0.54);
+    backdrop-filter: blur(2px);
+  }
+
+  .mobile-backdrop[hidden] {
+    display: none;
+  }
+
+  /* Left explorer drawer on mobile */
+  .explorer-panel {
+    top: 62px;
+    left: 8px;
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    width: min(336px, calc(100vw - 16px));
+    z-index: 26;
+  }
+
+  .mobile-panel-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-subtle);
+    background: rgba(15, 23, 42, 0.65);
+  }
+
+  /* Collapsible mobile timeline pill */
+  .timeline-bar {
+    left: 8px !important;
+    right: auto !important;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: calc(100vw - 68px);
+    padding: 0;
+    border-radius: var(--radius-pill);
+  }
+
+  .mobile-timeline-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 11px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .timeline-body {
+    display: none;
+  }
+
+  .app-shell.mobile-timeline-open .timeline-bar {
+    right: 8px !important;
+    max-width: none;
+    padding: 10px 12px;
+    border-radius: var(--radius-lg);
+    z-index: 24;
+  }
+
+  .app-shell.mobile-timeline-open .timeline-body {
+    display: block;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .app-shell.mobile-timeline-open .timeline-body .timeline-title-group {
+    display: none;
+  }
+
+  .timeline-milestones {
+    display: none;
+  }
+
+  .app-shell.drawer-open .timeline-bar {
+    display: none;
+  }
+
+  /* Bottom-sheet in 3 snap levels: peek | half | full */
+  .detail-drawer {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: none;
+    height: 48vh;
+    height: 48dvh;
+    z-index: 28;
+    transform: translateY(calc(100% + 24px));
+    transition: transform 0.32s var(--ease-out), height 0.26s var(--ease-out), opacity 0.22s ease;
+  }
+
+  .app-shell.drawer-open .detail-drawer {
+    transform: translateY(0);
+  }
+
+  .app-shell.drawer-open.sheet-peek .detail-drawer {
+    height: 86px;
+  }
+
+  .app-shell.drawer-open.sheet-half .detail-drawer {
+    height: 48vh;
+    height: 48dvh;
+  }
+
+  .app-shell.drawer-open.sheet-full .detail-drawer {
+    height: calc(100vh - 72px);
+    height: calc(100dvh - 72px - env(safe-area-inset-bottom, 0px));
+  }
+
+  /* Sheet handle bar */
+  .sheet-handle-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 7px 12px 8px;
+    border-bottom: 1px solid var(--border-subtle);
+    background: linear-gradient(180deg, rgba(249, 115, 22, 0.12), rgba(15, 23, 42, 0.72));
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
+    flex-shrink: 0;
+  }
+
+  .sheet-drag-pill {
+    width: 38px;
+    height: 4px;
+    margin: 0 auto 2px;
+    border-radius: 999px;
+    background: rgba(148, 163, 184, 0.48);
+  }
+
+  .sheet-bar-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .sheet-bar-meta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .sheet-bar-title {
+    font-family: var(--font-display);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .sheet-bar-age {
+    flex-shrink: 0;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #fdba74;
+  }
+
+  .sheet-bar-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+
+  .sheet-bar-actions .icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  /* Unified scroll inside sheet body on mobile */
+  .drawer-scroll-mobile {
+    display: block;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
+  .app-shell.sheet-peek .drawer-scroll-mobile {
+    display: none;
+  }
+
+  .drawer-header .drawer-actions {
+    display: none;
+  }
+
+  .drawer-header {
+    padding: 12px 14px;
+  }
+
+  .drawer-title {
+    font-size: 17px;
+  }
+
+  .kpi-grid {
+    padding: 10px 14px;
+    gap: 6px;
+  }
+
+  .drawer-tabs {
+    padding: 6px 12px 0;
+    overflow-x: auto;
+  }
+
+  .drawer-body {
+    flex: none;
+    overflow-y: visible;
+    padding: 12px 14px 20px;
+  }
+
+  /* Keep MapLibre controls above timeline pill and mobile bottom sheet */
+  .maplibregl-ctrl-bottom-right {
+    bottom: calc(52px + env(safe-area-inset-bottom, 0px));
+    right: 8px;
+  }
+
+  .app-shell.mobile-timeline-open .maplibregl-ctrl-bottom-right {
+    display: none;
+  }
+
+  /* Avoid MapLibre control overlap with sheet */
+  .app-shell.drawer-open.sheet-peek .maplibregl-ctrl-bottom-right {
+    bottom: calc(102px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .app-shell.drawer-open.sheet-half .maplibregl-ctrl-bottom-right,
+  .app-shell.drawer-open.sheet-full .maplibregl-ctrl-bottom-right {
+    display: none;
+  }
+
+  /* Modals fit cleanly inside small viewports */
+  .modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal-card {
+    max-height: 86dvh;
+  }
+}
+
+@media (max-width: 440px) {
+  .top-hud {
+    left: 6px;
+    right: 6px;
+    padding: 5px 6px;
+    gap: 4px;
+  }
+
+  .brand {
+    gap: 5px;
+  }
+
+  .brand-mark {
+    width: 26px;
+    height: 26px;
+  }
+
+  .brand-title {
+    font-size: 13.5px;
+  }
+
+  .top-hud .icon-btn {
+    width: 28px;
+    height: 28px;
+  }
+
+  .top-hud .seg-btn {
+    padding: 4px 5px;
+    font-size: 10px;
+  }
+
+  .hud-left,
+  .hud-right {
+    gap: 3px;
+  }
+}

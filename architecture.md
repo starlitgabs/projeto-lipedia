@@ -36,15 +36,17 @@ projeto-lipedia/
 │   ├── tokens.css              # Design System: fontes, cores de superfícies, paleta por Tipo de LIP e Era Geológica
 │   ├── layout.css              # Grid/posicionamento full-bleed (mapa, HUD superior, sidebar, timeline, drawer e breakpoints)
 │   ├── components.css          # Estilos visuais dos componentes (cards, chips, slider duplo, tooltip, abas, publicações, modal, toast)
-│   └── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
+│   ├── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
+│   └── mobile.css              # Layout responsivo mobile (<= 900px / <= 440px): HUD 1 linha, popovers e bottom-sheet 3 níveis
 │
 ├── js/
 │   ├── app.js                  # Entry point: bootstrap, fetch dos dados, coordenação entre módulos, URL hash e atalhos de teclado
 │   ├── state.js                # Store reativo central (pub/sub), estado da aplicação e lógica de filtragem/ordenação das províncias
 │   ├── i18n.js                 # Traduções PT/EN, constantes de cores/categorias e formatadores numéricos (km², km³, m/km)
 │   ├── map.js                  # Motor MapLibre GL JS: basemaps Esri, projeção 2D/3D, camadas GeoJSON, hover tooltip e fitBounds
-│   ├── controls.js             # HUD superior, busca global (províncias + trabalhos), sidebar esquerda, legenda interativa e timeline
-│   └── drawer.js               # Painel lateral direito: KPIs, abas (Características, Trabalhos, Comparar & Dados), APA/BibTeX e exportação
+│   ├── controls.js             # HUD superior, busca global, sidebar esquerda, legenda interativa, timeline e controles mobile
+│   ├── drawer.js               # Painel lateral direito: KPIs, abas (Características, Trabalhos, Comparar & Dados), APA/BibTeX e exportação
+│   └── mobile-sheet.js         # Controlador do bottom-sheet mobile: gestos verticais e níveis peek / half / full
 │
 ├── data/
 │   ├── lips.geojson            # Geometrias (Polygon / MultiPolygon) das 18 LIPs ligadas via properties.id
@@ -146,18 +148,20 @@ flowchart TB
 - **Legenda Interativa (`renderExplorer`):** alterna entre modo `Tipo` e `Era`; os chips funcionam tanto como legenda visual quanto como filtros liga/desliga.
 - **Linha do Tempo (`renderTimeline`):** sincroniza o slider duplo (`0 – 2.100 Ma`), presets de eras geológicas (`ERA_RANGES`) e marcos clicáveis (`milestones` em `i18n.js`).
 
-### 4.5 Painel de Detalhes Científicos (`js/drawer.js`)
+### 4.5 Painel de Detalhes Científicos (`js/drawer.js` e `js/mobile-sheet.js`)
 - Renderiza cabeçalho com ações rápidas (`focus-primary-btn` para Paraná–Etendeka/Serra Geral, enquadramento completo e cópia do link `#province=...`), grade de 4 KPIs e 3 abas:
   1. **Características (`overview`):** visão geral, subunidades estratigráficas (`subunits`), litologias/geoquímica, geodinâmica, impactos ambientais/extinções, recursos minerais e barras de escala relativa.
-  2. **Trabalhos (`publications`):** busca interna (atualiza apenas `#pub-cards-list` no evento `input` para preservar o foco do campo), filtro por tags temáticas, link DOI/Scholar e cópia para área de transferência em **APA** (`formatApa`) e **BibTeX** (`formatBibtex`).
+  2. **Trabalhos (`publications`):** busca interna (atualiza apenas `#pub-cards-list` via `setState` com `reason='drawer-pub-search'` para preservar o foco do campo), filtro por tags temáticas, link DOI/Scholar e cópia para área de transferência em **APA** (`formatApa`) e **BibTeX** (`formatBibtex`).
   3. **Comparar & Dados (`compare`):** tabela comparativa lado a lado com qualquer outra LIP (tendo Paraná–Etendeka como comparação padrão ao visualizar outras províncias) e download client-side via `Blob` de `<id>-lipedia.json` e `<id>.geojson`.
+- No mobile (`<= 900px`), `js/mobile-sheet.js` gerencia o bottom-sheet em 3 níveis (`peek` ~86px, `half` ~48dvh padrão e `full` ~calc(100dvh - 72px)) via gestos verticais ou botões, mantendo scroll unificado dentro de `.drawer-scroll-mobile`.
 
 ### 4.6 Camada de Estilos (`css/`)
 Ordem de carregamento em `index.html`:
 1. `css/tokens.css` — variáveis CSS (`--surface-*`, `--lip-*`, `--era-*`, `--explorer-width`, `--drawer-width`) e reset global.
-2. `css/layout.css` — posicionamento fixo do HUD superior, sidebar esquerda, timeline inferior, drawer direito e media queries (`1320px`, `1180px`, `900px`, onde o drawer se transforma em *bottom-sheet* mobile).
+2. `css/layout.css` — posicionamento fixo do HUD superior, sidebar esquerda, timeline inferior, drawer direito e media queries (`1320px`, `1180px`, `900px`).
 3. `css/components.css` — aparência granular de botões, cards, badges, sliders, tooltips, abas, tabelas e modal.
 4. `css/notice.css` — estilos específicos do modal de aviso inicial de projeto em andamento (`#wip-modal`).
+5. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
 
 ---
 
@@ -199,7 +203,7 @@ Use esta tabela para encontrar rapidamente onde editar cada parte do sistema:
 | **Mudar textos da interface ou adicionar um 3º idioma** | `js/i18n.js` (`STRINGS`) + botões em `index.html` | Elementos estáticos usam `data-i18n`, `data-i18n-placeholder` e `data-i18n-title`. |
 | **Criar uma nova aba ou métrica no painel da província** | `js/drawer.js` (`renderDrawer`, `bindDrawerEvents`) + `js/i18n.js` | Eventos internos do drawer usam delegação em `#drawer-content`. |
 | **Ajustar filtros, ordenação ou linha do tempo** | `js/state.js` (`isProvinceVisible`, `getFilteredProvinces`) e `js/controls.js` | Qualquer novo filtro no store reflete automaticamente na sidebar e no mapa via `subscribe`. |
-| **Ajustar layout desktop/mobile ou sobreposições** | `css/layout.css` e `css/components.css` | Breakpoints ativos: `1320px`, `1180px` e `900px`. |
+| **Ajustar layout desktop/mobile ou sobreposições** | `css/layout.css`, `css/mobile.css`, `css/components.css` e `js/mobile-sheet.js` | Breakpoints ativos: `1320px`, `1180px`, `900px` e `440px`. |
 
 ---
 
@@ -208,3 +212,4 @@ Use esta tabela para encontrar rapidamente onde editar cada parte do sistema:
 | Data | Versão | Descrição da Mudança |
 | :--- | :---: | :--- |
 | **2026-12-02** | `1.0` | Arquitetura inicial zero-build em ES Modules + MapLibre GL JS v5 (2D/3D), 4 mapas base Esri sem API key, dados separados (`lips.geojson`, `provinces.json`, `publications.json`) com 18 LIPs e 62 publicações (destaque para Paraná–Etendeka / Grupo Serra Geral), interface bilíngue PT/EN e validador `scripts/validate_data.py`. |
+| **2026-12-03** | `1.1` | Experiência mobile dedicada via `css/mobile.css` e `js/mobile-sheet.js`: bottom-sheet em 3 níveis (`peek`/`half`/`full`) com arraste e scroll unificado, HUD em linha única com busca/camadas em popover, timeline recolhível e exclusividade entre catálogo e detalhes da LIP. |

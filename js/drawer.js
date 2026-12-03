@@ -254,52 +254,54 @@ function renderCompareTab(prov, lang) {
           .join('')}
       </select>
 
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th>${t('colMetric', lang)}</th>
-            <th>${escapeHtml(prov.acronym)}</th>
-            <th>${escapeHtml(other.acronym)}</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>${t('metricType', lang)}</td>
-            <td>${escapeHtml(t(`type_${prov.type}_short`, lang))}</td>
-            <td>${escapeHtml(t(`type_${other.type}_short`, lang))}</td>
-          </tr>
-          <tr>
-            <td>${t('metricAge', lang)}</td>
-            <td class="mono">~${prov.ageMa.peak} Ma</td>
-            <td class="mono">~${other.ageMa.peak} Ma</td>
-          </tr>
-          <tr>
-            <td>${t('metricArea', lang)}</td>
-            <td class="mono">${formatArea(prov.areaKm2, lang)}</td>
-            <td class="mono">${formatArea(other.areaKm2, lang)}</td>
-          </tr>
-          <tr>
-            <td>${t('metricOrigArea', lang)}</td>
-            <td class="mono">${formatArea(prov.originalAreaKm2, lang)}</td>
-            <td class="mono">${formatArea(other.originalAreaKm2, lang)}</td>
-          </tr>
-          <tr>
-            <td>${t('metricVolume', lang)}</td>
-            <td class="mono">${formatVolume(prov.volumeKm3, lang)}</td>
-            <td class="mono">${formatVolume(other.volumeKm3, lang)}</td>
-          </tr>
-          <tr>
-            <td>${t('metricThickness', lang)}</td>
-            <td class="mono">${formatThickness(prov.maxThicknessM, lang)}</td>
-            <td class="mono">${formatThickness(other.maxThicknessM, lang)}</td>
-          </tr>
-          <tr>
-            <td>${t('metricPubs', lang)}</td>
-            <td class="mono">${pubsA}</td>
-            <td class="mono">${pubsB}</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>${t('colMetric', lang)}</th>
+              <th>${escapeHtml(prov.acronym)}</th>
+              <th>${escapeHtml(other.acronym)}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>${t('metricType', lang)}</td>
+              <td>${escapeHtml(t(`type_${prov.type}_short`, lang))}</td>
+              <td>${escapeHtml(t(`type_${other.type}_short`, lang))}</td>
+            </tr>
+            <tr>
+              <td>${t('metricAge', lang)}</td>
+              <td class="mono">~${prov.ageMa.peak} Ma</td>
+              <td class="mono">~${other.ageMa.peak} Ma</td>
+            </tr>
+            <tr>
+              <td>${t('metricArea', lang)}</td>
+              <td class="mono">${formatArea(prov.areaKm2, lang)}</td>
+              <td class="mono">${formatArea(other.areaKm2, lang)}</td>
+            </tr>
+            <tr>
+              <td>${t('metricOrigArea', lang)}</td>
+              <td class="mono">${formatArea(prov.originalAreaKm2, lang)}</td>
+              <td class="mono">${formatArea(other.originalAreaKm2, lang)}</td>
+            </tr>
+            <tr>
+              <td>${t('metricVolume', lang)}</td>
+              <td class="mono">${formatVolume(prov.volumeKm3, lang)}</td>
+              <td class="mono">${formatVolume(other.volumeKm3, lang)}</td>
+            </tr>
+            <tr>
+              <td>${t('metricThickness', lang)}</td>
+              <td class="mono">${formatThickness(prov.maxThicknessM, lang)}</td>
+              <td class="mono">${formatThickness(other.maxThicknessM, lang)}</td>
+            </tr>
+            <tr>
+              <td>${t('metricPubs', lang)}</td>
+              <td class="mono">${pubsA}</td>
+              <td class="mono">${pubsB}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
     <section class="info-block">
@@ -346,68 +348,91 @@ export function renderDrawer() {
       ? `<button type="button" class="action-pill" id="focus-primary-btn">⌖ ${t('focusSerraGeral', lang)}</button>`
       : '';
 
+  const isPeek = state.drawerSnap === 'peek';
+  const isFull = state.drawerSnap === 'full';
+  const minLabel = isPeek ? t('sheetExpand', lang) : t('sheetCollapse', lang);
+  const maxLabel = isFull ? t('sheetCollapse', lang) : t('sheetExpand', lang);
+
   content.innerHTML = `
-    <div class="drawer-header">
-      <div class="drawer-header-top">
-        <div class="badge-row">
-          <span class="type-badge" style="color:${typeColor};background:${typeColor}22;border-color:${typeColor}55">
-            ${escapeHtml(t(`type_${prov.type}`, lang))}
-          </span>
-          ${prov.featured ? `<span class="pcard-badge featured">★ ${t('featuredBadge', lang)}</span>` : ''}
+    <div class="sheet-handle-bar" aria-label="${escapeHtml(t('sheetDragAria', lang))}">
+      <div class="sheet-drag-pill" aria-hidden="true"></div>
+      <div class="sheet-bar-row">
+        <div class="sheet-bar-meta">
+          <span class="chip-swatch" style="background:${typeColor}"></span>
+          <span class="sheet-bar-title">${escapeHtml(pick(prov.name, lang))}</span>
+          <span class="sheet-bar-age">~${prov.ageMa.peak} Ma</span>
         </div>
-        <div class="drawer-actions">
-          <button type="button" class="icon-btn" id="drawer-close-btn" aria-label="Fechar">&times;</button>
+        <div class="sheet-bar-actions">
+          <button type="button" class="icon-btn" id="sheet-min-btn" title="${escapeHtml(minLabel)}" aria-label="${escapeHtml(minLabel)}">${isPeek ? '▲' : '▼'}</button>
+          <button type="button" class="icon-btn" id="sheet-max-btn" title="${escapeHtml(maxLabel)}" aria-label="${escapeHtml(maxLabel)}">${isFull ? '↙' : '↗'}</button>
+          <button type="button" class="icon-btn" id="sheet-close-btn" aria-label="${escapeHtml(t('closePanel', lang))}">&times;</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-scroll-mobile">
+      <div class="drawer-header">
+        <div class="drawer-header-top">
+          <div class="badge-row">
+            <span class="type-badge" style="color:${typeColor};background:${typeColor}22;border-color:${typeColor}55">
+              ${escapeHtml(t(`type_${prov.type}`, lang))}
+            </span>
+            ${prov.featured ? `<span class="pcard-badge featured">★ ${t('featuredBadge', lang)}</span>` : ''}
+          </div>
+          <div class="drawer-actions">
+            <button type="button" class="icon-btn" id="drawer-close-btn" aria-label="${escapeHtml(t('closePanel', lang))}">&times;</button>
+          </div>
+        </div>
+
+        <h2 class="drawer-title">${escapeHtml(pick(prov.name, lang))}</h2>
+        <p class="drawer-region">${escapeHtml(pick(prov.region, lang))}</p>
+
+        <div class="drawer-quick-links">
+          ${focusSerraBtn}
+          <button type="button" class="action-pill" id="fit-province-btn">⤢ ${t('fitFullProvince', lang)}</button>
+          <button type="button" class="action-pill" id="share-province-btn">🔗 ${t('shareLink', lang)}</button>
         </div>
       </div>
 
-      <h2 class="drawer-title">${escapeHtml(pick(prov.name, lang))}</h2>
-      <p class="drawer-region">${escapeHtml(pick(prov.region, lang))}</p>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">${t('kpiArea', lang)}</div>
+          <div class="kpi-value">${formatArea(prov.areaKm2, lang)}</div>
+          <div class="kpi-sub">${t('kpiOrigArea', lang)}: ${formatArea(prov.originalAreaKm2, lang)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${t('kpiAge', lang)}</div>
+          <div class="kpi-value">~${prov.ageMa.peak} Ma</div>
+          <div class="kpi-sub">${escapeHtml(pick(prov.geologicalPeriod, lang))}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${t('kpiVolume', lang)}</div>
+          <div class="kpi-value">${formatVolume(prov.volumeKm3, lang)}</div>
+          <div class="kpi-sub">${t('kpiDuration', lang)}: ~${prov.ageMa.durationMyr} Myr</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">${t('kpiThickness', lang)}</div>
+          <div class="kpi-value">${formatThickness(prov.maxThicknessM, lang)}</div>
+          <div class="kpi-sub">${prov.ageMa.min}–${prov.ageMa.max} Ma</div>
+        </div>
+      </div>
 
-      <div class="drawer-quick-links">
-        ${focusSerraBtn}
-        <button type="button" class="action-pill" id="fit-province-btn">⤢ ${t('fitFullProvince', lang)}</button>
-        <button type="button" class="action-pill" id="share-province-btn">🔗 ${t('shareLink', lang)}</button>
+      <div class="drawer-tabs" role="tablist">
+        <button type="button" role="tab" class="tab-btn ${activeTab === 'overview' ? 'is-active' : ''}" data-drawer-tab="overview">
+          ${t('tabOverview', lang)}
+        </button>
+        <button type="button" role="tab" class="tab-btn ${activeTab === 'publications' ? 'is-active' : ''}" data-drawer-tab="publications">
+          ${t('tabPublications', lang)}
+          <span class="tab-count">${pubsCount}</span>
+        </button>
+        <button type="button" role="tab" class="tab-btn ${activeTab === 'compare' ? 'is-active' : ''}" data-drawer-tab="compare">
+          ${t('tabCompare', lang)}
+        </button>
       </div>
-    </div>
 
-    <div class="kpi-grid">
-      <div class="kpi-card">
-        <div class="kpi-label">${t('kpiArea', lang)}</div>
-        <div class="kpi-value">${formatArea(prov.areaKm2, lang)}</div>
-        <div class="kpi-sub">${t('kpiOrigArea', lang)}: ${formatArea(prov.originalAreaKm2, lang)}</div>
+      <div class="drawer-body">
+        ${tabBody}
       </div>
-      <div class="kpi-card">
-        <div class="kpi-label">${t('kpiAge', lang)}</div>
-        <div class="kpi-value">~${prov.ageMa.peak} Ma</div>
-        <div class="kpi-sub">${escapeHtml(pick(prov.geologicalPeriod, lang))}</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">${t('kpiVolume', lang)}</div>
-        <div class="kpi-value">${formatVolume(prov.volumeKm3, lang)}</div>
-        <div class="kpi-sub">${t('kpiDuration', lang)}: ~${prov.ageMa.durationMyr} Myr</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">${t('kpiThickness', lang)}</div>
-        <div class="kpi-value">${formatThickness(prov.maxThicknessM, lang)}</div>
-        <div class="kpi-sub">${prov.ageMa.min}–${prov.ageMa.max} Ma</div>
-      </div>
-    </div>
-
-    <div class="drawer-tabs" role="tablist">
-      <button type="button" role="tab" class="tab-btn ${activeTab === 'overview' ? 'is-active' : ''}" data-drawer-tab="overview">
-        ${t('tabOverview', lang)}
-      </button>
-      <button type="button" role="tab" class="tab-btn ${activeTab === 'publications' ? 'is-active' : ''}" data-drawer-tab="publications">
-        ${t('tabPublications', lang)}
-        <span class="tab-count">${pubsCount}</span>
-      </button>
-      <button type="button" role="tab" class="tab-btn ${activeTab === 'compare' ? 'is-active' : ''}" data-drawer-tab="compare">
-        ${t('tabCompare', lang)}
-      </button>
-    </div>
-
-    <div class="drawer-body">
-      ${tabBody}
     </div>
   `;
 }
@@ -493,8 +518,8 @@ export function bindDrawerEvents(cbs) {
   // Live search inside Publications tab without losing input focus
   content.addEventListener('input', (e) => {
     if (e.target.id === 'pub-search-input') {
+      setState({ pubSearchQuery: e.target.value }, 'drawer-pub-search');
       const state = getState();
-      state.pubSearchQuery = e.target.value;
       const listEl = document.getElementById('pub-cards-list');
       if (listEl && state.selectedProvinceId) {
         listEl.innerHTML = buildPublicationsCardsHtml(state.selectedProvinceId);

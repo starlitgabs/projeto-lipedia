@@ -13,6 +13,7 @@ import {
 } from './map.js';
 import { applyStaticI18n, renderExplorer, renderTimeline, bindControls } from './controls.js';
 import { renderDrawer, bindDrawerEvents } from './drawer.js';
+import { initMobileSheet } from './mobile-sheet.js';
 
 let toastTimer = null;
 
@@ -30,8 +31,31 @@ function showToast(message) {
 function syncShellClasses() {
   const shell = document.getElementById('app');
   if (!shell) return;
-  const { explorerOpen } = getState();
+  const {
+    explorerOpen,
+    drawerSnap,
+    mobileTimelineOpen,
+    mobileSearchOpen,
+    mobileLayersOpen,
+  } = getState();
+
   shell.classList.toggle('explorer-collapsed', !explorerOpen);
+  shell.classList.toggle('sheet-peek', drawerSnap === 'peek');
+  shell.classList.toggle('sheet-half', drawerSnap === 'half');
+  shell.classList.toggle('sheet-full', drawerSnap === 'full');
+  shell.classList.toggle('mobile-timeline-open', mobileTimelineOpen);
+  shell.classList.toggle('mobile-search-open', mobileSearchOpen);
+  shell.classList.toggle('mobile-layers-open', mobileLayersOpen);
+
+  const backdrop = document.getElementById('mobile-backdrop');
+  if (backdrop) {
+    backdrop.hidden = window.innerWidth > 900 || !(explorerOpen || mobileSearchOpen || mobileLayersOpen);
+  }
+
+  const minBtn = document.getElementById('sheet-min-btn');
+  const maxBtn = document.getElementById('sheet-max-btn');
+  if (minBtn) minBtn.textContent = drawerSnap === 'peek' ? '▲' : '▼';
+  if (maxBtn) maxBtn.textContent = drawerSnap === 'full' ? '↙' : '↗';
 }
 
 function updateUrlHash(provinceId) {
@@ -47,12 +71,18 @@ function selectProvince(provinceId, options = {}) {
   if (!prov) return;
 
   const isSame = state.selectedProvinceId === provinceId;
+  const isMobile = window.innerWidth <= 900;
   setState(
     {
       selectedProvinceId: provinceId,
       activeTab: options.tab || (isSame ? state.activeTab : 'overview'),
       pubTopicFilter: isSame ? state.pubTopicFilter : 'all',
       pubSearchQuery: isSame ? state.pubSearchQuery : '',
+      drawerSnap: isMobile ? 'half' : state.drawerSnap,
+      explorerOpen: isMobile ? false : state.explorerOpen,
+      mobileSearchOpen: false,
+      mobileLayersOpen: false,
+      mobileTimelineOpen: false,
     },
     'select-province'
   );
@@ -106,9 +136,31 @@ async function bootstrap() {
     onToast: showToast,
   });
 
+  initMobileSheet({
+    onClose: closeDrawer,
+    onSnapChange: (snap) => {
+      if (snap !== 'full') {
+        const prov = getState().provincesById.get(getState().selectedProvinceId);
+        if (prov) setTimeout(() => fitProvinceBounds(prov, prov.id === 'parana-etendeka'), 180);
+      }
+    },
+  });
+
   // Subscribe UI and map layers to state changes
   subscribe((_state, reason) => {
     syncShellClasses();
+    if (
+      reason === 'drawer-pub-search' ||
+      reason === 'sheet-snap' ||
+      reason === 'mobile-hud' ||
+      reason === 'mobile-backdrop'
+    ) {
+      return;
+    }
+    if (reason === 'mobile-timeline') {
+      renderTimeline();
+      return;
+    }
     if (reason === 'lang' || reason === 'data-loaded') {
       applyStaticI18n();
     }
