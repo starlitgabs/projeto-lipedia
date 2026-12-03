@@ -71,7 +71,22 @@ function parseInitialHash() {
   return match ? match[1] : null;
 }
 
+function bindWipNotice() {
+  const wipModal = document.getElementById('wip-modal');
+  if (!wipModal) return;
+  const dismiss = () => {
+    wipModal.hidden = true;
+  };
+  document.getElementById('wip-close-btn')?.addEventListener('click', dismiss);
+  document.getElementById('wip-confirm-btn')?.addEventListener('click', dismiss);
+  wipModal.addEventListener('click', (e) => {
+    if (e.target === wipModal) dismiss();
+  });
+}
+
 async function bootstrap() {
+  applyStaticI18n();
+  bindWipNotice();
   // Initialize interactive map immediately while JSON data loads
   initMap('map', (pid) => selectProvince(pid));
 
@@ -103,9 +118,14 @@ async function bootstrap() {
     syncMapData();
   });
 
-  // Keyboard shortcuts (Escape closes modal or drawer)
+  // Keyboard shortcuts (Escape closes notice/about modal or drawer)
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
+    const wipModal = document.getElementById('wip-modal');
+    if (wipModal && !wipModal.hidden) {
+      wipModal.hidden = true;
+      return;
+    }
     const aboutModal = document.getElementById('about-modal');
     if (aboutModal && !aboutModal.hidden) {
       aboutModal.hidden = true;

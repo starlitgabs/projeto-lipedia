@@ -1,6 +1,6 @@
 # Arquitetura do Projeto — LIPedia
 
-> **Documento vivo (Política de Atualização):** Este arquivo descreve a arquitetura vigente do **LIPedia** e serve como guia principal de navegação no repositório. **Ele deve ser atualizado em todo commit ou tarefa que altere a arquitetura do projeto** — incluindo criação, remoção ou renomeação de módulos/diretórios, mudanças no schema dos arquivos de dados, alterações no fluxo de estado, novas camadas de mapa, novas dependências ou mudanças na estratégia de build/deploy.
+> **Documento vivo (Exclusivo de Arquitetura | Limite: ≤ 250 linhas):** Este arquivo descreve **exclusivamente** a arquitetura vigente do **LIPedia** e serve como guia técnico de navegação no repositório. Regras de desenvolvimento, padrões e limites operacionais ficam em [AGENTS.md](AGENTS.md). **Atualize este documento em todo commit ou tarefa que altere a arquitetura do projeto** — incluindo criação, remoção ou renomeação de módulos/diretórios, mudanças no schema dos arquivos de dados, alterações no fluxo de estado, novas camadas de mapa, novas dependências ou mudanças na estratégia de build/deploy.
 
 ---
 
@@ -24,16 +24,19 @@ O **LIPedia** é uma aplicação web estática (**zero-build**), bilíngue (`PT-
 ## 2. Mapa de Arquivos e Diretórios
 
 ```text
-d:\projeto-lipedia\
+projeto-lipedia/
 ├── index.html                  # Shell HTML, carregamento do MapLibre GL JS, fontes e containers de UI
 ├── README.md                   # Guia rápido de uso local, contribuição de dados e deploy estático
-├── architecture.md             # Este documento (arquitetura, fluxos e guia de localização no código)
+├── GEMINI.md                   # Ponto de entrada padrão de IA (referencia AGENTS.md e architecture.md)
+├── AGENTS.md                   # Regras do projeto, restrições, limites de linhas e validações para agentes
+├── architecture.md             # Este documento (exclusivo para arquitetura, fluxos e contratos)
 ├── LICENSE                     # Licença MIT do projeto
 │
 ├── css/
 │   ├── tokens.css              # Design System: fontes, cores de superfícies, paleta por Tipo de LIP e Era Geológica
 │   ├── layout.css              # Grid/posicionamento full-bleed (mapa, HUD superior, sidebar, timeline, drawer e breakpoints)
-│   └── components.css          # Estilos visuais dos componentes (cards, chips, slider duplo, tooltip, abas, publicações, modal, toast)
+│   ├── components.css          # Estilos visuais dos componentes (cards, chips, slider duplo, tooltip, abas, publicações, modal, toast)
+│   └── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
 │
 ├── js/
 │   ├── app.js                  # Entry point: bootstrap, fetch dos dados, coordenação entre módulos, URL hash e atalhos de teclado
@@ -154,6 +157,7 @@ Ordem de carregamento em `index.html`:
 1. `css/tokens.css` — variáveis CSS (`--surface-*`, `--lip-*`, `--era-*`, `--explorer-width`, `--drawer-width`) e reset global.
 2. `css/layout.css` — posicionamento fixo do HUD superior, sidebar esquerda, timeline inferior, drawer direito e media queries (`1320px`, `1180px`, `900px`, onde o drawer se transforma em *bottom-sheet* mobile).
 3. `css/components.css` — aparência granular de botões, cards, badges, sliders, tooltips, abas, tabelas e modal.
+4. `css/notice.css` — estilos específicos do modal de aviso inicial de projeto em andamento (`#wip-modal`).
 
 ---
 

@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/notice.css" />
 </head>
 <body>
   <div id="app" class="app-shell">
@@ -202,6 +203,25 @@
           <button id="about-close-btn" class="icon-btn" type="button" aria-label="Fechar">&times;</button>
         </div>
         <div id="about-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Work-in-Progress Entry Notice Modal -->
+    <div id="wip-modal" class="modal-backdrop wip-backdrop" role="dialog" aria-modal="true" aria-labelledby="wip-modal-title">
+      <div class="modal-card wip-card">
+        <div class="modal-header">
+          <div class="wip-title-wrap">
+            <span class="wip-badge" data-i18n="wipBadge">Em desenvolvimento</span>
+            <h2 id="wip-modal-title" data-i18n="wipModalTitle">Aviso sobre o projeto</h2>
+          </div>
+          <button id="wip-close-btn" class="icon-btn" type="button" aria-label="Fechar">&times;</button>
+        </div>
+        <div class="modal-body wip-body">
+          <p class="wip-message" data-i18n="wipMessage">Este é um projeto em andamento, o site está sujeito a bugs e inconsistências em alguns dados.</p>
+          <div class="wip-actions">
+            <button id="wip-confirm-btn" class="wip-confirm-btn" type="button" data-i18n="wipConfirm">Entendi, acessar o mapa</button>
+          </div>
+        </div>
       </div>
     </div>
 

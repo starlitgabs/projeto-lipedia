@@ -32,6 +32,10 @@ export const STRINGS = {
     resetView: 'Resetar visão global',
     aboutTitle: 'Sobre o LIPedia',
     aboutModalTitle: 'Sobre o LIPedia — Atlas de Grandes Províncias Ígneas',
+    wipBadge: 'Em desenvolvimento',
+    wipModalTitle: 'Aviso sobre o projeto',
+    wipMessage: 'Este é um projeto em andamento, o site está sujeito a bugs e inconsistências em alguns dados.',
+    wipConfirm: 'Entendi, acessar o mapa',
 
     statProvinces: 'Províncias',
     statArea: 'M km²',
@@ -173,6 +177,10 @@ export const STRINGS = {
     resetView: 'Reset global view',
     aboutTitle: 'About LIPedia',
     aboutModalTitle: 'About LIPedia — Large Igneous Provinces Atlas',
+    wipBadge: 'Work in progress',
+    wipModalTitle: 'Project notice',
+    wipMessage: 'This is a work-in-progress project; the site is subject to bugs and inconsistencies in some data.',
+    wipConfirm: 'Got it, explore map',
 
     statProvinces: 'Provinces',
     statArea: 'M km²',
