@@ -49,11 +49,24 @@
     padding: 6px 8px;
     gap: 6px;
     flex-wrap: nowrap;
+    pointer-events: auto;
+    background: var(--surface-glass);
+    backdrop-filter: var(--blur-glass);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-hud);
   }
 
   .hud-left,
   .hud-right {
+    min-height: 0;
+    padding: 0;
     gap: 5px;
+    background: transparent;
+    backdrop-filter: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   /* Collapsible mobile search bar below HUD */
@@ -63,6 +76,7 @@
     top: 62px;
     left: 8px;
     right: 8px;
+    min-height: 0;
     max-width: none;
     z-index: 34;
     padding: 8px;
