@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "parana-etendeka",
+    "featured": true,
+    "acronym": "PEIP / GSG",
+    "type": "cfb",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 134.5,
+      "min": 132.0,
+      "max": 135.5,
+      "durationMyr": 2.5
+    },
+    "areaKm2": 1200000,
+    "originalAreaKm2": 1500000,
+    "volumeKm3": 1700000,
+    "maxThicknessM": 1750,
+    "bbox": [-58.5, -33.2, 16.0, -14.0],
+    "focusBbox": [-58.5, -33.0, -46.2, -16.2],
+    "name": {
+      "pt": "Província Paraná–Etendeka (Grupo Serra Geral)",
+      "en": "Paraná–Etendeka Province (Serra Geral Group)"
+    },
+    "region": {
+      "pt": "Bacia do Paraná (Brasil, Paraguai, Uruguai, Argentina) e Margem de Etendeka (Namíbia e Angola)",
+      "en": "Paraná Basin (Brazil, Paraguay, Uruguay, Argentina) & Etendeka Margin (Namibia and Angola)"
+    },
+    "geologicalPeriod": {
+      "pt": "Cretáceo Inferior (Valanginiano–Hauteriviano)",
+      "en": "Early Cretaceous (Valanginian–Hauterivian)"
+    },
+    "summary": {
+      "pt": "Uma das maiores e mais bem preservadas províncias de derrames basálticos continentais do Fanerozoico, dividida pela abertura do Oceano Atlântico Sul. Cerca de 95% do volume preservado ocorre na América do Sul como o Grupo Serra Geral (Bacia do Paraná), alcançando até 1.750 m de espessura no centro-norte da bacia, enquanto o segmento conjugado de Etendeka aflora na Namíbia e sudoeste de Angola. Destaca-se pela clássica província bimodal (basaltos toleíticos de baixo e alto TiO₂ e expressivos derrames/domos silicáticos tipo Palmas e Chapecó) e pelos grandes enxames de diques de Ponta Grossa, Serra do Mar e Florianópolis.",
+      "en": "One of the largest and best-preserved Phanerozoic continental flood basalt provinces, rifted apart during the opening of the South Atlantic Ocean. Roughly 95% of its preserved volume lies in South America as the Serra Geral Group (Paraná Basin), reaching up to 1,750 m thick in the basin depocenter, whereas the conjugate Etendeka segment crops out in Namibia and southwestern Angola. It is renowned for its bimodal volcanism (low-Ti and high-Ti tholeiitic basalts plus voluminous Palmas and Chapecó silicic units) and major dike swarms (Ponta Grossa, Serra do Mar, Florianópolis)."
+    },
+    "lithology": {
+      "pt": "Predomínio de basaltos e andesitos basálticos toleíticos (~97% em volume), subdivididos em magmatipos de Baixo-Ti (Gramado, Esmeralda, Ribeira — dominantes no sul) e Alto-Ti (Pitanga, Paranapanema, Urubici — dominantes no norte e centro-norte), além de ~3% de rochas ácidas (riolitos e dacitos das suítes Palmas/baixo-Ti e Chapecó/alto-Ti), intercalações areníticas eólicas da Formação Botucatu, soleiras de diabásio e enxames de diques máficos.",
+      "en": "Dominated by tholeiitic basalts and basaltic andesites (~97% by volume), classified into Low-Ti magma types (Gramado, Esmeralda, Ribeira — dominant in the south) and High-Ti magma types (Pitanga, Paranapanema, Urubici — dominant in the north), accompanied by ~3% silicic volcanic rocks (Palmas low-Ti and Chapecó high-Ti rhyolites/dacites), interbedded Botucatu aeolian sandstones, diabase sills, and mafic dike swarms."
+    },
+    "geodynamics": {
+      "pt": "Associada à ruptura do supercontinente Gondwana Ocidental e à abertura do Atlântico Sul, envolvendo a interação entre o manto litosférico subcontinental enriquecido (SCLM) e a anomalia térmica atribuída à pluma de Tristão da Cunha / Gough. A extrusão principal do Grupo Serra Geral ocorreu em pulso extremamente rápido (~1–2 Myr por volta de 134,5 Ma), com propagação fissural alimentada por enxames de diques como o Arco de Ponta Grossa.",
+      "en": "Linked to the breakup of Western Gondwana and opening of the South Atlantic, driven by interaction between enriched subcontinental lithospheric mantle (SCLM) and the thermal anomaly attributed to the Tristan da Cunha / Gough plume. Peak extrusion of the Serra Geral Group occurred rapidly (~1–2 Myr around 134.5 Ma), largely fed by fissure eruptions and dike swarms such as the Ponta Grossa Arch."
+    },
+    "environmentalImpact": {
+      "pt": "Embora contemporânea ou ligeiramente posterior à perturbação isotópica de carbono do Evento Weissert (Valanginiano), datações U-Pb de alta precisão em zircões das unidades ácidas do Grupo Serra Geral indicam que o clímax magmático (134,5–133,5 Ma) não disparou diretamente o início do Weissert, mas influenciou perturbações climáticas regionais, desertificação do paleo-deserto Botucatu e anomalias hidrotermais.",
+      "en": "Although broadly close to the Valanginian Weissert carbon isotope excursion, high-precision U–Pb zircon dating of Serra Geral silicic units demonstrates that peak volcanism (134.5–133.5 Ma) postdated the onset of the Weissert Event, while still driving regional atmospheric perturbations, burial of the Botucatu erg, and widespread hydrothermal activity."
+    },
+    "mineralResources": {
+      "pt": "Mundialmente famosa pelos depósitos de geodos de ametista e ágata (região de Ametista do Sul/RS e Artigas/Uruguai) formados em derrames pahoehoe e rubbly pahoehoe das formações inferiores do Grupo Serra Geral; também abriga o Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos, brita/rochas ornamentais e o manto protetor do Aquífero Guarani.",
+      "en": "World-famous for amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) hosted within lower Serra Geral pahoehoe and rubbly pahoehoe lava flows; also hosts the fractured Serra Geral Aquifer System, native copper occurrences, construction aggregates, and forms the confining cap rock over the Guarani Aquifer."
+    },
+    "subunits": [
+      {
+        "name": {
+          "pt": "Grupo Serra Geral — Fm. Torres & Vale do Sol (Baixo-Ti / Gramado)",
+          "en": "Serra Geral Group — Torres & Vale do Sol Fms (Low-Ti / Gramado)"
+        },
+        "detail": {
+          "pt": "Derrames pahoehoe compostos e tabulares na base sul da bacia, interagindo com dunas eólicas da Fm. Botucatu; principais hospedeiros dos geodos de ametista.",
+          "en": "Compound pahoehoe and tabular flows at the southern base, interacting with Botucatu aeolian dunes; primary hosts of amethyst geodes."
+        }
+      },
+      {
+        "name": {
+          "pt": "Grupo Serra Geral — Fm. Pitanga & Paranapanema (Alto-Ti)",
+          "en": "Serra Geral Group — Pitanga & Paranapanema Fms (High-Ti)"
+        },
+        "detail": {
+          "pt": "Espessos derrames basálticos tabulares enriquecidos em TiO₂ (>2%) e elementos incompatíveis, predominantes no norte do PR, SP, MS, MG, GO e Paraguai.",
+          "en": "Thick tabular flood basalts enriched in TiO₂ (>2%) and incompatible elements, dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay."
+        }
+      },
+      {
+        "name": {
+          "pt": "Grupo Serra Geral — Fm. Esmeralda & Urubici",
+          "en": "Serra Geral Group — Esmeralda & Urubici Units"
+        },
+        "detail": {
+          "pt": "Esmeralda (baixo-Ti tardio) recobre áreas centrais/sul; Urubici (alto-Ti, alto-Sr) ocorre na porção sudeste de SC/RS com correlação direta à unidade Khumib na Namíbia.",
+          "en": "Esmeralda (late low-Ti) caps central-southern areas; Urubici (high-Ti, high-Sr) crops out in SE Santa Catarina/RS and correlates directly with the Khumib unit in Namibia."
+        }
+      },
+      {
+        "name": {
+          "pt": "Unidades Ácidas — Palmas (Baixo-Ti) & Chapecó (Alto-Ti)",
+          "en": "Silicic Units — Palmas (Low-Ti) & Chapecó (High-Ti)"
+        },
+        "detail": {
+          "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura (reomórficos/efusivos) no topo da pilha vulcânica; correlatos diretos aos quartz-latitos de Etendeka.",
+          "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile; direct trans-Atlantic correlates of the Etendeka quartz latites."
+        }
+      },
+      {
+        "name": {
+          "pt": "Segmento Etendeka (Namíbia & Angola)",
+          "en": "Etendeka Segment (Namibia & Angola)"
+        },
+        "detail": {
+          "pt": "Basaltos Tafelkop/Awahab, quartz-latitos Goboboseb/Springbok e complexos anelares anorogênicos (Brandberg, Messum, Erongo) na margem africana conjugada.",
+          "en": "Tafelkop/Awahab basalts, Goboboseb/Springbok quartz latites, and anorogenic ring complexes (Brandberg, Messum, Erongo) along the conjugate African margin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "siberian-traps",
+    "featured": false,
+    "acronym": "STLIP",
+    "type": "cfb",
+    "era": "paleozoic",
+    "ageMa": {
+      "peak": 251.9,
+      "min": 250.2,
+      "max": 252.3,
+      "durationMyr": 2.0
+    },
+    "areaKm2": 2500000,
+    "originalAreaKm2": 7000000,
+    "volumeKm3": 4000000,
+    "maxThicknessM": 3500,
+    "bbox": [68.0, 56.0, 122.0, 74.0],
+    "name": {
+      "pt": "Trapps da Sibéria",
+      "en": "Siberian Traps"
+    },
+    "region": {
+      "pt": "Cráton Siberiano e Bacia da Sibéria Ocidental (Rússia)",
+      "en": "Siberian Craton & West Siberian Basin (Russia)"
+    },
+    "geologicalPeriod": {
+      "pt": "Limite Permiano–Triássico",
+      "en": "Permian–Triassic Boundary"
+    },
+    "summary": {
+      "pt": "A maior província de derrames basálticos continentais conhecida no registro Fanerozoico. Suas lavas, depósitos piroclásticos e vastos complexos de soleiras intrudiram espessas sequências evaporíticas e carboníferas da Bacia de Tunguska, desencadeando a maior extinção em massa da história da Terra.",
+      "en": "The largest known Phanerozoic continental flood basalt province. Its lavas, volcaniclastic deposits, and vast sill complexes intruded thick coal-bearing and evaporitic strata of the Tunguska Basin, triggering Earth's most severe mass extinction."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos continentais, picritos, meimechitos alcalinos, abundantes tufos e brechas basálticas (especialmente na base) e um imenso sistema de soleiras e intrusões gabro-doleríticas diferenciadas (ex.: Noril'sk–Talnakh).",
+      "en": "Continental tholeiitic basalts, picrites, alkaline meimechites, abundant basaltic tuffs and breccias (especially near the base), and an immense network of differentiated gabbro-dolerite sills and intrusions (e.g., Noril'sk–Talnakh)."
+    },
+    "geodynamics": {
+      "pt": "Atribuída ao impacto de uma grande cabeça de pluma mantélica sob a litosfera cratônica siberiana, com contribuição substancial de crosta oceânica reciclada na fonte mantélica e mínima extensão litosférica inicial.",
+      "en": "Attributed to the impingement of a massive mantle plume head beneath the Siberian Craton, with significant recycled oceanic crust in the mantle source and limited initial lithospheric extension."
+    },
+    "environmentalImpact": {
+      "pt": "Principal gatilho da Extinção em Massa do Fim do Permiano (~251,9 Ma), eliminando ~81% das espécies marinhas e ~70% dos vertebrados terrestres devido à desgaseificação magmática e metamorfismo de contato de carvão, evaporitos e carbonatos (CO₂, CH₄, SO₂ e halocarbonos).",
+      "en": "Primary trigger of the End-Permian Mass Extinction (~251.9 Ma), eliminating ~81% of marine species and ~70% of terrestrial vertebrates via magmatic degassing and contact metamorphism of coal, evaporites, and carbonates (CO₂, CH₄, SO₂, and halocarbons)."
+    },
+    "mineralResources": {
+      "pt": "Abriga os maiores depósitos mundiais de Ni–Cu–EGP (elementos do grupo da platina) em Noril'sk–Talnakh, além de depósitos de magnetita/ferro (Angara–Ilim) e grafita metamórfica.",
+      "en": "Hosts the world's premier Ni–Cu–PGE (platinum-group element) sulfide deposits at Noril'sk–Talnakh, alongside major magnetite iron-ore pipes (Angara–Ilim) and contact-metamorphic graphite."
+    },
+    "subunits": [
+      {
+        "name": { "pt": "Planalto de Putorana", "en": "Putorana Plateau" },
+        "detail": {
+          "pt": "Núcleo efusivo principal com até 3.500 m de basaltos toleíticos empilhados em degraus.",
+          "en": "Main effusive core preserving up to 3,500 m of stepped tholeiitic basalt flows."
+        }
+      },
+      {
+        "name": { "pt": "Distrito de Noril'sk–Talnakh", "en": "Noril'sk–Talnakh District" },
+        "detail": {
+          "pt": "Sequência vulcânica completa e intrusões máficas mineralizadas em Ni–Cu–EGP por assimilação de evaporitos.",
+          "en": "Complete volcanic stratigraphy and Ni–Cu–PGE-bearing mafic intrusions formed via evaporite assimilation."
+        }
+      },
+      {
+        "name": { "pt": "Província de Maymecha–Kotuy", "en": "Maymecha–Kotuy Province" },
+        "detail": {
+          "pt": "Rochas ultramáficas alcalinas, meimechitos, carbonatitos e nefelinitos no flanco nordeste.",
+          "en": "Alkaline ultramafic rocks, meimechites, carbonatites, and nephelinites on the northeastern flank."
+        }
+      }
+    ]
+  },
+  {
+    "id": "deccan-traps",
+    "featured": false,
+    "acronym": "DT",
+    "type": "cfb",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 66.0,
+      "min": 65.4,
+      "max": 66.4,
+      "durationMyr": 0.9
+    },
+    "areaKm2": 500000,
+    "originalAreaKm2": 1500000,
+    "volumeKm3": 1300000,
+    "maxThicknessM": 2000,
+    "bbox": [69.0, 15.5, 82.0, 24.5],
+    "name": {
+      "pt": "Trapps do Decão",
+      "en": "Deccan Traps"
+    },
+    "region": {
+      "pt": "Planalto do Decão, Índia Centro-Ocidental (Maharashtra, Gujarat, Madhya Pradesh)",
+      "en": "Deccan Plateau, West-Central India (Maharashtra, Gujarat, Madhya Pradesh)"
+    },
+    "geologicalPeriod": {
+      "pt": "Limite Cretáceo–Paleogeno (K–Pg)",
+      "en": "Cretaceous–Paleogene Boundary (K–Pg)"
+    },
+    "summary": {
+      "pt": "Imensa província vulcânica basáltica que cobre grande parte da Índia centro-ocidental, formando os escarpamentos dos Gates Ocidentais. Erupções colossais ocorreram em pulsos que atravessam exatamente o limite Cretáceo–Paleogeno (66,0 Ma), interagindo com o impacto de Chicxulub.",
+      "en": "Immense flood basalt province covering much of west-central India and forming the dramatic Western Ghats escarpment. Colossal eruptive pulses straddle the Cretaceous–Paleogene boundary (66.0 Ma), overlapping with the Chicxulub bolide impact."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos continentais organizados em extensos derrames compostos pahoehoe e derrames simples tabulares, intercalados por finos horizontes de 'boles' (paleossolos intemperizados) e raros basaltos alcalinos e riolitos em Gujarat.",
+      "en": "Continental tholeiitic basalts arranged in thick compound pahoehoe and simple tabular sheet flows, interbedded with red/green 'bole' paleosols and minor alkaline basalts and rhyolites in Gujarat."
+    },
+    "geodynamics": {
+      "pt": "Gerada durante a rápida deriva para norte da Placa Indiana sobre a pluma mantélica de Reunião, precedendo o rifteamento entre a Índia e o microcontinente das Seychelles.",
+      "en": "Generated during the rapid northward drift of the Indian Plate over the Réunion mantle plume, preceding rifting between India and the Seychelles microcontinent."
+    },
+    "environmentalImpact": {
+      "pt": "Fortemente debatida como co-responsável pelo estresse ambiental do limite K–Pg: emissões maciças de CO₂ e SO₂ causaram aquecimento no Maastrichtiano tardio e acidificação oceânica, amplificando os efeitos catastróficos do impacto de Chicxulub.",
+      "en": "Widely debated as a co-driver of K–Pg boundary environmental stress: massive CO₂ and SO₂ outgassing induced late Maastrichtian warming and ocean acidification, compounding the catastrophic Chicxulub impact."
+    },
+    "mineralResources": {
+      "pt": "Famosa mundialmente por zeólitas secundárias de qualidade museológica (apofilita, estilbita, heulandita, escolecita) em cavidades de derrames, além de bauxitas lateríticas desenvolvidas sobre basaltos.",
+      "en": "Globally renowned for museum-grade secondary zeolites (apophyllite, stilbite, heulandite, scolecite) in flow cavities, as well as lateritic bauxite deposits weathered from basalts."
+    },
+    "subunits": [
+      {
+        "name": { "pt": "Subgrupo Kalsubai", "en": "Kalsubai Subgroup" },
+        "detail": {
+          "pt": "Unidade basal pré-K–Pg (~2 km de espessura), rica em derrames pahoehoe compostos (Fm. Jawhar a Thakurvadi).",
+          "en": "Pre-K–Pg basal sequence (~2 km thick) dominated by compound pahoehoe flows (Jawhar to Thakurvadi Fms)."
+        }
+      },
+      {
+        "name": { "pt": "Subgrupo Lonavala", "en": "Lonavala Subgroup" },
+        "detail": {
+          "pt": "Sequência intermediária marcando transição de composição mantélica e regime eruptivo (Fm. Khandala e Bushe).",
+          "en": "Intermediate sequence recording shifts in mantle contamination and eruptive style (Khandala and Bushe Fms)."
+        }
+      },
+      {
+        "name": { "pt": "Subgrupo Wai", "en": "Wai Subgroup" },
+        "detail": {
+          "pt": "Mais de 50% do volume total da província (Fm. Poladpur, Ambenali, Mahabaleshwar), em derrames simples de altíssima taxa efusiva ao redor e logo após o K–Pg.",
+          "en": "Over 50% of total province volume (Poladpur, Ambenali, Mahabaleshwar Fms) erupted as huge sheet flows across and immediately after the K–Pg boundary."
+        }
+      }
+    ]
+  },
+  {
+    "id": "camp",
+    "featured": false,
+    "acronym": "CAMP",
+    "type": "cfb",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 201.5,
+      "min": 200.9,
+      "max": 201.6,
+      "durationMyr": 0.7
+    },
+    "areaKm2": 11000000,
+    "originalAreaKm2": 11000000,
+    "volumeKm3": 3000000,
+    "maxThicknessM": 600,
+    "bbox": [-82.0, -10.0, 2.0, 46.0],
+    "name": {
+      "pt": "Província Magmática do Atlântico Central (CAMP)",
+      "en": "Central Atlantic Magmatic Province (CAMP)"
+    },
+    "region": {
+      "pt": "América do Norte (Leste), América do Sul (Norte/Amazônia e Parnaíba), África Ocidental e Península Ibérica",
+      "en": "Eastern North America, Northern South America (Amazonas/Parnaíba), West Africa, and Iberia"
+    },
+    "geologicalPeriod": {
+      "pt": "Limite Triássico–Jurássico (T–J)",
+      "en": "Triassic–Jurassic Boundary (T–J)"
+    },
+    "summary": {
+      "pt": "A província ígnea de maior extensão areal original da Terra (~11 milhões de km²), hoje fragmentada em quatro continentes. Embora a erosão tenha removido boa parte dos derrames originais, seus enxames de diques gigantescos e soleiras preservadas (como nas bacias do Amazonas, Solimões e Parnaíba no Brasil, bacia de Newark nos EUA e bacia de Taoudenni na África) documentam a ruptura inicial da Pangeia.",
+      "en": "Earth's most aerially extensive LIP (~11 million km² originally), now dispersed across four continents. Although erosion removed much of the lava cover, giant dike swarms and extensive sills (including the Amazonas, Solimões, and Parnaíba basins in Brazil, Newark Supergroup in the USA, and Taoudenni Basin in Africa) record the initial breakup of Pangaea."
+    },
+    "lithology": {
+      "pt": "Basaltos e diabásios toleíticos de baixo-Ti (dominantes, com assinatura crustal enriquecida) e alto-Ti (subordinados, ex.: Guiana, Suriname, Bacia do Parnaíba), ocorrendo majoritariamente como soleiras intrusivas, diques de centenas de quilômetros e derrames preservados em bacias rifte.",
+      "en": "Dominantly low-Ti tholeiitic basalts and diabases with enriched crustal-like signatures, plus subordinate high-Ti varieties (e.g., Guianas, Parnaíba Basin), preserved mainly as massive sills, hundred-kilometer-long dikes, and rift-basin lava flows."
+    },
+    "geodynamics": {
+      "pt": "Marca o início da fragmentação da Pangeia e abertura do Oceano Atlântico Central. Modelos debatem o papel combinado de isolamento térmico sob o supercontinente, delaminação litosférica e uma pluma mantélica.",
+      "en": "Marks the onset of Pangaea breakup and Central Atlantic opening. Geodynamic models debate the interplay of supercontinental thermal insulation, edge-driven convection, and a mantle plume."
+    },
+    "environmentalImpact": {
+      "pt": "Causa principal da Extinção em Massa do Fim do Triássico (~201,56 Ma), demonstrada por datações U-Pb de altíssima precisão sincronizando os primeiros pulsos da CAMP (incluindo soleiras na Amazônia e Marrocos) com a crise biótica marinha e terrestre que abriu espaço para a radiação dos dinossauros.",
+      "en": "Primary cause of the End-Triassic Mass Extinction (~201.56 Ma), verified by high-precision U–Pb dates synchronizing the earliest CAMP pulses (including Amazonian sills and Moroccan basalts) with the biotic crisis that preceded dinosaur ecological dominance."
+    },
+    "mineralResources": {
+      "pt": "Importante papel na maturação térmica de hidrocarbonetos (sistemas petrolíferos não convencionais em bacias paleozoicas como Solimões e Amazonas), além de ocorrências menores de ferro-titânio e pedreiras de diabásio.",
+      "en": "Crucial driver of hydrocarbon thermal maturation in Paleozoic basins (such as Solimões and Amazonas), alongside minor Fe–Ti occurrences and widespread construction aggregate quarries."
+    }
+  },
+  {
+    "id": "ontong-java",
+    "featured": false,
+    "acronym": "OJP",
+    "type": "oceanic_plateau",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 122.0,
+      "min": 90.0,
+      "max": 124.0,
+      "durationMyr": 3.0
+    },
+    "areaKm2": 1900000,
+    "originalAreaKm2": 4500000,
+    "volumeKm3": 44000000,
+    "maxThicknessM": 33000,
+    "bbox": [152.0, -11.5, 172.0, 5.5],
+    "name": {
+      "pt": "Platô Oceânico Ontong Java",
+      "en": "Ontong Java Oceanic Plateau"
+    },
+    "region": {
+      "pt": "Oceano Pacífico Equatorial Sudoeste (nordeste das Ilhas Salomão)",
+      "en": "Southwestern Equatorial Pacific Ocean (northeast of the Solomon Islands)"
+    },
+    "geologicalPeriod": {
+      "pt": "Cretáceo Inferior (Aptiano)",
+      "en": "Early Cretaceous (Aptian)"
+    },
+    "summary": {
+      "pt": "O maior platô oceânico da Terra em área e volume crustal, com crosta basáltica atingindo até ~33 km de espessura. Evidências tectônicas indicam que formou originalmente uma 'super-LIP' contínua junto aos platôs Manihiki e Hikurangi ('Ontong Java Nui') antes de ser fragmentado por espalhamento oceânico.",
+      "en": "Earth's largest oceanic plateau by area and crustal volume, with basaltic crust reaching up to ~33 km thick. Tectonic reconstructions indicate it originally formed a single 'super-LIP' together with the Manihiki and Hikurangi plateaus ('Ontong Java Nui') prior to seafloor-spreading breakup."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos submarinos (pillow lavas e derrames maciços em lençol) notavelmente homogêneos (séries Kwaimbaita e Kroenke), com baixo K₂O, cobertos por mais de 1 km de sedimentos pelágicos carbonáticos e tufos hialoclásticos (expostos parcialmente em Malaita).",
+      "en": "Remarkably homogeneous submarine tholeiitic basalts (pillow lavas and massive sheet flows of the Kwaimbaita and Kroenke types), capped by >1 km of pelagic carbonate oozes and hyaloclastic tuffs (partially obducted on Malaita Island)."
+    },
+    "geodynamics": {
+      "pt": "Interpretado classicamente como produto de altíssimo grau de fusão parcial (~30%) de uma cabeça de pluma mantélica (possivelmente Louisville) ou fusão próxima a uma junção tríplice de dorsais oceânicas no Pacífico Cretácico.",
+      "en": "Classically interpreted as high-degree (~30%) partial melting of a massive mantle plume head (possibly Louisville) or melting near a Cretaceous Pacific ridge–ridge–ridge triple junction."
+    },
+    "environmentalImpact": {
+      "pt": "Fortemente correlacionado ao Evento Anóxico Oceânico do Aptiano Inferior (OAE-1a / Evento Selli, ~120 Ma), promovendo aquecimento global, fertilização por metais-traço hidrotermais, anoxia marinha generalizada e deposição de folhelhos negros.",
+      "en": "Strongly linked to the Early Aptian Oceanic Anoxic Event (OAE-1a / Selli Event, ~120 Ma), driving global warming, hydrothermal trace-metal fertilization, widespread marine anoxia, and black shale deposition."
+    },
+    "mineralResources": {
+      "pt": "Crostas ferromanganesíferas ricas em cobalto em montes submarinos adjacentes e expressivo valor científico como laboratório natural para crosta oceânica espessa e subducção bloqueada.",
+      "en": "Cobalt-rich ferromanganese crusts on adjacent seamounts, alongside immense scientific value as a natural laboratory for thickened oceanic crust and subduction choking."
+    }
+  },
+  {
+    "id": "karoo-ferrar",
+    "featured": false,
+    "acronym": "KF",
+    "type": "cfb",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 183.0,
+      "min": 182.3,
+      "max": 183.6,
+      "durationMyr": 1.0
+    },
+    "areaKm2": 3000000,
+    "originalAreaKm2": 3500000,
+    "volumeKm3": 2500000,
+    "maxThicknessM": 1600,
+    "bbox": [17.0, -82.0, 170.0, -15.0],
+    "focusBbox": [18.0, -33.5, 36.0, -16.5],
+    "name": {
+      "pt": "Província Karoo–Ferrar",
+      "en": "Karoo–Ferrar Province"
+    },
+    "region": {
+      "pt": "África Austral (África do Sul, Lesoto, Botsuana, Zimbábue, Moçambique) e Montanhas Transantárticas (Antártida)",
+      "en": "Southern Africa (South Africa, Lesotho, Botswana, Zimbabwe, Mozambique) & Transantarctic Mountains (Antarctica)"
+    },
+    "geologicalPeriod": {
+      "pt": "Jurássico Inferior (Toarciano)",
+      "en": "Early Jurassic (Toarcian)"
+    },
+    "summary": {
+      "pt": "Vasta província magmática bimodal que acompanhou a ruptura inicial entre o Gondwana Oriental e Ocidental. Combina os derrames e complexos de soleiras do Karoo na África Austral (incluindo o Planalto do Drakensberg/Lesoto) com o cinturão linear de mais de 3.500 km de soleiras e basaltos Kirkpatrick da Província Ferrar na Antártida e Tasmânia.",
+      "en": "Vast bimodal magmatic province accompanying the initial breakup of Eastern and Western Gondwana. Combines the Karoo flood basalts and extensive sill complexes of Southern Africa (including the Drakensberg/Lesotho highlands) with the >3,500 km linear belt of Ferrar sills and Kirkpatrick basalts in Antarctica and Tasmania."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos de baixo-Ti (Lesoto/Drakensberg e Ferrar) e alto-Ti (Lebombo/Mwenezi), riolitos espessos na Monoclinal de Lebombo, picritos, enxames de diques gigantes (ex.: Okavango) e o vasto Complexo de Soleiras de Dolerito do Karoo.",
+      "en": "Low-Ti (Lesotho/Drakensberg and Ferrar) and high-Ti (Lebombo/Mwenezi) tholeiitic basalts, thick rhyolites along the Lebombo Monocline, picrites, giant dike swarms (e.g., Okavango), and the vast Karoo Dolerite Sill Complex."
+    },
+    "geodynamics": {
+      "pt": "Relacionada à pluma mantélica de Karoo/Bouvet sob o sul do Gondwana para o segmento Karoo, combinada com transporte lateral de magma por milhares de quilômetros ou fusão de manto modificado por subducção ao longo da margem proto-pacífica para o segmento Ferrar.",
+      "en": "Linked to the Karoo/Bouvet mantle plume beneath southern Gondwana for the Karoo sector, combined with long-distance lateral magma transport or melting of subduction-modified mantle along the proto-Pacific margin for the Ferrar sector."
+    },
+    "environmentalImpact": {
+      "pt": "Sincronizada por datações U-Pb com o Evento Anóxico Oceânico do Toarciano (T-OAE, ~183 Ma), provocando aquecimento abrupto (~6–8 °C), excursão negativa de δ¹³C pela liberação de metano/CO₂ (incluindo intrusão de soleiras em folhelhos ricos em matéria orgânica do Karoo) e extinção marinha de segundo porte.",
+      "en": "U–Pb synchronized with the Toarcian Oceanic Anoxic Event (T-OAE, ~183 Ma), causing abrupt warming (~6–8 °C), a major negative δ¹³C excursion from thermogenic methane/CO₂ release (sills intruding organic-rich Karoo shales), and a second-order marine extinction."
+    },
+    "mineralResources": {
+      "pt": "Mineralizações de Ni–Cu–EGP em intrusões acamadadas (Insizwa/Mount Ayliff) e importante controle térmico sobre camadas de carvão e potencial de gás de folhelho na Bacia do Karoo.",
+      "en": "Ni–Cu–PGE mineralization in layered intrusions (Insizwa/Mount Ayliff) and major thermal control over coal rank and shale-gas systems in the Karoo Basin."
+    }
+  },
+  {
+    "id": "naip",
+    "featured": false,
+    "acronym": "NAIP",
+    "type": "volcanic_margin",
+    "era": "cenozoic",
+    "ageMa": {
+      "peak": 56.0,
+      "min": 53.0,
+      "max": 62.0,
+      "durationMyr": 6.0
+    },
+    "areaKm2": 1300000,
+    "originalAreaKm2": 1800000,
+    "volumeKm3": 6600000,
+    "maxThicknessM": 6000,
+    "bbox": [-56.0, 54.0, 12.0, 76.0],
+    "name": {
+      "pt": "Província Ígnea do Atlântico Norte (NAIP)",
+      "en": "North Atlantic Igneous Province (NAIP)"
+    },
+    "region": {
+      "pt": "Groenlândia Oriental e Ocidental, Islândia, Ilhas Faroé, Escócia (Ilhas Hébridas), Irlanda do Norte e Margem Norueguesa",
+      "en": "East & West Greenland, Iceland, Faroe Islands, NW Scotland (Hebrides), Northern Ireland, and Norwegian Margin"
+    },
+    "geologicalPeriod": {
+      "pt": "Paleoceno–Eoceno Inferior",
+      "en": "Paleocene–Early Eocene"
+    },
+    "summary": {
+      "pt": "Arquétipo mundial de Margem Passiva Vulcânica, formada em duas fases principais (~62–58 Ma pré-ruptura e ~56–54 Ma sin-ruptura) durante a abertura do Atlântico Norte sobre a pluma da Islândia — cujo hotspot permanece ativo hoje. Inclui formações icônicas como a Calçada dos Gigantes (Giant's Causeway) e a intrusão de Skaergaard.",
+      "en": "Global archetype of a Volcanic Rifted Margin, emplaced in two main phases (~62–58 Ma pre-breakup and ~56–54 Ma syn-breakup) during North Atlantic opening above the Iceland plume — which remains active today. Includes iconic sites such as the Giant's Causeway and the Skaergaard intrusion."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos continentais e oceânicos, picritos ricos em MgO (Baffin/Groenlândia Ocidental), sequências submarinas de refletores mergulhantes para o mar (SDRs — Seaward-Dipping Reflectors), intrusões gabróicas acamadadas (Skaergaard, Rum) e centros ígneos subvulcânicos ácidos.",
+      "en": "Continental and oceanic tholeiitic basalts, MgO-rich picrites (Baffin/West Greenland), massive submarine Seaward-Dipping Reflector (SDR) sequences, layered gabbro intrusions (Skaergaard, Rum), and silicic central complexes."
+    },
+    "geodynamics": {
+      "pt": "Resultado da interação entre a pluma mantélica da Islândia e o rifteamento litosférico entre a Groenlândia e a Eurásia, produzindo crosta ígnea espessada ao longo das margens conjugadas e da Cadeia Groenlândia–Islândia–Faroé.",
+      "en": "Product of interaction between the Iceland mantle plume and continental rifting between Greenland and Eurasia, generating thick magmatic margins and the Greenland–Iceland–Faroe Ridge."
+    },
+    "environmentalImpact": {
+      "pt": "O segundo grande pulso eruptivo (~56 Ma) e complexos de chaminés hidrotermais na Bacia de Vøring/Møre (Noruega) são apontados como um dos principais disparadores do Máximo Térmico do Paleoceno–Eoceno (PETM), quando as temperaturas globais subiram 5–8 °C.",
+      "en": "The second major eruptive pulse (~56 Ma) and hydrothermal vent complexes in the Vøring/Møre basins (Norway) are widely linked to triggering the Paleocene–Eocene Thermal Maximum (PETM), when global temperatures spiked by 5–8 °C."
+    },
+    "mineralResources": {
+      "pt": "Mineralizações de Au–Pd–Pt na intrusão acamadada de Skaergaard (Groenlândia), recursos geotérmicos excepcionais na Islândia e influência crítica em bacias petrolíferas do Atlântico Nordeste.",
+      "en": "Au–Pd–Pt mineralization in the Skaergaard layered intrusion (Greenland), world-class geothermal energy in Iceland, and major controls on NE Atlantic petroleum systems."
+    }
+  },
+  {
+    "id": "columbia-river",
+    "featured": false,
+    "acronym": "CRBG",
+    "type": "cfb",
+    "era": "cenozoic",
+    "ageMa": {
+      "peak": 16.2,
+      "min": 6.0,
+      "max": 16.7,
+      "durationMyr": 0.8
+    },
+    "areaKm2": 210000,
+    "originalAreaKm2": 210000,
+    "volumeKm3": 210000,
+    "maxThicknessM": 4000,
+    "bbox": [-124.2, 42.0, -115.5, 48.2],
+    "name": {
+      "pt": "Grupo de Basaltos do Rio Colúmbia",
+      "en": "Columbia River Basalt Group"
+    },
+    "region": {
+      "pt": "Noroeste dos Estados Unidos (Washington, Oregon, Idaho e norte de Nevada)",
+      "en": "Pacific Northwest, USA (Washington, Oregon, Idaho, and northern Nevada)"
+    },
+    "geologicalPeriod": {
+      "pt": "Mioceno (Burdigaliano–Langhiano)",
+      "en": "Miocene (Burdigalian–Langhian)"
+    },
+    "summary": {
+      "pt": "A província de derrames basálticos continentais mais jovem, mais bem exposta e mais detalhadamente mapeada do planeta. Apesar de menor em volume que outras LIPs, >90% de seus 210.000 km³ foram extrudidos em menos de 1 milhão de anos, com derrames individuais percorrendo mais de 600 km até o Oceano Pacífico.",
+      "en": "Earth's youngest, best-exposed, and most finely resolved continental flood basalt province. Though smaller in total volume than older LIPs, >90% of its 210,000 km³ erupted in under 1 Myr, with individual flows traveling over 600 km to the Pacific coast."
+    },
+    "lithology": {
+      "pt": "Basaltos e andesitos basálticos toleíticos (mais de 350 derrames mapeados individualmente), exibindo notáveis disjunções colunares ('entablature' e 'colonnade'), alimentados pelos enxames de diques Chief Joseph e Steens.",
+      "en": "Tholeiitic basalts and basaltic andesites (>350 individually mapped lava flows) displaying classic columnar jointing (colonnade and entablature), fed by the Chief Joseph and Steens dike swarms."
+    },
+    "geodynamics": {
+      "pt": "Associada à chegada da cabeça da pluma mantélica de Yellowstone atrás da zona de subducção de Cascadia, interagindo com a placa subductada de Farallon/Juan de Fuca e extensão de retroarco.",
+      "en": "Associated with arrival of the Yellowstone mantle plume head inboard of the Cascadia subduction zone, interacting with the subducting Farallon/Juan de Fuca slab and back-arc extension."
+    },
+    "environmentalImpact": {
+      "pt": "Coincide temporalmente com o Ótimo Climático do Mioceno Médio (MMCO, ~16,5–15 Ma), com picos de CO₂ atmosférico e aquecimento global moderado coincidentes com o clímax eruptivo dos basaltos Grande Ronde.",
+      "en": "Temporally coincident with the Mid-Miocene Climatic Optimum (MMCO, ~16.5–15 Ma), with elevated atmospheric CO₂ and global warmth overlapping the peak eruption of the Grande Ronde Basalt."
+    },
+    "mineralResources": {
+      "pt": "Sistemas aquíferos basálticos estratégicos para a agricultura do Noroeste do Pacífico, estudos de armazenamento geológico de CO₂ por mineralização em basaltos (projeto Wallula) e agregados industriais.",
+      "en": "Strategic basalt aquifer systems supporting Pacific Northwest agriculture, pioneer field tests for permanent CO₂ mineralization in basalt (Wallula project), and industrial aggregates."
+    },
+    "subunits": [
+      {
+        "name": { "pt": "Basaltos Steens e Imnaha", "en": "Steens & Imnaha Basalts" },
+        "detail": {
+          "pt": "Fases iniciais (~16,7–16,3 Ma) ricas em plagioclásio grosso (Imnaha) no SE de Oregon e Idaho.",
+          "en": "Earliest eruptive phases (~16.7–16.3 Ma), including coarse plagioclase-phyric Imnaha flows in SE Oregon and Idaho."
+        }
+      },
+      {
+        "name": { "pt": "Basalto Grande Ronde", "en": "Grande Ronde Basalt" },
+        "detail": {
+          "pt": "Responde por ~72% de todo o volume da província, extrudido em apenas ~400 mil anos (~16,3–15,9 Ma).",
+          "en": "Accounts for ~72% of the entire province volume, erupted in only ~400 kyr (~16.3–15.9 Ma)."
+        }
+      },
+      {
+        "name": { "pt": "Basaltos Wanapum e Saddle Mountains", "en": "Wanapum & Saddle Mountains Basalts" },
+        "detail": {
+          "pt": "Fases tardias decrescentes (15,9–6 Ma), com derrames canalizados por paleovales até o Pacífico.",
+          "en": "Waning late-stage eruptions (15.9–6 Ma), including valley-filling flows reaching the Pacific Ocean."
+        }
+      }
+    ]
+  },
+  {
+    "id": "kerguelen",
+    "featured": false,
+    "acronym": "KP",
+    "type": "oceanic_plateau",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 119.0,
+      "min": 95.0,
+      "max": 120.0,
+      "durationMyr": 25.0
+    },
+    "areaKm2": 2200000,
+    "originalAreaKm2": 2500000,
+    "volumeKm3": 25000000,
+    "maxThicknessM": 25000,
+    "bbox": [64.0, -64.0, 86.0, -45.0],
+    "name": {
+      "pt": "Platô Oceânico de Kerguelen",
+      "en": "Kerguelen Oceanic Plateau"
+    },
+    "region": {
+      "pt": "Oceano Índico Sul (Arquipélago de Kerguelen, Ilhas Heard e McDonald)",
+      "en": "Southern Indian Ocean (Kerguelen Archipelago, Heard and McDonald Islands)"
+    },
+    "geologicalPeriod": {
+      "pt": "Cretáceo (Aptiano–Cenomaniano)",
+      "en": "Cretaceous (Aptian–Cenomanian)"
+    },
+    "summary": {
+      "pt": "Segundo maior platô oceânico do planeta, erguendo-se mais de 3 km acima da planície abissal do Oceano Índico Sul. Diferentemente do Ontong Java, contém blocos de crosta continental delaminada (ex.: Banco Elan) e evidencia atividade prolongada da pluma de Kerguelen, que também gerou os Trapps de Rajmahal (Índia) e a Cadeia Ninetyeast.",
+      "en": "Earth's second-largest oceanic plateau, rising >3 km above the Southern Indian Ocean abyssal plain. Unlike Ontong Java, it incorporates fragments of continental crust (e.g., Elan Bank) and records long-lived Kerguelen plume activity, also tied to the Rajmahal Traps (India) and Ninetyeast Ridge."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos (muitos eruptidos em ambiente subaéreo no Cretáceo, conforme perfurações do ODP), basaltos alcalinos cenozoicos (Ilhas Kerguelen/Heard), traquitos e raras lentes de conglomerados com clastos de gnaisse continental.",
+      "en": "Tholeiitic basalts (many subaerially erupted during the Cretaceous as revealed by ODP drilling), Cenozoic alkali basalts (Kerguelen/Heard islands), trachytes, and rare fluvial conglomerates bearing continental gneiss clasts."
+    },
+    "geodynamics": {
+      "pt": "Formado pela pluma mantélica de Kerguelen logo após a separação entre Índia, Austrália e Antártida, evoluindo de um grande platô cretácico (Sul, Central e Norte) até o vulcanismo de hotspot ainda ativo na Ilha Heard.",
+      "en": "Built by the Kerguelen mantle plume shortly after India–Australia–Antarctica breakup, evolving from a colossal Cretaceous plateau (Southern, Central, Northern) to ongoing hotspot volcanism at Heard Island."
+    },
+    "environmentalImpact": {
+      "pt": "Sua fase inicial (~119–118 Ma) sobrepõe-se ao final do Evento Anóxico Oceânico Aptiano (OAE-1a) e a grande emersão subaérea do platô influenciou padrões de circulação oceânica do Oceano Índico primitivo.",
+      "en": "Its initial pulse (~119–118 Ma) overlaps the Aptian OAE-1a interval, and widespread subaerial emergence altered early Indian Ocean gateways and circulation patterns."
+    },
+    "mineralResources": {
+      "pt": "Reserva marinha e laboratório geológico-oceanográfico de referência para interações pluma-dorsal e reciclagem de litosfera continental em bacias oceânicas.",
+      "en": "Protected marine area and benchmark geological laboratory for plume–ridge interaction and continental lithosphere recycling in ocean basins."
+    }
+  },
+  {
+    "id": "emeishan",
+    "featured": false,
+    "acronym": "ELIP",
+    "type": "cfb",
+    "era": "paleozoic",
+    "ageMa": {
+      "peak": 259.5,
+      "min": 257.0,
+      "max": 260.5,
+      "durationMyr": 2.0
+    },
+    "areaKm2": 300000,
+    "originalAreaKm2": 500000,
+    "volumeKm3": 600000,
+    "maxThicknessM": 5000,
+    "bbox": [99.0, 22.0, 107.0, 30.5],
+    "name": {
+      "pt": "Trapps de Emeishan",
+      "en": "Emeishan Traps"
+    },
+    "region": {
+      "pt": "Sudoeste da China (Sichuan, Yunnan, Guizhou) e norte do Vietnã",
+      "en": "Southwestern China (Sichuan, Yunnan, Guizhou) and northern Vietnam"
+    },
+    "geologicalPeriod": {
+      "pt": "Permiano Médio–Superior (Limite Guadalupiano–Lopingiano)",
+      "en": "Middle–Late Permian (Guadalupian–Lopingian Boundary)"
+    },
+    "summary": {
+      "pt": "Província basáltica continental do Permiano situada na margem ocidental do Cráton do Yangtze. É famosa mundialmente por preservar evidências estratigráficas clássicas de soerguimento crustal pré-vulcânico em domo (~1 km de erosão do Calcário Maokou) previsto pela teoria de cabeças de pluma mantélica.",
+      "en": "Permian flood basalt province along the western margin of the Yangtze Craton. Globally famous for preserving classic stratigraphic evidence of pre-volcanic crustal doming (~1 km erosion of the Maokou Limestone) predicted by mantle plume-head models."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos de baixo-Ti e alto-Ti, picritos ricos em olivina (indicando altas temperaturas potenciais do manto), traquitos/riolitos, intrusões máfico-ultramáficas acamadadas (ex.: Panzhihua, Hongge) e sienitos.",
+      "en": "Low-Ti and high-Ti tholeiitic basalts, high-MgO picrites (indicating elevated mantle potential temperatures), trachytes/rhyolites, layered mafic–ultramafic intrusions (e.g., Panzhihua, Hongge), and syenites."
+    },
+    "geodynamics": {
+      "pt": "Exemplo-chave de pluma mantélica sob crosta continental, exibindo zoneamento concêntrico (zonas interna, intermediária e externa) definido pelo grau de erosão pré-eruptiva.",
+      "en": "Benchmark case of a mantle plume beneath continental lithosphere, displaying concentric inner, intermediate, and outer zones defined by pre-eruptive uplift and erosion."
+    },
+    "environmentalImpact": {
+      "pt": "Associada à Extinção do Fim do Guadalupiano (Capitaniano, ~259–260 Ma), que precedeu a grande extinção do Permiano–Triássico em cerca de 8 milhões de anos, afetando fortemente recifes e fusulinídeos marinhos.",
+      "en": "Linked to the End-Guadalupian (Capitanian) biotic crisis (~259–260 Ma), preceding the end-Permian extinction by ~8 Myr and severely impacting marine reefs and fusulinids."
+    },
+    "mineralResources": {
+      "pt": "Abriga gigantescos depósitos magmáticos de Fe–Ti–V (Panzhihua, Baima, Taihe) em intrusões acamadadas e depósitos de Ni–Cu–EGP (Limahe, Jinbaoshan).",
+      "en": "Hosts giant magmatic Fe–Ti–V oxide deposits (Panzhihua, Baima, Taihe) in layered gabbro intrusions as well as Ni–Cu–PGE sulfide deposits (Limahe, Jinbaoshan)."
+    }
+  },
+  {
+    "id": "afro-arabian",
+    "featured": false,
+    "acronym": "AALIP",
+    "type": "cfb",
+    "era": "cenozoic",
+    "ageMa": {
+      "peak": 30.0,
+      "min": 28.0,
+      "max": 31.0,
+      "durationMyr": 2.0
+    },
+    "areaKm2": 600000,
+    "originalAreaKm2": 750000,
+    "volumeKm3": 350000,
+    "maxThicknessM": 2000,
+    "bbox": [35.5, 5.5, 46.5, 16.5],
+    "name": {
+      "pt": "Província Afro-Árabe (Trapps da Etiópia–Iêmen)",
+      "en": "Afro-Arabian Province (Ethiopia–Yemen Traps)"
+    },
+    "region": {
+      "pt": "Planalto Etíope, Eritreia, Djibuti e Iêmen Ocidental",
+      "en": "Ethiopian Plateau, Eritrea, Djibouti, and Western Yemen"
+    },
+    "geologicalPeriod": {
+      "pt": "Oligoceno Inferior (Rupeliano)",
+      "en": "Early Oligocene (Rupelian)"
+    },
+    "summary": {
+      "pt": "Província de derrames basálticos e ignimbritos do Oligoceno que precedeu o rifteamento do Mar Vermelho, do Golfo de Áden e do Rifte Leste-Africano na Junção Tríplice de Afar. Permite observar in situ a transição entre magmatismo de pluma continental e a abertura ativa de um novo oceano.",
+      "en": "Oligocene flood basalt and ignimbrite province preceding the rifting of the Red Sea, Gulf of Aden, and East African Rift at the Afar Triple Junction. Provides an active natural laboratory for the transition from continental flood volcanism to nascent seafloor spreading."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos e transicionais (séries baixo-Ti e alto-Ti), picritos, cobertos por espessas sequências de ignimbritos riolíticos e traquíticos e sucedidos por grandes vulcões-escudo miocênicos.",
+      "en": "Tholeiitic and transitional basalts (low-Ti and high-Ti suites) and picrites, capped by thick rhyolitic and trachytic ignimbrites and succeeded by large Miocene shield volcanoes."
+    },
+    "geodynamics": {
+      "pt": "Gerada pela ascensão da pluma mantélica de Afar (conectada à superpluma africana), gerando soerguimento topográfico regional (>2.000 m) e enfraquecimento térmico da litosfera.",
+      "en": "Driven by the Afar mantle plume (rooted in the African LLSVP superplume), producing >2,000 m of regional dynamic uplift and thermal weakening of the lithosphere."
+    },
+    "environmentalImpact": {
+      "pt": "A emissão rápida de basaltos e grandes volumes de ignimbritos silicosos por volta de 30–29,5 Ma está associada a oscilações climáticas do Oligoceno e profundas mudanças hidrográficas e biogeográficas no nordeste da África.",
+      "en": "Rapid basalt extrusion and voluminous silicic ignimbrites around 30–29.5 Ma coincided with Oligocene climate oscillations and major drainage and biogeographic reorganization across NE Africa."
+    },
+    "mineralResources": {
+      "pt": "Importante potencial geotérmico ao longo do Rifte Etíope e Afar, além de depósitos de opala preciosa (Welo) formados em níveis riolíticos/ignimbríticos intemperizados.",
+      "en": "Major geothermal energy potential along the Main Ethiopian Rift and Afar, plus world-famous precious opal deposits (Welo) hosted in weathered rhyolitic ignimbrites."
+    }
+  },
+  {
+    "id": "caribbean-colombian",
+    "featured": false,
+    "acronym": "CCOP",
+    "type": "oceanic_plateau",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 90.0,
+      "min": 88.0,
+      "max": 94.0,
+      "durationMyr": 6.0
+    },
+    "areaKm2": 1000000,
+    "originalAreaKm2": 1500000,
+    "volumeKm3": 4500000,
+    "maxThicknessM": 20000,
+    "bbox": [-85.0, -2.5, -66.0, 20.0],
+    "name": {
+      "pt": "Platô Oceânico Caribe–Colômbia (CCOP)",
+      "en": "Caribbean–Colombian Oceanic Plateau (CCOP)"
+    },
+    "region": {
+      "pt": "Placa do Caribe (Bacias da Venezuela e Colômbia) e terrenos acrescionários na Colômbia, Equador, Costa Rica e Curaçao",
+      "en": "Caribbean Plate (Venezuela & Colombia Basins) and accreted terranes in Colombia, Ecuador, Costa Rica, and Curaçao"
+    },
+    "geologicalPeriod": {
+      "pt": "Cretáceo Superior (Turoniano–Coniaciano)",
+      "en": "Late Cretaceous (Turonian–Coniacian)"
+    },
+    "summary": {
+      "pt": "Grande platô oceânico formado no Oceano Pacífico (provavelmente sobre a pluma de Galápagos) e posteriormente inserido entre as Américas do Norte e do Sul, formando o embasamento espessado da Placa do Caribe e faixas acrescionárias nos Andes Setentrionais. A Ilha de Gorgona (Colômbia) preserva os únicos komatiítos fanerozoicos conhecidos da Terra.",
+      "en": "Major oceanic plateau formed in the Pacific (likely above the Galápagos plume) and subsequently transported between North and South America, forming the thickened Caribbean Plate basement and accreted terranes in the Northern Andes. Gorgona Island (Colombia) preserves Earth's only known Phanerozoic komatiites."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos submarinos, picritos e komatiítos de alto-MgO (Ilha de Gorgona), complexos gabróicos e peridotíticos acrescionados ao longo da Cordilheira Ocidental da Colômbia e Equador.",
+      "en": "Submarine tholeiitic basalts, picrites, and high-MgO komatiites (Gorgona Island), along with accreted gabbroic and peridotitic complexes along the Western Cordillera of Colombia and Ecuador."
+    },
+    "geodynamics": {
+      "pt": "Originado no Pacífico Oriental pela cabeça da pluma de Galápagos (~92–88 Ma); sua crosta espessa e flutuante resistiu à subducção normal, causando migração para leste no Caribe e acreção tectônica na margem andina.",
+      "en": "Originated in the eastern Pacific above the Galápagos plume head (~92–88 Ma); its thick, buoyant crust resisted normal subduction, driving eastward insertion into the Caribbean and tectonic accretion onto the Andean margin."
+    },
+    "environmentalImpact": {
+      "pt": "O pulso inicial (~94–93 Ma) coincide com o Evento Anóxico Oceânico do limite Cenomaniano–Turoniano (OAE-2 / Evento Bonarelli), um dos mais intensos episódios de anoxia marinha do Cretáceo.",
+      "en": "Its earliest phase (~94–93 Ma) coincides with the Cenomanian–Turonian Oceanic Anoxic Event (OAE-2 / Bonarelli Event), one of the Cretaceous's most severe marine anoxic crises."
+    },
+    "mineralResources": {
+      "pt": "Depósitos de laterita niquelífera (ex.: Cerro Matoso na Colômbia, associados a ultramáficas obductadas), ocorrências de ouro/cobre em terrenos acrescionários e selos estratigráficos em bacias caribenhas.",
+      "en": "Major nickel laterite deposits (e.g., Cerro Matoso in Colombia on obducted ultramafics), Cu–Au occurrences in accreted terranes, and petroleum-basin seals across the Caribbean."
+    }
+  },
+  {
+    "id": "shatsky-rise",
+    "featured": false,
+    "acronym": "SR",
+    "type": "oceanic_plateau",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 145.0,
+      "min": 130.0,
+      "max": 147.0,
+      "durationMyr": 15.0
+    },
+    "areaKm2": 530000,
+    "originalAreaKm2": 530000,
+    "volumeKm3": 4300000,
+    "maxThicknessM": 30000,
+    "bbox": [154.0, 30.0, 167.0, 42.0],
+    "name": {
+      "pt": "Elevação de Shatsky (Shatsky Rise)",
+      "en": "Shatsky Rise"
+    },
+    "region": {
+      "pt": "Oceano Pacífico Noroeste (~1.500 km a leste do Japão)",
+      "en": "Northwestern Pacific Ocean (~1,500 km east of Japan)"
+    },
+    "geologicalPeriod": {
+      "pt": "Limite Jurássico–Cretáceo",
+      "en": "Jurassic–Cretaceous Boundary"
+    },
+    "summary": {
+      "pt": "Terceiro maior platô oceânico do planeta, composto por três grandes maciços vulcânicos (Tamu, Ori e Shirshov) alinhados ao longo do trajeto de uma antiga junção tríplice de placas (Pacífico–Farallon–Izanagi). O Maciço Tamu constitui um dos maiores edifícios vulcânicos individuais conhecidos no Sistema Solar.",
+      "en": "Earth's third-largest oceanic plateau, comprising three massive volcanic edifices (Tamu, Ori, and Shirshov) aligned along the trace of a Jurassic–Cretaceous triple junction (Pacific–Farallon–Izanagi). Tamu Massif is among the largest single volcanic structures in the Solar System."
+    },
+    "lithology": {
+      "pt": "Basaltos toleíticos submarinos semelhantes a MORB enriquecidos (N-MORB a E-MORB), compostos por espessos derrames maciços em lençol e pillow lavas recuperados pela Expedição IODP 324.",
+      "en": "Submarine tholeiitic basalts ranging from N-MORB to E-MORB, composed of thick massive sheet flows and pillow lavas recovered by IODP Expedition 324."
+    },
+    "geodynamics": {
+      "pt": "Modelo-chave para a interação entre uma pluma mantélica e uma junção tríplice de dorsais oceânicas; anomalias magnéticas lineares atravessam o Maciço Tamu, indicando forte acoplamento com o espalhamento oceânico.",
+      "en": "Key natural model for plume–triple-junction interaction; linear seafloor magnetic anomalies cross Tamu Massif, demonstrating strong coupling with mid-ocean ridge spreading."
+    },
+    "environmentalImpact": {
+      "pt": "Formação durante a transição Jurássico–Cretáceo, contribuindo para variações de nível do mar global (eustasia tectônica) e fluxos hidrotermais no Oceano Panthalassa.",
+      "en": "Emplaced across the Jurassic–Cretaceous transition, contributing to long-term tectonic sea-level changes and hydrothermal fluxes into the Panthalassa Ocean."
+    },
+    "mineralResources": {
+      "pt": "Crostas ferromanganesíferas marinhas e referência geofísica/oceanográfica para estudos de estrutura crustal de platôs oceânicos (IODP Exp. 324).",
+      "en": "Marine ferromanganese crusts and premier geophysical benchmark for oceanic plateau crustal architecture (IODP Exp. 324)."
+    }
+  },
+  {
+    "id": "chon-aike",
+    "featured": false,
+    "acronym": "CASP",
+    "type": "silicic",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 168.0,
+      "min": 153.0,
+      "max": 188.0,
+      "durationMyr": 35.0
+    },
+    "areaKm2": 1000000,
+    "originalAreaKm2": 1700000,
+    "volumeKm3": 235000,
+    "maxThicknessM": 1500,
+    "bbox": [-73.5, -66.0, -58.0, -40.5],
+    "name": {
+      "pt": "Província Silicosa de Chon Aike",
+      "en": "Chon Aike Silicic LIP"
+    },
+    "region": {
+      "pt": "Patagônia (Argentina e Chile) e Península Antártica",
+      "en": "Patagonia (Argentina & Chile) and Antarctic Peninsula"
+    },
+    "geologicalPeriod": {
+      "pt": "Jurássico (Pliensbaquiano–Titoniano)",
+      "en": "Jurassic (Pliensbachian–Tithonian)"
+    },
+    "summary": {
+      "pt": "Uma das maiores Províncias Ígneas Silicosas (SLIPs) do Fanerozoico. Em contraste com LIPs basálticas, é dominada por enormes lençóis de ignimbritos riolíticos gerados por fusão crustal em larga escala durante a ruptura inicial do Gondwana (conectando temporalmente a província Karoo–Ferrar ao arco andino).",
+      "en": "One of the largest Phanerozoic Silicic Large Igneous Provinces (SLIPs). In contrast to basalt-dominated LIPs, it consists predominantly of colossal rhyolitic ignimbrite sheets generated by large-scale crustal anatexis during early Gondwana breakup, bridging the Karoo–Ferrar LIP and Andean subduction arc."
+    },
+    "lithology": {
+      "pt": "Ignimbritos riolíticos e dacíticos de alto volume (Formações Marifil, Chon Aike, El Quemado, Tobífera), lavas e domos riolíticos, tufos de queda e rochas intermediárias a máficas subordinadas.",
+      "en": "High-volume rhyolitic and dacitic ignimbrites (Marifil, Chon Aike, El Quemado, Tobífera formations), rhyolitic lavas and domes, fall tuffs, and subordinate intermediate-to-mafic rocks."
+    },
+    "geodynamics": {
+      "pt": "Evolução em três pulsos principais (V1 ~188–178 Ma, V2 ~172–162 Ma, V3 ~157–153 Ma) migrando para oeste, controlada inicialmente pelo impacto térmico da pluma de Karoo e subsequentemente por extensão de retroarco na margem proto-pacífica.",
+      "en": "Evolved in three major pulses (V1 ~188–178 Ma, V2 ~172–162 Ma, V3 ~157–153 Ma) migrating westward, driven initially by thermal input from the Karoo plume and subsequently by back-arc extension along the proto-Pacific margin."
+    },
+    "environmentalImpact": {
+      "pt": "Seu pulso inicial (V1, Formação Marifil) é contemporâneo ao magmatismo Karoo–Ferrar e ao Evento Anóxico Toarciano, tendo produzido depósitos piroclásticos de alcance continental e preservação de florestas petrificadas icônicas na Patagônia.",
+      "en": "Its earliest pulse (V1, Marifil Fm) overlaps Karoo–Ferrar volcanism and the Toarcian OAE, blanketing Patagonia in pyroclastic sheets that preserved iconic Jurassic petrified forests."
+    },
+    "mineralResources": {
+      "pt": "Província metalogenética de classe mundial para depósitos epitermais de ouro e prata de baixa sulfetação no Maciço do Deseado (ex.: Cerro Vanguardia, Cerro Negro, San José).",
+      "en": "World-class metallogenic province hosting low-sulfidation epithermal Au–Ag deposits across the Deseado Massif (e.g., Cerro Vanguardia, Cerro Negro, San José)."
+    }
+  },
+  {
+    "id": "whitsunday",
+    "featured": false,
+    "acronym": "WSIP",
+    "type": "silicic",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 115.0,
+      "min": 95.0,
+      "max": 132.0,
+      "durationMyr": 35.0
+    },
+    "areaKm2": 750000,
+    "originalAreaKm2": 1000000,
+    "volumeKm3": 2200000,
+    "maxThicknessM": 2000,
+    "bbox": [145.5, -26.5, 154.0, -17.5],
+    "name": {
+      "pt": "Província Silicosa de Whitsunday",
+      "en": "Whitsunday Silicic LIP"
+    },
+    "region": {
+      "pt": "Costa Leste da Austrália (Queensland) e margem submersa do Mar de Coral / Tasmânia",
+      "en": "Eastern Australia (Queensland Coast) and submerged Coral/Tasman Sea margin"
+    },
+    "geologicalPeriod": {
+      "pt": "Cretáceo (Hauteriviano–Cenomaniano)",
+      "en": "Cretaceous (Hauterivian–Cenomanian)"
+    },
+    "summary": {
+      "pt": "Gigantesca Província Ígnea Silicosa (SLIP) preservada ao longo das Ilhas Whitsunday e costa de Queensland, e identificada indiretamente como a principal fonte dos vastos arenitos vulcanogênicos cretácicos da Grande Bacia Artesiana da Austrália.",
+      "en": "Colossal Silicic Large Igneous Province (SLIP) exposed along the Whitsunday Islands and Queensland coast, and recognized as the primary provenance of vast Cretaceous volcanogenic sandstone successions across Australia's Great Artesian Basin."
+    },
+    "lithology": {
+      "pt": "Ignimbritos riolíticos e dacíticos espessos, brechas vulcânicas, domos de lava, diques máficos/félsicos e batólitos graníticos de nível raso (Tipo-I a Tipo-A).",
+      "en": "Thick rhyolitic and dacitic ignimbrites, volcanic breccias, lava domes, mafic-to-felsic dike swarms, and shallow-level I- to A-type granitic batholiths."
+    },
+    "geodynamics": {
+      "pt": "Desenvolvida ao longo da margem convergente leste do Gondwana em transição para extensão continental que culminou na abertura do Mar da Tasmânia e separação da Zelândia (~85 Ma).",
+      "en": "Developed along the eastern Gondwana convergent margin transitioning to continental extension, ultimately culminating in Tasman Sea opening and Zealandia separation (~85 Ma)."
+    },
+    "environmentalImpact": {
+      "pt": "Forneceu mais de 2 milhões de km³ de material piroclástico e vulcanogênico que moldou bacias sedimentares continentais e ecossistemas terrestres cretácicos da Austrália oriental.",
+      "en": "Supplied over 2 million km³ of pyroclastic and volcanogenic detritus that reshaped eastern Australian sedimentary basins and Cretaceous terrestrial ecosystems."
+    },
+    "mineralResources": {
+      "pt": "Depósitos epitermais de ouro–prata, sistemas pórfiro de Cu–Mo (ex.: Mount Carlton) e reservatórios/selos em bacias sedimentares adjacentes.",
+      "en": "Epithermal Au–Ag deposits, porphyry Cu–Mo systems (e.g., Mount Carlton), and controls on adjacent sedimentary basin reservoirs."
+    }
+  },
+  {
+    "id": "mackenzie",
+    "featured": false,
+    "acronym": "MLIP",
+    "type": "intrusive_dike",
+    "era": "proterozoic",
+    "ageMa": {
+      "peak": 1267.0,
+      "min": 1265.0,
+      "max": 1270.0,
+      "durationMyr": 3.0
+    },
+    "areaKm2": 2700000,
+    "originalAreaKm2": 2700000,
+    "volumeKm3": 500000,
+    "maxThicknessM": 4700,
+    "bbox": [-124.0, 52.0, -82.0, 72.0],
+    "name": {
+      "pt": "Província Ígnea de Mackenzie",
+      "en": "Mackenzie Large Igneous Province"
+    },
+    "region": {
+      "pt": "Escudo Canadense (Territórios do Noroeste, Nunavut, Saskatchewan e Ontário — Canadá)",
+      "en": "Canadian Shield (Northwest Territories, Nunavut, Saskatchewan, and Ontario — Canada)"
+    },
+    "geologicalPeriod": {
+      "pt": "Mesoproterozoico (Ectasiano)",
+      "en": "Mesoproterozoic (Ectasian)"
+    },
+    "summary": {
+      "pt": "Um dos exemplos mais espetaculares de LIP pré-cambriana preservada na Terra. Destaca-se pelo maior enxame de diques radiantes conhecido — o Enxame de Diques Mackenzie, estendendo-se por mais de 2.400 km em leque a partir do Ártico Canadense — além dos basaltos do Rio Coppermine e da Intrusão Acamadada de Muskox.",
+      "en": "One of Earth's most spectacular preserved Precambrian LIPs. Features the planet's largest known radiating dike swarm — the Mackenzie Dike Swarm fanning over 2,400 km across the Canadian Shield — together with the Coppermine River flood basalts and the Muskox Layered Intrusion."
+    },
+    "lithology": {
+      "pt": "Diques de diabásio toleítico (com espessura média de ~30 m estendendo-se por milhares de quilômetros), basaltos continentais do Grupo Coppermine River (~4,7 km de espessura preservada) e a intrusão ultramáfica–máfica acamadada de Muskox.",
+      "en": "Tholeiitic diabase dikes (averaging ~30 m wide over thousands of kilometers), Coppermine River Group flood basalts (~4.7 km thick), and the Muskox ultramafic–mafic layered intrusion."
+    },
+    "geodynamics": {
+      "pt": "O foco geométrico do leque radiante de diques perto da Ilha Victoria marca diretamente o centro de uma grande cabeça de pluma mantélica mesoproterozoica, com injeção lateral de magma por >2.000 km na crosta cratônica.",
+      "en": "The focal point of the giant radiating dike fan near Victoria Island pinpoints the center of a Mesoproterozoic mantle plume head, with magma injected laterally >2,000 km through cratonic crust."
+    },
+    "environmentalImpact": {
+      "pt": "Evento magmático maciço durante a fragmentação do supercontinente Nuna/Colúmbia, servindo como marcador cronoestratigráfico e paleomagnético ('barcode') fundamental para reconstruções de supercontinentes proterozoicos.",
+      "en": "Massive magmatic event tied to Nuna/Columbia supercontinent breakup, serving as a foundational paleomagnetic and geochronological 'barcode' marker for Proterozoic supercontinent reconstructions."
+    },
+    "mineralResources": {
+      "pt": "Mineralizações de Ni–Cu–EGP e cromita na Intrusão de Muskox, além de importantes ocorrências históricas de cobre nativo nos basaltos de Coppermine River.",
+      "en": "Ni–Cu–PGE and chromite mineralization in the Muskox Intrusion, alongside classic native copper deposits in the Coppermine River basalts."
+    }
+  },
+  {
+    "id": "bushveld",
+    "featured": false,
+    "acronym": "BIC",
+    "type": "intrusive_dike",
+    "era": "proterozoic",
+    "ageMa": {
+      "peak": 2055.0,
+      "min": 2054.0,
+      "max": 2056.0,
+      "durationMyr": 1.5
+    },
+    "areaKm2": 65000,
+    "originalAreaKm2": 100000,
+    "volumeKm3": 600000,
+    "maxThicknessM": 9000,
+    "bbox": [26.0, -26.3, 30.8, -23.5],
+    "name": {
+      "pt": "Complexo Ígneo de Bushveld",
+      "en": "Bushveld Igneous Complex"
+    },
+    "region": {
+      "pt": "Cráton do Kaapvaal (África do Sul)",
+      "en": "Kaapvaal Craton (South Africa)"
+    },
+    "geologicalPeriod": {
+      "pt": "Paleoproterozoico (Orosiriano)",
+      "en": "Paleoproterozoic (Orosirian)"
+    },
+    "summary": {
+      "pt": "A maior intrusão ígnea acamadada conhecida na crosta terrestre, representando a raiz plutônica preservada de uma Grande Província Ígnea paleoproterozoica (associada aos riolitos do Grupo Rooiberg). Atinge até 9 km de espessura de cumulatos máfico-ultramáficos e concentra a maior reserva mundial de metais do grupo da platina.",
+      "en": "Earth's largest known layered igneous intrusion, representing the preserved plutonic plumbing system of a Paleoproterozoic LIP (accompanied by the Rooiberg Group felsites). Reaching up to 9 km thick in mafic–ultramafic cumulates, it hosts the planet's richest platinum-group element reserves."
+    },
+    "lithology": {
+      "pt": "Suíte Acamadada Rustenburg (dunitos, piroxenitos, cromititos, noritos, anortositos, gabros e ferrogabros), Suíte Granítica Lebowa e vulcanismo ácido prévio do Grupo Rooiberg.",
+      "en": "Rustenburg Layered Suite (dunites, pyroxenites, chromitites, norites, anorthosites, gabbros, and ferrogabbros), Lebowa Granite Suite, and precursor Rooiberg Group silicic volcanics."
+    },
+    "geodynamics": {
+      "pt": "Alojada em um pulso extraordinariamente curto (~1 Myr por volta de 2055 Ma) dentro da Bacia do Transvaal sobre o Cráton do Kaapvaal, associada a uma pluma mantélica de altíssima temperatura com expressiva assimilação crustal.",
+      "en": "Emplaced in a remarkably brief pulse (~1 Myr at ~2055 Ma) into the Transvaal Basin atop the Kaapvaal Craton, attributed to a hot mantle plume coupled with substantial crustal assimilation."
+    },
+    "environmentalImpact": {
+      "pt": "Emplacada pouco após o Grande Evento de Oxigenação (GOE) e a excursão isotópica de carbono Lomagundi–Jatuli, constituindo um marco da transição geodinâmica do Paleoproterozoico.",
+      "en": "Emplaced shortly after the Great Oxidation Event (GOE) and the Lomagundi–Jatuli carbon isotope excursion, marking a pivotal Paleoproterozoic geodynamic episode."
+    },
+    "mineralResources": {
+      "pt": "Detém >75% das reservas mundiais de platina e paládio (Merensky Reef, UG2 Chromitite e Platreef), além das maiores reservas globais de cromo e vanádio (magnetititos da Zona Superior).",
+      "en": "Contains >75% of the world's platinum and palladium reserves (Merensky Reef, UG2 Chromitite, and Platreef), alongside Earth's largest chromium and vanadium reserves (Upper Zone magnetitites)."
+    }
+  },
+  {
+    "id": "wrangellia",
+    "featured": false,
+    "acronym": "WOP",
+    "type": "oceanic_plateau",
+    "era": "mesozoic",
+    "ageMa": {
+      "peak": 230.0,
+      "min": 225.0,
+      "max": 232.0,
+      "durationMyr": 5.0
+    },
+    "areaKm2": 200000,
+    "originalAreaKm2": 1000000,
+    "volumeKm3": 1000000,
+    "maxThicknessM": 6000,
+    "bbox": [-150.0, 48.0, -123.0, 64.0],
+    "name": {
+      "pt": "Platô Oceânico de Wrangellia",
+      "en": "Wrangellia Oceanic Plateau"
+    },
+    "region": {
+      "pt": "Alasca (EUA), Yukon e Colúmbia Britânica / Ilha de Vancouver (Canadá)",
+      "en": "Alaska (USA), Yukon, and British Columbia / Vancouver Island (Canada)"
+    },
+    "geologicalPeriod": {
+      "pt": "Triássico Superior (Carniano)",
+      "en": "Late Triassic (Carnian)"
+    },
+    "summary": {
+      "pt": "Platô oceânico do Triássico Superior posteriormente acrescionado à margem ocidental da América do Norte, hoje exposto em um cinturão de ~2.300 km do Alasca até a Ilha de Vancouver (Formações Nikolai Greenstone e Karmutsen). Permite estudar diretamente em terra a estratigrafia interna completa de um platô oceânico.",
+      "en": "Late Triassic oceanic plateau subsequently accreted onto western North America, now exposed along a ~2,300 km belt from Alaska to Vancouver Island (Nikolai Greenstone and Karmutsen formations). Provides rare on-land access to the complete internal stratigraphy of an oceanic plateau."
+    },
+    "lithology": {
+      "pt": "Espessa sequência (~3,5–6 km) de pillow lavas basálticas submarinas evoluindo para hialoclastitos e derrames subaéreos toleíticos (Fm. Karmutsen e Nikolai), além de soleiras máfico-ultramáficas (Complexo Kluane).",
+      "en": "Thick (~3.5–6 km) sequence transitioning from submarine pillow basalts and hyaloclastites to subaerial tholeiitic sheet flows (Karmutsen and Nikolai Fms), plus mafic–ultramafic sills (Kluane Complex)."
+    },
+    "geodynamics": {
+      "pt": "Construído sobre arcos insulares paleozoicos por uma pluma mantélica no Oceano Panthalassa durante o Triássico Superior, posteriormente transladado e acrescionado à Cordilheira Norte-Americana no Jurássico–Cretáceo.",
+      "en": "Constructed atop Paleozoic island-arc crust by a Late Triassic mantle plume in Panthalassa, later translated and accreted onto the North American Cordillera during the Jurassic–Cretaceous."
+    },
+    "environmentalImpact": {
+      "pt": "Apontada como o principal gatilho do Episódio Pluvial Carniano (~234–232 Ma), um intervalo global de aquecimento, intensificação extrema das chuvas e renovação ecológica decisiva na ascensão inicial dos dinossauros e coníferas modernas.",
+      "en": "Widely identified as the primary trigger of the Carnian Pluvial Episode (~234–232 Ma), a global interval of warming, extreme rainfall, and biotic turnover pivotal to the early rise of dinosaurs and modern conifers."
+    },
+    "mineralResources": {
+      "pt": "Mineralizações de Ni–Cu–EGP em intrusões ultramáficas (ex.: Wellgreen, Yukon) e históricos depósitos de cobre de alto teor tipo Kennecott (Alasca) formados na interface entre os basaltos Nikolai e carbonatos sobrepostos.",
+      "en": "Ni–Cu–PGE mineralization in ultramafic sills (e.g., Wellgreen, Yukon) and historic high-grade Kennecott-type copper deposits (Alaska) formed at the contact between Nikolai basalts and overlying carbonates."
+    }
+  }
+]

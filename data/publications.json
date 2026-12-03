@@ -1,0 +1,903 @@
+[
+  {
+    "id": "pe-peate-1992",
+    "provinceId": "parana-etendeka",
+    "title": "Chemical stratigraphy of the Paraná lavas (South America): classification of magma types and their spatial distribution",
+    "authors": ["Peate, D. W.", "Hawkesworth, C. J.", "Mantovani, M. S. M."],
+    "year": 1992,
+    "journal": "Bulletin of Volcanology, 55, 119–139",
+    "doi": "10.1007/BF00301125",
+    "topics": ["geochemistry", "stratigraphy"],
+    "contribution": {
+      "pt": "Trabalho clássico que estabeleceu a subdivisão geoquímica dos basaltos do Grupo Serra Geral em seis magmatipos principais: Baixo-Ti (Gramado, Esmeralda, Ribeira) e Alto-Ti (Pitanga, Paranapanema, Urubici), mapeando sua distribuição espacial na Bacia do Paraná.",
+      "en": "Landmark study establishing the geochemical subdivision of Serra Geral Group basalts into six principal magma types: Low-Ti (Gramado, Esmeralda, Ribeira) and High-Ti (Pitanga, Paranapanema, Urubici), mapping their distribution across the Paraná Basin."
+    }
+  },
+  {
+    "id": "pe-renne-1992",
+    "provinceId": "parana-etendeka",
+    "title": "The Age of Paraná Flood Volcanism, Rifting of Gondwanaland, and the Jurassic-Cretaceous Boundary",
+    "authors": ["Renne, P. R.", "Ernesto, M.", "Pacca, I. G.", "Coe, R. S.", "Glen, J. M.", "Prévot, M.", "Perrin, M."],
+    "year": 1992,
+    "journal": "Science, 258(5084), 975–979",
+    "doi": "10.1126/science.258.5084.975",
+    "topics": ["geochronology", "paleomagnetism", "tectonics"],
+    "contribution": {
+      "pt": "Primeira demonstração ⁴⁰Ar/³⁹Ar de alta precisão combinada com magnetostratigrafia mostrando que os derrames do Paraná foram extrudidos muito mais rapidamente do que se pensava anteriormente, contemporâneos à abertura do Atlântico Sul.",
+      "en": "First high-precision ⁴⁰Ar/³⁹Ar and magnetostratigraphic demonstration that Paraná flood basalts erupted far more rapidly than previously thought, closely linked to South Atlantic rifting."
+    }
+  },
+  {
+    "id": "pe-milner-1995",
+    "provinceId": "parana-etendeka",
+    "title": "Trans-Atlantic correlation of eruptive sequences and individual silicic volcanic units within the Paraná-Etendeka igneous province",
+    "authors": ["Milner, S. C.", "Duncan, A. R.", "Whittingham, A. M.", "Ewart, A."],
+    "year": 1995,
+    "journal": "Journal of Volcanology and Geothermal Research, 69(3–4), 137–157",
+    "doi": "10.1016/0377-0273(95)00040-2",
+    "topics": ["stratigraphy", "geochemistry", "tectonics"],
+    "contribution": {
+      "pt": "Estabeleceu a correlação estratigráfica direta através do Atlântico Sul entre as unidades ácidas do Grupo Serra Geral (Palmas e Chapecó no Brasil) e os quartz-latitos de Etendeka (Namíbia), comprovando a continuidade original da província.",
+      "en": "Established direct trans-Atlantic stratigraphic correlation between Serra Geral Group silicic units (Palmas and Chapecó in Brazil) and Etendeka quartz latites (Namibia), proving pre-drift province continuity."
+    }
+  },
+  {
+    "id": "pe-marques-1999",
+    "provinceId": "parana-etendeka",
+    "title": "Mantle source compositions of the Paraná Magmatic Province (southern Brazil): evidence from trace element and Sr-Nd-Pb isotope geochemistry",
+    "authors": ["Marques, L. S.", "Dupré, B.", "Piccirillo, E. M."],
+    "year": 1999,
+    "journal": "Journal of Geodynamics, 28(4–5), 439–458",
+    "doi": "10.1016/S0264-3707(99)00020-4",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Avalia sistematicamente razões de elementos-traço e isótopos de Sr–Nd–Pb nos basaltos de alto e baixo TiO₂ da Bacia do Paraná, destacando o papel dominante do manto litosférico subcontinental heterogêneo na petrogênese da província.",
+      "en": "Systematically investigates trace elements and Sr–Nd–Pb isotopes across high- and low-Ti Paraná basalts, highlighting the dominant contribution of heterogeneous subcontinental lithospheric mantle."
+    }
+  },
+  {
+    "id": "pe-thiede-2010",
+    "provinceId": "parana-etendeka",
+    "title": "Paraná flood basalts: Rapid extrusion hypothesis confirmed by new ⁴⁰Ar/³⁹Ar results",
+    "authors": ["Thiede, D. S.", "Vasconcelos, P. M."],
+    "year": 2010,
+    "journal": "Geology, 38(8), 747–750",
+    "doi": "10.1130/G30919.1",
+    "topics": ["geochronology"],
+    "contribution": {
+      "pt": "Novas datações ⁴⁰Ar/³⁹Ar em plagioclásio indicaram que o principal volume de derrames basálticos da Bacia do Paraná foi extrudido em um pulso extremamente breve (~1,2 Ma por volta de 134,7 Ma), confirmando a hipótese de extrusão rápida.",
+      "en": "New plagioclase ⁴⁰Ar/³⁹Ar ages showed that the bulk of Paraná flood basalts erupted in an exceptionally brief pulse (~1.2 Myr centered at ~134.7 Ma), confirming the rapid extrusion hypothesis."
+    }
+  },
+  {
+    "id": "pe-janasi-2011",
+    "provinceId": "parana-etendeka",
+    "title": "The onset of flood basalt volcanism, Northern Paraná Basin, Brazil: A precise U–Pb baddeleyite/zircon age for a Chapecó-type dacite",
+    "authors": ["Janasi, V. de A.", "Freitas, V. A. de", "Heaman, L. H."],
+    "year": 2011,
+    "journal": "Earth and Planetary Science Letters, 302(1–2), 147–153",
+    "doi": "10.1016/j.epsl.2010.12.005",
+    "topics": ["geochronology", "petrogenesis"],
+    "contribution": {
+      "pt": "Obteve idade U–Pb de alta precisão em baddeleyita/zircão (134,3 ± 0,8 Ma) para dacitos tipo Chapecó no norte da Bacia do Paraná, ancorando o início do vulcanismo do Grupo Serra Geral na escala temporal U–Pb.",
+      "en": "Reported a high-precision U–Pb baddeleyite/zircon age (134.3 ± 0.8 Ma) for Chapecó-type dacites in the northern Paraná Basin, anchoring Serra Geral volcanism on the U–Pb timescale."
+    }
+  },
+  {
+    "id": "pe-licht-2018",
+    "provinceId": "parana-etendeka",
+    "title": "A revised chemo-chrono-stratigraphic 4-D model for the extrusive rocks of the Paraná Igneous Province",
+    "authors": ["Licht, O. A. B."],
+    "year": 2018,
+    "journal": "Journal of Volcanology and Geothermal Research, 355, 32–54",
+    "doi": "10.1016/j.jvolgeores.2016.12.003",
+    "topics": ["geochemistry", "stratigraphy"],
+    "contribution": {
+      "pt": "Compilação de milhares de análises geoquímicas propondo um modelo 4D quimio-crono-estratigráfico revisado para as rochas extrusivas da Província Ígnea do Paraná (tipos químicos 1 a 16) e sua evolução temporal.",
+      "en": "Compiles thousands of geochemical analyses to propose a revised 4-D chemo-chrono-stratigraphic model for extrusive rocks of the Paraná Igneous Province and their spatial-temporal evolution."
+    }
+  },
+  {
+    "id": "pe-rossetti-2018",
+    "provinceId": "parana-etendeka",
+    "title": "Lithostratigraphy and volcanology of the Serra Geral Group, Paraná-Etendeka Igneous Province in Southern Brazil: Towards a formal stratigraphical framework",
+    "authors": ["Rossetti, L. M. M.", "Lima, E. F. de", "Waichel, B. L.", "Hole, M. J.", "Simões, M. S.", "Scherer, C. M. S."],
+    "year": 2018,
+    "journal": "Journal of Volcanology and Geothermal Research, 355, 98–114",
+    "doi": "10.1016/j.jvolgeores.2017.05.008",
+    "topics": ["stratigraphy", "review"],
+    "contribution": {
+      "pt": "Referência fundamental que eleva a unidade a Grupo Serra Geral e propõe um arcabouço litoestratigráfico formal integrando arquitetura vulcânica (pahoehoe, rubbly pahoehoe, derrames tabulares) às formações Torres, Vale do Sol, Palmas e Esmeralda.",
+      "en": "Foundational work elevating the sequence to the Serra Geral Group and proposing a formal lithostratigraphic framework integrating volcanic facies architecture with the Torres, Vale do Sol, Palmas, and Esmeralda formations."
+    }
+  },
+  {
+    "id": "pe-rocha-2020",
+    "provinceId": "parana-etendeka",
+    "title": "Rapid eruption of silicic magmas from the Paraná magmatic province (Brazil) did not trigger the Valanginian event",
+    "authors": ["Rocha, B. C.", "Davies, J. H. F. L.", "Janasi, V. A.", "Schaltegger, U.", "Nardy, A. J. R.", "Greber, N. D.", "Lucchetti, A. C. F."],
+    "year": 2020,
+    "journal": "Geology, 48(12), 1174–1178",
+    "doi": "10.1130/G47766.1",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações CA-ID-TIMS U–Pb em zircão nas unidades ácidas Palmas e Chapecó demonstram extrusão rápida entre 133,8 e 133,2 Ma, descartando o vulcanismo Paraná como gatilho inicial do Evento Weissert do Valanginiano.",
+      "en": "High-precision CA-ID-TIMS U–Pb zircon ages on Palmas and Chapecó silicic units reveal rapid emplacement at 133.8–133.2 Ma, showing Paraná volcanism postdated the onset of the Valanginian Weissert Event."
+    }
+  },
+  {
+    "id": "pe-gomes-2021",
+    "provinceId": "parana-etendeka",
+    "title": "Geochronology of the Paraná-Etendeka Large Igneous Province",
+    "authors": ["Gomes, A. S.", "Vasconcelos, P. M."],
+    "year": 2021,
+    "journal": "Earth-Science Reviews, 220, 103716",
+    "doi": "10.1016/j.earscirev.2021.103716",
+    "topics": ["geochronology", "review"],
+    "contribution": {
+      "pt": "Revisão exaustiva e crítica de décadas de dados ⁴⁰Ar/³⁹Ar e U–Pb na Província Paraná–Etendeka (incluindo o Grupo Serra Geral, diques e intrusões alcalinas), sintetizando duração, taxas de erupção e calibração temporal.",
+      "en": "Comprehensive critical review of decades of ⁴⁰Ar/³⁹Ar and U–Pb datasets across the Paraná–Etendeka LIP (including the Serra Geral Group, dikes, and alkaline complexes), synthesizing timing and eruption rates."
+    }
+  },
+  {
+    "id": "st-campbell-1992",
+    "provinceId": "siberian-traps",
+    "title": "Synchronism of the Siberian Traps and the Permian-Triassic Boundary",
+    "authors": ["Campbell, I. H.", "Czamanske, G. K.", "Fedorenko, V. A.", "Hill, R. I.", "Stepanov, V."],
+    "year": 1992,
+    "journal": "Science, 258(5089), 1760–1763",
+    "doi": "10.1126/science.258.5089.1760",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Estudo pioneiro demonstrando o sincronismo direto entre o clímax dos Trapps da Sibéria e a Extinção em Massa do Permiano–Triássico.",
+      "en": "Pioneering study demonstrating direct synchronism between peak Siberian Traps volcanism and the Permian–Triassic Mass Extinction."
+    }
+  },
+  {
+    "id": "st-burgess-2015",
+    "provinceId": "siberian-traps",
+    "title": "High-precision geochronology confirms voluminous magmatism before, during, and after Earth's most severe extinction",
+    "authors": ["Burgess, S. D.", "Bowring, S. A."],
+    "year": 2015,
+    "journal": "Science Advances, 1(7), e1500470",
+    "doi": "10.1126/sciadv.1500470",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Estabelece cronologia U–Pb de altíssima precisão mostrando que a transição de derrames para intrusão maciça de soleiras em evaporitos e carvão coincide exatamente com o início da extinção em 251,94 Ma.",
+      "en": "Establishes ultra-high-precision U–Pb timing showing that the shift from lava extrusion to massive sill emplacement into evaporites and coal coincided precisely with extinction onset at 251.94 Ma."
+    }
+  },
+  {
+    "id": "st-sobolev-2011",
+    "provinceId": "siberian-traps",
+    "title": "Linking mantle plumes, large igneous provinces and environmental catastrophes",
+    "authors": ["Sobolev, S. V.", "Sobolev, A. V.", "Kuzmin, D. V.", "Krivolutskaya, N. A.", "Petrunin, A. G.", "Arndt, N. T.", "Radko, V. A.", "Vasiliev, Y. R."],
+    "year": 2011,
+    "journal": "Nature, 477, 312–316",
+    "doi": "10.1038/nature10385",
+    "topics": ["geodynamics", "petrogenesis", "climate_extinction"],
+    "contribution": {
+      "pt": "Modelagem termomecânica e petrológica demonstrando que a incorporação de ~15% de crosta oceânica reciclada na pluma siberiana explica a ausência de soerguimento pré-eruptivo e a liberação massiva de voláteis.",
+      "en": "Thermomechanical and petrological modeling showing that ~15% recycled oceanic crust in the Siberian plume accounts for absent pre-volcanic uplift and massive volatile outgassing."
+    }
+  },
+  {
+    "id": "st-naldrett-1992",
+    "provinceId": "siberian-traps",
+    "title": "Geology and geochemistry of intrusions and flood basalts of the Noril'sk region, USSR, with implications for the origin of the Ni-Cu ores",
+    "authors": ["Naldrett, A. J.", "Lightfoot, P. C.", "Fedorenko, V.", "Doherty, W.", "Gorbachev, N. S."],
+    "year": 1992,
+    "journal": "Economic Geology, 87(4), 975–1004",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Geology+and+geochemistry+of+intrusions+and+flood+basalts+of+the+Noril%27sk+region+Naldrett+1992",
+    "topics": ["mineralization", "geochemistry"],
+    "contribution": {
+      "pt": "Referência clássica sobre a gênese dos depósitos gigantes de Ni–Cu–EGP de Noril'sk–Talnakh por saturação em enxofre induzida pela assimilação de evaporitos nos condutos magmáticos siberianos.",
+      "en": "Classic reference explaining the genesis of the giant Noril'sk–Talnakh Ni–Cu–PGE sulfide ores via evaporite sulfur assimilation within Siberian Traps magma conduits."
+    }
+  },
+  {
+    "id": "dt-schoene-2019",
+    "provinceId": "deccan-traps",
+    "title": "U-Pb constraints on pulsed eruption of the Deccan Traps across the end-Cretaceous mass extinction",
+    "authors": ["Schoene, B.", "Eddy, M. P.", "Samperton, K. M.", "Keller, C. B.", "Keller, G.", "Adatte, T.", "Khadri, S. F. R."],
+    "year": 2019,
+    "journal": "Science, 363(6429), 862–866",
+    "doi": "10.1126/science.aau2422",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações U–Pb em zircões de níveis de 'bole' identificam quatro grandes pulsos eruptivos do Decão, incluindo uma fase colossal imediatamente anterior e contemporânea ao limite K–Pg.",
+      "en": "U–Pb zircon dates from inter-flow bole horizons resolve four major Deccan eruptive pulses, including an immense pulse immediately preceding and spanning the K–Pg boundary."
+    }
+  },
+  {
+    "id": "dt-sprain-2019",
+    "provinceId": "deccan-traps",
+    "title": "The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary",
+    "authors": ["Sprain, C. J.", "Renne, P. R.", "Vanderkluysen, L.", "Pande, K.", "Self, S.", "Mittall, T."],
+    "year": 2019,
+    "journal": "Science, 363(6429), 866–870",
+    "doi": "10.1126/science.aav1446",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Cronologia ⁴⁰Ar/³⁹Ar abrangente indicando que ~75% do volume de lavas do Decão (Subgrupo Wai) foi extrudido após o impacto de Chicxulub, sugerindo possível amplificação sísmica da taxa eruptiva.",
+      "en": "Comprehensive ⁴⁰Ar/³⁹Ar chronology indicating that ~75% of Deccan lava volume (Wai Subgroup) erupted after the Chicxulub impact, suggesting impact-modulated eruption rates."
+    }
+  },
+  {
+    "id": "dt-chenet-2009",
+    "provinceId": "deccan-traps",
+    "title": "Determination of rapid Deccan eruptions across the Cretaceous-Tertiary boundary using paleomagnetic secular variation: 2. Constraints from analysis of eight new sections and synthesis for a 3500-m-thick composite section",
+    "authors": ["Chenet, A.-L.", "Courtillot, V.", "Fluteau, F.", "Gérard, M.", "Quidelleur, X.", "Khadri, S. F. R.", "Subbarao, K. V.", "Thordarson, T."],
+    "year": 2009,
+    "journal": "Journal of Geophysical Research, 114, B06103",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Determination+of+rapid+Deccan+eruptions+Chenet+Courtillot+2009",
+    "topics": ["paleomagnetism", "stratigraphy"],
+    "contribution": {
+      "pt": "Usa variação secular paleomagnética em seção composta de 3.500 m para demonstrar que pacotes inteiros de derrames do Decão foram emplacados em dezenas de pulsos individuais ultrarrápidos.",
+      "en": "Uses paleomagnetic secular variation across a 3,500-m composite section to show that Deccan lava packages erupted in tens of discrete, ultra-rapid eruptive episodes."
+    }
+  },
+  {
+    "id": "camp-marzoli-1999",
+    "provinceId": "camp",
+    "title": "Extensive 200-Million-Year-Old Continental Flood Basalts of the Central Atlantic Magmatic Province",
+    "authors": ["Marzoli, A.", "Renne, P. R.", "Piccirillo, E. M.", "Ernesto, M.", "Bellieni, G.", "De Min, A."],
+    "year": 1999,
+    "journal": "Science, 284(5414), 616–618",
+    "doi": "10.1126/science.284.5414.616",
+    "topics": ["geochronology", "tectonics", "review"],
+    "contribution": {
+      "pt": "Definiu formalmente a extensão intercontinental da CAMP (incluindo o norte do Brasil), ligando os magmatismos da América do Sul, América do Norte, África e Europa em um único evento de ~200 Ma.",
+      "en": "Formally defined the intercontinental extent of CAMP (including northern Brazil), uniting magmatism across South America, North America, Africa, and Europe into one ~200 Ma event."
+    }
+  },
+  {
+    "id": "camp-blackburn-2013",
+    "provinceId": "camp",
+    "title": "Zircon U-Pb Geochronology Links the End-Triassic Extinction with the Central Atlantic Magmatic Province",
+    "authors": ["Blackburn, T. J.", "Olsen, P. E.", "Bowring, S. A.", "McLean, N. M.", "Kent, D. V.", "Puffer, J.", "McHone, G.", "Rasbury, E. T.", "Et-Touhami, M."],
+    "year": 2013,
+    "journal": "Science, 340(6135), 941–945",
+    "doi": "10.1126/science.1234204",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Sincronizou com precisão de ±30 mil anos as erupções da CAMP (201,564 Ma) com a Extinção em Massa do Fim do Triássico e a calibração astronômica da Bacia de Newark.",
+      "en": "Synchronized CAMP eruptions (201.564 Ma) within ±30 kyr of the End-Triassic Mass Extinction and the astrochronological timescale of the Newark Basin."
+    }
+  },
+  {
+    "id": "camp-davies-2017",
+    "provinceId": "camp",
+    "title": "End-Triassic mass extinction started by intrusive CAMP activity",
+    "authors": ["Davies, J. H. F. L.", "Marzoli, A.", "Bertrand, H.", "Youbi, N.", "Ernesto, M.", "Schaltegger, U."],
+    "year": 2017,
+    "journal": "Nature Communications, 8, 15596",
+    "doi": "10.1038/ncomms15596",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações U–Pb em soleiras da Amazônia (Bacias do Amazonas e Solimões) e África revelam que intrusões da CAMP precederam em ~100 mil anos os derrames mais antigos, disparando a extinção do Triássico–Jurássico.",
+      "en": "U–Pb dates from Amazonian and African sills demonstrate that intrusive CAMP magmatism began ~100 kyr before the oldest known lavas, initiating the end-Triassic biotic crisis."
+    }
+  },
+  {
+    "id": "ojp-fitton-2004",
+    "provinceId": "ontong-java",
+    "title": "Origin and evolution of the Ontong Java Plateau: introduction",
+    "authors": ["Fitton, J. G.", "Mahoney, J. J.", "Wallace, P. J.", "Saunders, A. D."],
+    "year": 2004,
+    "journal": "Geological Society, London, Special Publications, 229, 1–8",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Origin+and+evolution+of+the+Ontong+Java+Plateau+Fitton+Mahoney+2004",
+    "topics": ["review", "geochemistry", "geodynamics"],
+    "contribution": {
+      "pt": "Síntese de referência consolidando os resultados das perfurações ODP Leg 192 no Platô Ontong Java, discutindo sua homogeneidade geoquímica e os modelos de pluma versus dorsal oceânica.",
+      "en": "Benchmark synthesis consolidating ODP Leg 192 drilling results across the Ontong Java Plateau, evaluating its geochemical homogeneity and plume versus ridge origin models."
+    }
+  },
+  {
+    "id": "ojp-taylor-2006",
+    "provinceId": "ontong-java",
+    "title": "The single largest oceanic plateau: Ontong Java–Manihiki–Hikurangi",
+    "authors": ["Taylor, B."],
+    "year": 2006,
+    "journal": "Earth and Planetary Science Letters, 241(3–4), 372–380",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+single+largest+oceanic+plateau+Ontong+Java+Manihiki+Hikurangi+Taylor+2006",
+    "topics": ["tectonics", "geodynamics"],
+    "contribution": {
+      "pt": "Propôs que Ontong Java, Manihiki e Hikurangi formavam originalmente um único megacontinente vulcânico oceânico ('Ontong Java Nui') cobrindo ~1% da superfície terrestre antes de se riftedarem.",
+      "en": "Proposed that the Ontong Java, Manihiki, and Hikurangi plateaus originally formed a single colossal oceanic LIP ('Ontong Java Nui') covering ~1% of Earth's surface prior to rifting."
+    }
+  },
+  {
+    "id": "ojp-tejada-2009",
+    "provinceId": "ontong-java",
+    "title": "Ontong Java Plateau eruption as a trigger for the early Aptian oceanic anoxic event",
+    "authors": ["Tejada, M. L. G.", "Suzuki, K.", "Kuroda, J.", "Coccioni, R.", "Mahoney, J. J.", "Ohkouchi, N.", "Sakamoto, T.", "Tatsumi, Y."],
+    "year": 2009,
+    "journal": "Geology, 37(9), 855–858",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Ontong+Java+Plateau+eruption+as+a+trigger+for+the+early+Aptian+oceanic+anoxic+event+Tejada+2009",
+    "topics": ["geochemistry", "climate_extinction"],
+    "contribution": {
+      "pt": "Utiliza excursões isotópicas de ósmio (¹⁸⁷Os/¹⁸⁸Os) em sedimentos marinhos para vincular diretamente o pulso submarino de Ontong Java ao Evento Anóxico Oceânico Aptiano (OAE-1a).",
+      "en": "Uses marine osmium isotope (¹⁸⁷Os/¹⁸⁸Os) excursions to directly link submarine Ontong Java volcanism with the Early Aptian Oceanic Anoxic Event (OAE-1a)."
+    }
+  },
+  {
+    "id": "kf-svensen-2007",
+    "provinceId": "karoo-ferrar",
+    "title": "Hydrothermal venting of greenhouse gases triggering Early Jurassic global warming",
+    "authors": ["Svensen, H.", "Planke, S.", "Chevallier, L.", "Malthe-Sørenssen, A.", "Corfu, F.", "Jamtveit, B."],
+    "year": 2007,
+    "journal": "Earth and Planetary Science Letters, 256(3–4), 554–566",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Hydrothermal+venting+of+greenhouse+gases+triggering+Early+Jurassic+global+warming+Svensen+2007",
+    "topics": ["climate_extinction", "geochronology"],
+    "contribution": {
+      "pt": "Demonstra que a intrusão de soleiras do Karoo em folhelhos ricos em carbono gerou milhares de chaminés hidrotermais que liberaram metano termogênico suficiente para disparar o Evento Toarciano.",
+      "en": "Demonstrates that Karoo sill intrusions into organic-rich shales formed thousands of hydrothermal vents releasing thermogenic methane capable of triggering Toarcian global warming."
+    }
+  },
+  {
+    "id": "kf-burgess-2015",
+    "provinceId": "karoo-ferrar",
+    "title": "High-precision geochronology links the Ferrar large igneous province with early-Jurassic ocean anoxia and biotic crisis",
+    "authors": ["Burgess, S. D.", "Bowring, S. A.", "Fleming, T. H.", "Elliot, D. H."],
+    "year": 2015,
+    "journal": "Earth and Planetary Science Letters, 415, 90–99",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=High-precision+geochronology+links+the+Ferrar+large+igneous+province+Burgess+2015",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações CA-ID-TIMS U–Pb na Província Ferrar (Antártida) confinam seu emplacamento a apenas ~350 mil anos (182,78–182,43 Ma), em sincronismo com a anoxia oceânica toarciana.",
+      "en": "CA-ID-TIMS U–Pb dates on Ferrar sills and lavas (Antarctica) confine emplacement to ~350 kyr (182.78–182.43 Ma), tightly synchronized with Toarcian ocean anoxia."
+    }
+  },
+  {
+    "id": "kf-jourdan-2007",
+    "provinceId": "karoo-ferrar",
+    "title": "Major and trace element and Sr, Nd, Hf, and Pb isotope compositions of the Karoo large igneous province, Botswana–Zimbabwe: Lithosphere vs mantle plume contribution",
+    "authors": ["Jourdan, F.", "Bertrand, H.", "Schärer, U.", "Blichert-Toft, J.", "Féraud, G.", "Kampunzu, A. B."],
+    "year": 2007,
+    "journal": "Journal of Petrology, 48(6), 1043–1077",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Major+and+trace+element+Karoo+large+igneous+province+Jourdan+2007",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Avalia a contribuição relativa do manto litosférico subcontinental e da pluma mantélica na geração dos basaltos e diques do Karoo (incluindo o enxame gigante de Okavango).",
+      "en": "Quantifies the relative roles of subcontinental lithospheric mantle and mantle plume sources in generating Karoo basalts and the giant Okavango dike swarm."
+    }
+  },
+  {
+    "id": "naip-saunders-1997",
+    "provinceId": "naip",
+    "title": "The North Atlantic Igneous Province",
+    "authors": ["Saunders, A. D.", "Fitton, J. G.", "Kerr, A. C.", "Norry, M. J.", "Kent, R. W."],
+    "year": 1997,
+    "journal": "AGU Geophysical Monograph Series, 100, 45–93",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+North+Atlantic+Igneous+Province+Saunders+Fitton+1997",
+    "topics": ["review", "tectonics", "geochemistry"],
+    "contribution": {
+      "pt": "Revisão clássica que integra os registros onshore e offshore da NAIP, definindo os dois pulsos magmáticos principais (~62–58 Ma e ~56–54 Ma) associados à pluma da Islândia.",
+      "en": "Classic review integrating onshore and offshore records of the NAIP, defining its two principal magmatic pulses (~62–58 Ma and ~56–54 Ma) linked to the Iceland plume."
+    }
+  },
+  {
+    "id": "naip-svensen-2004",
+    "provinceId": "naip",
+    "title": "Release of methane from a volcanic basin as a mechanism for initial Eocene global warming",
+    "authors": ["Svensen, H.", "Planke, S.", "Malthe-Sørenssen, A.", "Jamtveit, B.", "Myklebust, R.", "Eidem, T. R.", "Rey, S. S."],
+    "year": 2004,
+    "journal": "Nature, 429, 542–545",
+    "doi": "10.1038/nature02566",
+    "topics": ["climate_extinction", "tectonics"],
+    "contribution": {
+      "pt": "Mapeou centenas de complexos de chaminés hidrotermais na margem norueguesa (Bacias de Vøring e Møre), propondo a liberação termogênica de metano como gatilho do PETM (~56 Ma).",
+      "en": "Mapped hundreds of hydrothermal vent complexes on the Norwegian margin (Vøring and Møre basins), proposing thermogenic methane venting as a trigger for the PETM (~56 Ma)."
+    }
+  },
+  {
+    "id": "naip-storey-2007",
+    "provinceId": "naip",
+    "title": "Paleocene-Eocene Thermal Maximum and the Opening of the Northeast Atlantic",
+    "authors": ["Storey, M.", "Duncan, R. A.", "Swisher, C. C."],
+    "year": 2007,
+    "journal": "Science, 316(5824), 587–589",
+    "doi": "10.1126/science.1135274",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações ⁴⁰Ar/³⁹Ar na Groenlândia Oriental confirmam a coincidência exata entre a fase sin-ruptura da NAIP e o início do Máximo Térmico do Paleoceno–Eoceno.",
+      "en": "⁴⁰Ar/³⁹Ar geochronology from East Greenland confirms exact temporal overlap between syn-breakup NAIP flood volcanism and the onset of the Paleocene–Eocene Thermal Maximum."
+    }
+  },
+  {
+    "id": "crbg-kasbohm-2018",
+    "provinceId": "columbia-river",
+    "title": "Rapid eruption of the Columbia River flood basalt and correlation with the mid-Miocene climate optimum",
+    "authors": ["Kasbohm, J.", "Schoene, B."],
+    "year": 2018,
+    "journal": "Science Advances, 4(9), eaat8223",
+    "doi": "10.1126/sciadv.aat8223",
+    "topics": ["geochronology", "climate_extinction"],
+    "contribution": {
+      "pt": "Datações U–Pb em zircões de tufos intercalados demonstram que >95% do Grupo de Basaltos do Rio Colúmbia foi extrudido em apenas ~750 mil anos (16,7–15,9 Ma), coincidindo com o Ótimo Climático do Mioceno Médio.",
+      "en": "U–Pb zircon dates from interbedded ash beds prove that >95% of the Columbia River Basalt Group erupted in only ~750 kyr (16.7–15.9 Ma), coinciding with the Mid-Miocene Climatic Optimum."
+    }
+  },
+  {
+    "id": "crbg-reidel-2013",
+    "provinceId": "columbia-river",
+    "title": "The Columbia River flood basalt province: Stratigraphy, areal extent, volume, and physical volcanology",
+    "authors": ["Reidel, S. P.", "Camp, V. E.", "Tolan, T. L.", "Martin, B. S."],
+    "year": 2013,
+    "journal": "Geological Society of America Special Papers, 497, 1–43",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Columbia+River+flood+basalt+province+Stratigraphy+areal+extent+volume+Reidel+2013",
+    "topics": ["stratigraphy", "review"],
+    "contribution": {
+      "pt": "Compêndio definitivo da estratigrafia, volumes atualizados (~210.000 km³) e vulcanologia física dos mais de 350 derrames mapeados na província do Rio Colúmbia.",
+      "en": "Definitive synthesis of the stratigraphy, updated volume budget (~210,000 km³), and physical volcanology of over 350 mapped flows in the Columbia River province."
+    }
+  },
+  {
+    "id": "crbg-camp-2004",
+    "provinceId": "columbia-river",
+    "title": "Mantle dynamics and genesis of mafic magmatism in the intermontane Pacific Northwest",
+    "authors": ["Camp, V. E.", "Ross, M. E."],
+    "year": 2004,
+    "journal": "Journal of Geophysical Research, 109, B08204",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Mantle+dynamics+and+genesis+of+mafic+magmatism+Camp+Ross+2004",
+    "topics": ["geodynamics", "petrogenesis"],
+    "contribution": {
+      "pt": "Integra a propagação dos derrames Steens–Columbia River com o espalhamento da cabeça da pluma de Yellowstone sob a litosfera do oeste norte-americano.",
+      "en": "Integrates Steens–Columbia River flood basalt propagation with the lateral spreading of the Yellowstone mantle plume head beneath western North America."
+    }
+  },
+  {
+    "id": "kp-coffin-2002",
+    "provinceId": "kerguelen",
+    "title": "Kerguelen Hotspot Magma Output since 130 Ma",
+    "authors": ["Coffin, M. F.", "Pringle, M. S.", "Duncan, R. A.", "Gladczenko, T. P.", "Storey, M.", "Müller, R. D.", "Gahagan, L. A."],
+    "year": 2002,
+    "journal": "Journal of Petrology, 43(7), 1121–1137",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Kerguelen+Hotspot+Magma+Output+since+130+Ma+Coffin+2002",
+    "topics": ["geochronology", "geodynamics", "review"],
+    "contribution": {
+      "pt": "Quantifica a taxa de produção magmática da pluma de Kerguelen ao longo de 130 Ma, conectando o Platô de Kerguelen, Broken Ridge, Trapps de Rajmahal e Cadeia Ninetyeast.",
+      "en": "Quantifies magma output rates of the Kerguelen plume over 130 Myr, connecting the Kerguelen Plateau, Broken Ridge, Rajmahal Traps, and Ninetyeast Ridge."
+    }
+  },
+  {
+    "id": "kp-frey-2000",
+    "provinceId": "kerguelen",
+    "title": "Origin and evolution of a submarine large igneous province: the Kerguelen Plateau and Broken Ridge, southern Indian Ocean",
+    "authors": ["Frey, F. A.", "Coffin, M. F.", "Wallace, P. J.", "Weis, D.", "Zhao, X.", "Wise, S. W."],
+    "year": 2000,
+    "journal": "Earth and Planetary Science Letters, 176(1), 73–89",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Origin+and+evolution+of+a+submarine+large+igneous+province+Kerguelen+Frey+2000",
+    "topics": ["geochemistry", "stratigraphy"],
+    "contribution": {
+      "pt": "Documenta, a partir do ODP Leg 183, que extensas áreas do Platô de Kerguelen erupcionaram acima do nível do mar e incorporaram fragmentos de crosta continental (Banco Elan).",
+      "en": "Documents from ODP Leg 183 drilling that extensive sections of the Kerguelen Plateau erupted subaerially and incorporated continental crustal fragments (Elan Bank)."
+    }
+  },
+  {
+    "id": "kp-weis-2001",
+    "provinceId": "kerguelen",
+    "title": "Role of the deep mantle in generating the compositional asymmetry of the Indian Ocean basalt province",
+    "authors": ["Weis, D.", "Ingle, S.", "Damasceno, D.", "Frey, F. A.", "Nicolaysen, K.", "Barling, J."],
+    "year": 2001,
+    "journal": "Nature, 412, 176–179",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Kerguelen+Plateau+continental+crust+Elan+Bank+Weis+Ingle+2001",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Evidencia assinaturas isotópicas de Pb–Sr–Nd–Hf da anomalia DUPAL e assimilação de litosfera continental gondwânica na evolução geoquímica da pluma de Kerguelen.",
+      "en": "Demonstrates DUPAL Pb–Sr–Nd–Hf isotopic signatures and Gondwanan continental lithosphere assimilation during the geochemical evolution of the Kerguelen plume."
+    }
+  },
+  {
+    "id": "em-he-2003",
+    "provinceId": "emeishan",
+    "title": "Sedimentary evidence for a rapid, kilometer-scale crustal doming prior to the eruption of the Emeishan flood basalts",
+    "authors": ["He, B.", "Xu, Y.-G.", "Chung, S.-L.", "Xiao, L.", "Wang, Y."],
+    "year": 2003,
+    "journal": "Earth and Planetary Science Letters, 213(3–4), 391–405",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Sedimentary+evidence+for+a+rapid+kilometer-scale+crustal+doming+Emeishan+He+2003",
+    "topics": ["geodynamics", "stratigraphy"],
+    "contribution": {
+      "pt": "Estudo clássico que mapeou a discordância erosiva no Calcário Maokou sob os basaltos de Emeishan, fornecendo a evidência de campo mais direta de soerguimento em domo pré-pluma (~1 km).",
+      "en": "Classic field study mapping erosion of the underlying Maokou Limestone to provide the clearest geological evidence for kilometer-scale pre-eruptive mantle plume doming."
+    }
+  },
+  {
+    "id": "em-xu-2001",
+    "provinceId": "emeishan",
+    "title": "Petrologic and geochemical constraints on the petrogenesis of Permian–Triassic Emeishan flood basalts in southwestern China",
+    "authors": ["Xu, Y.", "Chung, S.-L.", "Jahn, B.-M.", "Wu, G."],
+    "year": 2001,
+    "journal": "Lithos, 58(3–4), 145–168",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Petrologic+and+geochemical+constraints+Emeishan+flood+basalts+Xu+2001",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Define a divisão dos basaltos de Emeishan em séries de Baixo-Ti e Alto-Ti e modela diferentes profundidades de fusão parcial sob litosfera de espessura variável.",
+      "en": "Defines the Low-Ti and High-Ti basalt series of Emeishan and models melting across varying lithospheric thicknesses above a hot plume."
+    }
+  },
+  {
+    "id": "em-zhou-2002",
+    "provinceId": "emeishan",
+    "title": "A temporal link between the Emeishan large igneous province (SW China) and the end-Guadalupian mass extinction",
+    "authors": ["Zhou, M.-F.", "Malpas, J.", "Song, X.-Y.", "Robinson, P. T.", "Sun, M.", "Kennedy, A. K.", "Lesher, C. M.", "Keays, R. R."],
+    "year": 2002,
+    "journal": "Earth and Planetary Science Letters, 196(3–4), 113–122",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=A+temporal+link+between+the+Emeishan+large+igneous+province+end-Guadalupian+Zhou+2002",
+    "topics": ["geochronology", "climate_extinction", "mineralization"],
+    "contribution": {
+      "pt": "Datações SHRIMP U–Pb em zircões de intrusões mineralizadas em Fe–Ti–V (Panzhihua/Xinjie) vinculam o magmatismo de Emeishan (~259 Ma) à extinção do fim do Guadalupiano.",
+      "en": "SHRIMP U–Pb zircon dates from Fe–Ti–V-bearing intrusions link Emeishan magmatism (~259 Ma) directly with the end-Guadalupian biotic crisis."
+    }
+  },
+  {
+    "id": "aa-hofmann-1997",
+    "provinceId": "afro-arabian",
+    "title": "Timing of the Ethiopian flood basalt event and implications for plume birth and global change",
+    "authors": ["Hofmann, C.", "Courtillot, V.", "Féraud, G.", "Rochette, P.", "Yirgu, G.", "Ketefo, E.", "Pik, R."],
+    "year": 1997,
+    "journal": "Nature, 389, 838–841",
+    "doi": "10.1038/39853",
+    "topics": ["geochronology", "geodynamics"],
+    "contribution": {
+      "pt": "Demonstrou por ⁴⁰Ar/³⁹Ar e magnetostratigrafia que a maior parte da pilha basáltica de 2.000 m da Etiópia foi extrudida em ~1 Ma por volta de 30 Ma, precedendo a abertura do Mar Vermelho.",
+      "en": "Demonstrated via ⁴⁰Ar/³⁹Ar and magnetostratigraphy that most of the 2,000-m Ethiopian basalt pile erupted within ~1 Myr at ~30 Ma, preceding Red Sea rifting."
+    }
+  },
+  {
+    "id": "aa-kieffer-2004",
+    "provinceId": "afro-arabian",
+    "title": "Flood and Shield Basalts from Ethiopia: Magmas from the African Superswell",
+    "authors": ["Kieffer, B.", "Arndt, N.", "Lapierre, H.", "Bastien, F.", "Bosch, D.", "Pecher, A.", "Yirgu, G.", "Ayalew, D.", "Weis, D."],
+    "year": 2004,
+    "journal": "Journal of Petrology, 45(4), 793–834",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Flood+and+Shield+Basalts+from+Ethiopia+Kieffer+Arndt+2004",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Caracterização geoquímica e isotópica abrangente das séries LT, HT1 e HT2 da Etiópia, distinguindo contribuições da cabeça de pluma de Afar e da litosfera pan-africana.",
+      "en": "Comprehensive geochemical and isotopic study of Ethiopian LT, HT1, and HT2 suites, resolving Afar plume-head and Pan-African lithospheric contributions."
+    }
+  },
+  {
+    "id": "aa-rooney-2017",
+    "provinceId": "afro-arabian",
+    "title": "The Cenozoic magmatism of East-Africa: Part I — Flood basalts and pulsed magmatism",
+    "authors": ["Rooney, T. O."],
+    "year": 2017,
+    "journal": "Lithos, 286–287, 264–301",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Cenozoic+magmatism+of+East-Africa+Part+I+Rooney+2017",
+    "topics": ["review", "geodynamics"],
+    "contribution": {
+      "pt": "Síntese moderna integrando evolução temporal, petrológica e tectônica dos derrames basálticos afro-árabes desde o Eoceno tardio até o rifteamento em Afar.",
+      "en": "Modern synthesis integrating the temporal, petrological, and tectonic evolution of Afro-Arabian flood basalts from late Eocene precursors to Afar rifting."
+    }
+  },
+  {
+    "id": "ccop-kerr-1997",
+    "provinceId": "caribbean-colombian",
+    "title": "Cretaceous Basaltic Terranes in Western Colombia: Elemental, Chronological and Sr-Nd Isotopic Constraints on Petrogenesis",
+    "authors": ["Kerr, A. C.", "Marriner, G. F.", "Tarney, J.", "Nivia, A.", "Saunders, A. D.", "Thirlwall, M. F.", "Sinton, C. W."],
+    "year": 1997,
+    "journal": "Journal of Petrology, 38(6), 677–702",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Cretaceous+Basaltic+Terranes+in+Western+Colombia+Kerr+1997",
+    "topics": ["geochemistry", "petrogenesis", "tectonics"],
+    "contribution": {
+      "pt": "Correlaciona os terrenos basálticos acrescionários da Cordilheira Ocidental da Colômbia (e Ilha de Gorgona) ao Platô Oceânico Caribenho, confirmando origem de pluma no Pacífico (~90 Ma).",
+      "en": "Correlates accreted basaltic terranes of Colombia's Western Cordillera (and Gorgona Island) with the Caribbean Oceanic Plateau, confirming a ~90 Ma Pacific plume origin."
+    }
+  },
+  {
+    "id": "ccop-sinton-1998",
+    "provinceId": "caribbean-colombian",
+    "title": "An oceanic flood basalt province within the Caribbean plate",
+    "authors": ["Sinton, C. W.", "Duncan, R. A.", "Storey, M.", "Lewis, J.", "Estrada, J. J."],
+    "year": 1998,
+    "journal": "Earth and Planetary Science Letters, 155(3–4), 221–235",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=An+oceanic+flood+basalt+province+within+the+Caribbean+plate+Sinton+1998",
+    "topics": ["geochronology", "tectonics"],
+    "contribution": {
+      "pt": "Apresenta datações ⁴⁰Ar/³⁹Ar em múltiplos locais do Caribe (Curaçao, Haiti, Nicarágua, DSDP) definindo dois pulsos principais (~91–88 Ma e ~76 Ma).",
+      "en": "Reports ⁴⁰Ar/³⁹Ar dates across Caribbean localities (Curaçao, Haiti, Nicaragua, DSDP sites) defining two principal magmatic pulses (~91–88 Ma and ~76 Ma)."
+    }
+  },
+  {
+    "id": "ccop-turgeon-2008",
+    "provinceId": "caribbean-colombian",
+    "title": "Cretaceous oceanic anoxic event 2 triggered by a massive magmatic episode",
+    "authors": ["Turgeon, S. C.", "Creaser, R. A."],
+    "year": 2008,
+    "journal": "Nature, 454, 323–326",
+    "doi": "10.1038/nature07076",
+    "topics": ["climate_extinction", "geochemistry"],
+    "contribution": {
+      "pt": "Análises isotópicas de ósmio em seções do Atlântico e Pacífico mostram um grande influxo mantélico submarino imediatamente antes do OAE-2 (~94 Ma), apontando para o pulso inicial da CCOP.",
+      "en": "Osmium isotope records from Atlantic and Pacific sections reveal a massive submarine mantle-derived flux right before OAE-2 (~94 Ma), pointing to initial CCOP volcanism."
+    }
+  },
+  {
+    "id": "sr-sager-2013",
+    "provinceId": "shatsky-rise",
+    "title": "An immense shield volcano within the Shatsky Rise oceanic plateau, northwest Pacific Ocean",
+    "authors": ["Sager, W. W.", "Zhang, J.", "Korenaga, J.", "Sano, T.", "Koppers, A. A. P.", "Widdowson, M.", "Mahoney, J. J."],
+    "year": 2013,
+    "journal": "Nature Geoscience, 6, 976–981",
+    "doi": "10.1038/ngeo1934",
+    "topics": ["geodynamics", "stratigraphy"],
+    "contribution": {
+      "pt": "Integra perfis sísmicos e testemunhos da Expedição IODP 324 revelando a arquitetura gigantesca do Maciço Tamu no núcleo sul da Elevação de Shatsky.",
+      "en": "Integrates seismic reflection profiles and IODP Expedition 324 cores revealing the immense volcanic architecture of Tamu Massif in southern Shatsky Rise."
+    }
+  },
+  {
+    "id": "sr-sager-2019",
+    "provinceId": "shatsky-rise",
+    "title": "Oceanic plateau formation by seafloor spreading implied by Tamu Massif magnetic anomalies",
+    "authors": ["Sager, W. W.", "Huang, Y.", "Tominaga, M.", "Greene, J. A.", "Nakanishi, M.", "Zhang, J."],
+    "year": 2019,
+    "journal": "Nature Geoscience, 12, 661–666",
+    "doi": "10.1038/s41561-019-0390-y",
+    "topics": ["paleomagnetism", "tectonics"],
+    "contribution": {
+      "pt": "Mapeamento magnético detalhado mostra lineações magnéticas contínuas cruzando o Maciço Tamu, redefinindo sua formação como vulcanismo de dorsal hiperativo em uma junção tríplice.",
+      "en": "Detailed magnetic anomaly mapping reveals continuous seafloor spreading lineations across Tamu Massif, redefining its construction as plume-enhanced ridge spreading at a triple junction."
+    }
+  },
+  {
+    "id": "sr-sano-2012",
+    "provinceId": "shatsky-rise",
+    "title": "Geochemical evolution of Shatsky Rise, northwest Pacific: Insights from IODP Expedition 324",
+    "authors": ["Sano, T.", "Shimizu, K.", "Ishikawa, A.", "Senda, R.", "Chang, Q.", "Kimura, J.-I.", "Widdowson, M.", "Sager, W. W."],
+    "year": 2012,
+    "journal": "Geochemistry, Geophysics, Geosystems, 13, Q08010",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Geochemical+evolution+of+Shatsky+Rise+IODP+324+Sano+2012",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Caracteriza os basaltos recuperados nos maciços Tamu, Ori e Shirshov, evidenciando mistura entre fonte tipo MORB e componente enriquecido de pluma.",
+      "en": "Characterizes basalts drilled from Tamu, Ori, and Shirshov massifs, documenting mixing between MORB-type upper mantle and an enriched plume component."
+    }
+  },
+  {
+    "id": "ca-pankhurst-1998",
+    "provinceId": "chon-aike",
+    "title": "The Chon Aike province of Patagonia and related rocks in West Antarctica: A silicic large igneous province",
+    "authors": ["Pankhurst, R. J.", "Leat, P. T.", "Sruoga, P.", "Rapela, C. W.", "Márquez, M.", "Storey, B. C.", "Riley, T. R."],
+    "year": 1998,
+    "journal": "Journal of Volcanology and Geothermal Research, 81(1–2), 113–136",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Chon+Aike+province+of+Patagonia+silicic+large+igneous+province+Pankhurst+1998",
+    "topics": ["review", "geochemistry", "tectonics"],
+    "contribution": {
+      "pt": "Estabelece o conceito de Província Ígnea Silicosa (SLIP) para Chon Aike na Patagônia e Península Antártica, ligando sua geração por anatexia crustal ao impacto térmico da ruptura do Gondwana.",
+      "en": "Establishes the Silicic Large Igneous Province (SLIP) paradigm for Chon Aike across Patagonia and West Antarctica, linking crustal anatexis to Gondwana breakup."
+    }
+  },
+  {
+    "id": "ca-pankhurst-2000",
+    "provinceId": "chon-aike",
+    "title": "Episodic Silicic Volcanism in Patagonia and the Antarctic Peninsula: Chronology of Magmatism Associated with the Break-up of Gondwana",
+    "authors": ["Pankhurst, R. J.", "Riley, T. R.", "Fanning, C. M.", "Kelley, S. P."],
+    "year": 2000,
+    "journal": "Journal of Petrology, 41(5), 605–625",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Episodic+Silicic+Volcanism+in+Patagonia+Pankhurst+2000",
+    "topics": ["geochronology", "tectonics"],
+    "contribution": {
+      "pt": "Define os três episódios principais do vulcanismo silicático de Chon Aike (V1, V2 e V3 entre 188 e 153 Ma) e sua migração progressiva da margem atlântica para a margem andina.",
+      "en": "Defines the three major silicic eruptive pulses of Chon Aike (V1, V2, and V3 from 188 to 153 Ma) and their progressive westward migration toward the Andean margin."
+    }
+  },
+  {
+    "id": "ca-navarrete-2019",
+    "provinceId": "chon-aike",
+    "title": "Lower Jurassic to Early Paleogene intraplate contraction in southern Patagonia: Implications for the Chon Aike Silicic LIP",
+    "authors": ["Navarrete, C.", "Gianni, G.", "Encinas, A.", "Márquez, M.", "Kamerbeek, Y.", "Valle, M.", "Folguera, A."],
+    "year": 2019,
+    "journal": "Earth-Science Reviews, 194, 125–159",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Chon+Aike+Silicic+LIP+Patagonia+Navarrete+2019",
+    "topics": ["geodynamics", "tectonics"],
+    "contribution": {
+      "pt": "Reavalia o papel da dinâmica de subducção da margem proto-pacífica (slab rollback e janelas astenosféricas) interagindo com a pluma de Karoo na geração dos ignimbritos patagônicos.",
+      "en": "Re-evaluates the role of proto-Pacific slab dynamics (slab rollback and tearing) interacting with the Karoo plume in driving Patagonian ignimbrite flare-ups."
+    }
+  },
+  {
+    "id": "ws-bryan-1997",
+    "provinceId": "whitsunday",
+    "title": "Early Cretaceous volcano-sedimentary successions along the eastern Australian continental margin: Implications for the break-up of eastern Gondwana",
+    "authors": ["Bryan, S. E.", "Constantine, A. E.", "Stephens, C. J.", "Ewart, A.", "Schön, R. W.", "Parianos, J."],
+    "year": 1997,
+    "journal": "Earth and Planetary Science Letters, 153(1–2), 85–102",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Early+Cretaceous+volcano-sedimentary+successions+eastern+Australian+Bryan+1997",
+    "topics": ["stratigraphy", "tectonics"],
+    "contribution": {
+      "pt": "Identifica a Província Vulcânica de Whitsunday como uma enorme SLIP cretácica e demonstra que ela abasteceu os depósitos vulcanogênicos da Grande Bacia Artesiana australiana.",
+      "en": "Identifies the Whitsunday Volcanic Province as a massive Cretaceous SLIP and demonstrates its provenance link to Great Artesian Basin volcanogenic sediments."
+    }
+  },
+  {
+    "id": "ws-bryan-2000",
+    "provinceId": "whitsunday",
+    "title": "The Whitsunday Volcanic Province, Central Queensland, Australia: lithological and stratigraphic investigations of a silicic-dominated large igneous province",
+    "authors": ["Bryan, S. E.", "Ewart, A.", "Stephens, C. J.", "Parianos, J.", "Downes, P. J."],
+    "year": 2000,
+    "journal": "Journal of Volcanology and Geothermal Research, 99(1–4), 55–78",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Whitsunday+Volcanic+Province+lithological+stratigraphic+Bryan+2000",
+    "topics": ["stratigraphy", "petrogenesis"],
+    "contribution": {
+      "pt": "Detalha a arquitetura vulcânica, fácies ignimbríticas e estilo eruptivo explosivo predominante da Província de Whitsunday ao longo da costa de Queensland.",
+      "en": "Details the volcanic architecture, ignimbrite facies, and predominantly explosive eruptive style of the Whitsunday Province along coastal Queensland."
+    }
+  },
+  {
+    "id": "ws-bryan-2008",
+    "provinceId": "whitsunday",
+    "title": "Revised definition of Large Igneous Provinces (LIPs)",
+    "authors": ["Bryan, S. E.", "Ernst, R. E."],
+    "year": 2008,
+    "journal": "Earth-Science Reviews, 86(1–4), 175–202",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Revised+definition+of+Large+Igneous+Provinces+Bryan+Ernst+2008",
+    "topics": ["review"],
+    "contribution": {
+      "pt": "Marco conceitual que redefine formalmente os critérios de área, volume e duração das LIPs globais e incorpora oficialmente as Silicic LIPs (usando Whitsunday e Chon Aike como casos-tipo).",
+      "en": "Conceptual milestone redefining area, volume, and duration criteria for global LIPs and formally integrating Silicic LIPs (with Whitsunday and Chon Aike as type examples)."
+    }
+  },
+  {
+    "id": "mk-lechemainant-1989",
+    "provinceId": "mackenzie",
+    "title": "The 1267 Ma Mackenzie igneous events, Canada: evidence for a mantle plume origin",
+    "authors": ["LeCheminant, A. N.", "Heaman, L. H."],
+    "year": 1989,
+    "journal": "Earth and Planetary Science Letters, 96(1–2), 38–48",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+1267+Ma+Mackenzie+igneous+events+Canada+LeCheminant+Heaman+1989",
+    "topics": ["geochronology", "geodynamics"],
+    "contribution": {
+      "pt": "Datações U–Pb precisas em baddeleyita (1267 ± 2 Ma) ligam os diques Mackenzie, a intrusão de Muskox e os basaltos Coppermine River a um evento único de pluma mantélica mesoproterozoica.",
+      "en": "Precise U–Pb baddeleyite dating (1267 ± 2 Ma) links the Mackenzie dikes, Muskox intrusion, and Coppermine River basalts to a single Mesoproterozoic mantle plume event."
+    }
+  },
+  {
+    "id": "mk-ernst-1992",
+    "provinceId": "mackenzie",
+    "title": "Evidence from magnetic fabric for the flow pattern of magma in the Mackenzie giant radiating dyke swarm",
+    "authors": ["Ernst, R. E.", "Baragar, W. R. A."],
+    "year": 1992,
+    "journal": "Nature, 356, 511–513",
+    "doi": "10.1038/356511a0",
+    "topics": ["paleomagnetism", "geodynamics"],
+    "contribution": {
+      "pt": "Usa anisotropia de suscetibilidade magnética (ASM) para provar que o magma subiu verticalmente próximo ao foco da pluma e fluiu lateralmente por >2.000 km ao longo do leque de diques Mackenzie.",
+      "en": "Uses anisotropy of magnetic susceptibility (AMS) to show vertical magma ascent near the plume focal center transitioning to >2,000 km lateral flow along the Mackenzie dike fan."
+    }
+  },
+  {
+    "id": "mk-baragar-1996",
+    "provinceId": "mackenzie",
+    "title": "Longitudinal petrochemical variation in the Mackenzie dyke swarm, northwestern Canadian Shield",
+    "authors": ["Baragar, W. R. A.", "Ernst, R. E.", "Hulbert, L.", "Peterson, T."],
+    "year": 1996,
+    "journal": "Journal of Petrology, 37(2), 317–359",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Longitudinal+petrochemical+variation+in+the+Mackenzie+dyke+swarm+Baragar+1996",
+    "topics": ["geochemistry", "petrogenesis"],
+    "contribution": {
+      "pt": "Mapeia variações geoquímicas ao longo de milhares de quilômetros do enxame Mackenzie, revelando sistemas de câmaras magmáticas zonadas no topo da pluma.",
+      "en": "Maps geochemical gradients over thousands of kilometers along the Mackenzie swarm, illuminating zoned magma reservoirs above the plume center."
+    }
+  },
+  {
+    "id": "bv-zeh-2015",
+    "provinceId": "bushveld",
+    "title": "The Bushveld Complex was emplaced and cooled in less than one million years – results of zirconology, and geotectonic implications",
+    "authors": ["Zeh, A.", "Ovtcharova, M.", "Wilson, A. H.", "Schaltegger, U."],
+    "year": 2015,
+    "journal": "Earth and Planetary Science Letters, 418, 103–114",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Bushveld+Complex+was+emplaced+and+cooled+in+less+than+one+million+years+Zeh+2015",
+    "topics": ["geochronology", "petrogenesis"],
+    "contribution": {
+      "pt": "Datações CA-ID-TIMS U–Pb em zircões de todas as zonas da Suíte Rustenburg comprovam que todo o gigantesco Complexo de Bushveld foi alojado e cristalizado em ~1 Ma (2055,9–2054,9 Ma).",
+      "en": "CA-ID-TIMS U–Pb zircon dates across all Rustenburg Layered Suite zones prove the colossal Bushveld Complex was emplaced and cooled within ~1 Myr (2055.9–2054.9 Ma)."
+    }
+  },
+  {
+    "id": "bv-cawthorn-2015",
+    "provinceId": "bushveld",
+    "title": "The Bushveld Complex, South Africa",
+    "authors": ["Cawthorn, R. G."],
+    "year": 2015,
+    "journal": "Layered Intrusions (Springer), 517–587",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=The+Bushveld+Complex+South+Africa+Cawthorn+2015+Layered+Intrusions",
+    "topics": ["review", "mineralization", "petrogenesis"],
+    "contribution": {
+      "pt": "Revisão clássica sobre a estratigrafia ígnea, evolução magmática e gênese das camadas mineralizadas em Pt–Pd–Cr–V (Merensky Reef e UG2) no Complexo de Bushveld.",
+      "en": "Authoritative review of the igneous stratigraphy, magmatic evolution, and origin of the Pt–Pd–Cr–V ore horizons (Merensky Reef and UG2) in the Bushveld Complex."
+    }
+  },
+  {
+    "id": "bv-mungall-2016",
+    "provinceId": "bushveld",
+    "title": "U–Pb geochronology documents out-of-sequence emplacement of ultramafic layers in the Bushveld Igneous Complex of South Africa",
+    "authors": ["Mungall, J. E.", "Kamo, S. L.", "McQuade, S."],
+    "year": 2016,
+    "journal": "Nature Communications, 7, 13385",
+    "doi": "10.1038/ncomms13385",
+    "topics": ["geochronology", "mineralization"],
+    "contribution": {
+      "pt": "Mostra que algumas camadas ultramáficas ricas em cromita e platina foram injetadas como soleiras fora de sequência estratigráfica dentro de cumulatos parcialmente cristalizados.",
+      "en": "Demonstrates that certain chromite- and PGE-rich ultramafic layers were emplaced as out-of-sequence sills within partially solidified cumulate piles."
+    }
+  },
+  {
+    "id": "wr-greene-2010",
+    "provinceId": "wrangellia",
+    "title": "A detailed geochemical study of island arc crust: the Talkeetna Arc section, and Wrangellia flood basalts",
+    "authors": ["Greene, A. R.", "Scoates, J. S.", "Weis, D.", "Katvala, E. C.", "Israel, S.", "Nixon, G. T."],
+    "year": 2010,
+    "journal": "Geosphere, 6(2), 105–140",
+    "doi": null,
+    "url": "https://scholar.google.com/scholar?q=Architecture+and+origin+of+the+Wrangellia+flood+basalts+Greene+Scoates+2010",
+    "topics": ["review", "stratigraphy", "geochemistry"],
+    "contribution": {
+      "pt": "Síntese de referência da arquitetura estratigráfica, geoquímica e volume dos basaltos do Platô de Wrangellia do Alasca até a Ilha de Vancouver.",
+      "en": "Benchmark synthesis of the stratigraphic architecture, geochemistry, and volume of Wrangellia flood basalts from Alaska to Vancouver Island."
+    }
+  },
+  {
+    "id": "wr-dalcorso-2020",
+    "provinceId": "wrangellia",
+    "title": "Extinction and dawn of the modern world in the Carnian (Late Triassic)",
+    "authors": ["Dal Corso, J.", "Bernardi, M.", "Sun, Y.", "Song, H.", "Seyfullah, L. J.", "Preto, N.", "Gianolla, P.", "Ruffell, A.", "Kustatscher, E.", "Roghi, G.", "Merico, A.", "Hohn, S.", "Schmidt, A. R.", "Marzoli, A.", "Newton, R. J.", "Wignall, P. B.", "Benton, M. J."],
+    "year": 2020,
+    "journal": "Science Advances, 6(38), eaba0099",
+    "doi": "10.1126/sciadv.aba0099",
+    "topics": ["climate_extinction", "review"],
+    "contribution": {
+      "pt": "Consolida evidências globais ligando o magmatismo da LIP de Wrangellia (~234–232 Ma) ao Episódio Pluvial Carniano, extinção marinha/terrestre e radiação evolutiva dos dinossauros e floras modernas.",
+      "en": "Consolidates global evidence linking Wrangellia LIP eruptions (~234–232 Ma) to the Carnian Pluvial Episode, biotic crisis, and evolutionary radiation of dinosaurs and modern floras."
+    }
+  },
+  {
+    "id": "wr-richards-1991",
+    "provinceId": "wrangellia",
+    "title": "A mantle plume initiation model for the Wrangellia flood basalt and other oceanic plateaus",
+    "authors": ["Richards, M. A.", "Jones, D. L.", "Duncan, R. A.", "DePaolo, D. J."],
+    "year": 1991,
+    "journal": "Science, 254(5029), 263–267",
+    "doi": "10.1126/science.254.5029.263",
+    "topics": ["geodynamics", "tectonics"],
+    "contribution": {
+      "pt": "Trabalho clássico que utilizou a rápida transição de lavas submarinas para subaéreas em Wrangellia (~5 Ma) como modelo de referência para a iniciação de cabeças de pluma mantélica em platôs oceânicos.",
+      "en": "Classic paper using Wrangellia's rapid submarine-to-subaerial emergence (~5 Myr) as a foundational model for mantle plume-head initiation of oceanic plateaus."
+    }
+  }
+]
