@@ -182,6 +182,34 @@
     }
   },
   {
+    "id": "pe-peate-1997",
+    "provinceId": "parana-etendeka",
+    "title": "The Paraná-Etendeka Province",
+    "authors": ["Peate, D. W."],
+    "year": 1997,
+    "journal": "AGU Geophysical Monograph Series, 100, 217–245",
+    "doi": "10.1029/GM100p0217",
+    "topics": ["review", "geochemistry", "stratigraphy", "petrogenesis"],
+    "contribution": {
+      "pt": "Capítulo de síntese clássico da série Geophysical Monograph (AGU) sobre a Província Paraná-Etendeka, integrando estratigrafia regional, classificação dos magmatipos basálticos e riolíticos, fontes mantélicas e processos de diferenciação magmática.",
+      "en": "Classic AGU Geophysical Monograph synthesis on the Paraná-Etendeka Province, integrating regional stratigraphy, basalt and rhyolite magma-type classifications, mantle sources, and shallow-level differentiation processes."
+    }
+  },
+  {
+    "id": "pe-frank-2009",
+    "provinceId": "parana-etendeka",
+    "title": "Review of the areal extent and the volume of the Serra Geral Formation, Paraná Basin, South America",
+    "authors": ["Frank, H. T.", "Gomes, M. E. B.", "Formoso, M. L. L."],
+    "year": 2009,
+    "journal": "Pesquisas em Geociências, 36(1), 49–57",
+    "doi": "10.22456/1807-9806.17874",
+    "topics": ["review", "stratigraphy"],
+    "contribution": {
+      "pt": "Revisão sistemática das estimativas de área de ocorrência, espessura e volume total de rochas vulcânicas da Formação/Grupo Serra Geral na Bacia do Paraná, consolidando métricas de extensão continental frequentemente adotadas na literatura.",
+      "en": "Systematic review of areal extent, thickness, and total volcanic volume estimates for the Serra Geral Formation/Group in the Paraná Basin, establishing widely cited dimensional benchmarks."
+    }
+  },
+  {
     "id": "st-campbell-1992",
     "provinceId": "siberian-traps",
     "title": "Synchronism of the Siberian Traps and the Permian-Triassic Boundary",
