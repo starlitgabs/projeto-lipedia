@@ -168,6 +168,20 @@
     }
   },
   {
+    "id": "pe-abdelmalak-2025",
+    "provinceId": "parana-etendeka",
+    "title": "Breakup magmatism in the South Atlantic: Mechanisms and implications",
+    "authors": ["Abdelmalak, M. M.", "Rossetti, L. M.", "Millett, J. M.", "Planke, S.", "Jerram, D. A.", "Faleide, J. I.", "Polteau, S."],
+    "year": 2025,
+    "journal": "Earth-Science Reviews, 264, 105088",
+    "doi": "10.1016/j.earscirev.2025.105088",
+    "topics": ["review", "tectonics", "geodynamics", "climate_extinction"],
+    "contribution": {
+      "pt": "Revisão abrangente sobre os mecanismos tectono-magmáticos e a evolução da ruptura continental e margens vulcânicas passivas do Atlântico Sul, integrando dados sísmicos, geoquímicos e modelagem geodinâmica da PMPE/SAIP e suas implicações climáticas no Valanginiano.",
+      "en": "Comprehensive review of tectono-magmatic mechanisms and emplacement history during South Atlantic continental breakup and volcanic margin formation, integrating seismic, geochemical, and geodynamic data for the PEMP/SAIP and Valanginian environmental links."
+    }
+  },
+  {
     "id": "st-campbell-1992",
     "provinceId": "siberian-traps",
     "title": "Synchronism of the Siberian Traps and the Permian-Triassic Boundary",
@@ -440,6 +454,48 @@
     "contribution": {
       "pt": "Datações ⁴⁰Ar/³⁹Ar na Groenlândia Oriental confirmam a coincidência exata entre a fase sin-ruptura da NAIP e o início do Máximo Térmico do Paleoceno–Eoceno.",
       "en": "⁴⁰Ar/³⁹Ar geochronology from East Greenland confirms exact temporal overlap between syn-breakup NAIP flood volcanism and the onset of the Paleocene–Eocene Thermal Maximum."
+    }
+  },
+  {
+    "id": "naip-millett-2021",
+    "provinceId": "naip",
+    "title": "The Rosebank Field, NE Atlantic: Volcanic characterisation of an inter-lava hydrocarbon discovery",
+    "authors": ["Millett, J. M.", "Jerram, D. A.", "Manton, B.", "Planke, S.", "Ablard, P.", "Wallis, D.", "Hole, M. J.", "Brandsen, H.", "Jolley, D. W.", "Dennehy, C."],
+    "year": 2021,
+    "journal": "Basin Research, 33(6), 2883–2913",
+    "doi": "10.1111/bre.12585",
+    "topics": ["stratigraphy", "tectonics"],
+    "contribution": {
+      "pt": "Caracteriza em detalhe as fácies vulcânicas e sequências inter-lavas do Campo de Rosebank (Bacia Faroe–Shetland, Atlântico Nordeste), demonstrando como derrames basálticos e depósitos siliciclásticos intercalados da NAIP controlam sistemas petrolíferos em margens vulcânicas.",
+      "en": "Provides detailed volcanic facies and inter-lava characterization of the Rosebank Field (Faroe–Shetland Basin, NE Atlantic), demonstrating how NAIP flood basalts and interbedded siliciclastics govern hydrocarbon reservoirs along volcanic margins."
+    }
+  },
+  {
+    "id": "naip-planke-1994",
+    "provinceId": "naip",
+    "title": "Geophysical response of flood basalts from analysis of wire line logs: Ocean Drilling Program Site 642, Vøring volcanic margin",
+    "authors": ["Planke, S."],
+    "year": 1994,
+    "journal": "Journal of Geophysical Research: Solid Earth, 99(B5), 9279–9296",
+    "doi": "10.1029/94JB00496",
+    "topics": ["stratigraphy", "geodynamics"],
+    "contribution": {
+      "pt": "Estudo clássico utilizando perfis geofísicos de poço (ODP Site 642, Platô de Vøring) para caracterizar a resposta petrofísica e a arquitetura interna de pacotes de derrames basálticos e refletores mergulhantes para o mar (SDRs) na margem norueguesa.",
+      "en": "Classic wireline-log study at ODP Site 642 (Vøring Plateau) characterizing the petrophysical signature and internal flow architecture of flood basalts and seaward-dipping reflectors (SDRs) along the Norwegian volcanic margin."
+    }
+  },
+  {
+    "id": "naip-eldholm-1989",
+    "provinceId": "naip",
+    "title": "Evolution of the Vøring Volcanic Margin",
+    "authors": ["Eldholm, O.", "Thiede, J.", "Taylor, E."],
+    "year": 1989,
+    "journal": "Proceedings of the Ocean Drilling Program, Scientific Results, 104, 1033–1065",
+    "doi": "10.2973/odp.proc.sr.104.191.1989",
+    "topics": ["tectonics", "stratigraphy", "review"],
+    "contribution": {
+      "pt": "Síntese seminal do ODP Leg 104 sobre a evolução tectono-magmática da Margem Vulcânica de Vøring, documentando a formação de crosta espessada e derrames subaéreos a marinhos rasos durante a abertura do Atlântico Nordeste.",
+      "en": "Seminal ODP Leg 104 synthesis on the tectono-magmatic evolution of the Vøring Volcanic Margin, documenting thickened igneous crust and subaerial-to-shallow-marine flood volcanism during NE Atlantic breakup."
     }
   },
   {
