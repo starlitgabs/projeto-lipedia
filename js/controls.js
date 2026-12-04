@@ -8,6 +8,7 @@ import {
   LIP_TYPE_COLORS,
   ERA_COLORS,
   STRINGS,
+  APP_VERSION,
   t,
   pick,
   formatArea,
@@ -48,7 +49,9 @@ export function applyStaticI18n() {
     el.setAttribute('title', t(key, lang));
   });
 
-  // Update active language buttons
+  // Update version badge & active language buttons
+  const versionBadge = document.getElementById('app-version-badge');
+  if (versionBadge) versionBadge.textContent = `v${APP_VERSION}`;
   document.getElementById('lang-pt')?.classList.toggle('is-active', lang === 'pt');
   document.getElementById('lang-en')?.classList.toggle('is-active', lang === 'en');
 

@@ -35,6 +35,7 @@
 ## 4. Regras de Código, UI e i18n
 
 - **Sem texto hardcoded na UI:** toda string visível deve estar em `js/i18n.js` (`STRINGS`) usando atributos `data-i18n`, `data-i18n-placeholder` ou `data-i18n-title` para elementos estáticos.
+- **Versionamento explícito:** a versão exibida na etiqueta do cabeçalho é definida por `APP_VERSION` em `js/i18n.js` (com fallback em `index.html`); **não alterar a versão automaticamente** — modifique-a apenas quando o usuário solicitar explicitamente.
 - **Estado centralizado:** alterar estado somente via `setState(patch, reason)` em `js/state.js`; nunca mutar `state` diretamente fora do store.
 - **Consistência visual e responsiva:** manter tokens em `css/tokens.css` e preservar os breakpoints de `css/layout.css` (`1320px`, `1180px`, `900px`).
 - **Qualidade e modularidade:** funções pequenas e coesas, retorno antecipado, sem duplicação de lógica e preservando comentários/docstrings existentes.

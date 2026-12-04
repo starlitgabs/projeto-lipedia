@@ -19,10 +19,12 @@ export const ERA_COLORS = {
 
 export const LIP_TYPES = ['cfb', 'oceanic_plateau', 'volcanic_margin', 'silicic', 'intrusive_dike'];
 export const ERAS = ['cenozoic', 'mesozoic', 'paleozoic', 'proterozoic'];
+export const APP_VERSION = '0.1.3-alpha';
 
 export const STRINGS = {
   pt: {
     brandSubtitle: 'Atlas de Grandes Províncias Ígneas',
+    versionTitle: 'Versão atual do LIPedia',
     featuredPill: 'Paraná-Etendeka (PMPE)',
     searchPlaceholder: 'Buscar província, região ou trabalho...',
     basemapDark: 'Escuro Científico',
@@ -184,6 +186,7 @@ export const STRINGS = {
 
   en: {
     brandSubtitle: 'Large Igneous Provinces Atlas',
+    versionTitle: 'Current LIPedia version',
     featuredPill: 'Paraná-Etendeka (PEMP)',
     searchPlaceholder: 'Search province, region, or study...',
     basemapDark: 'Scientific Dark',

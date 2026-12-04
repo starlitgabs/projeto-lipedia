@@ -39,6 +39,7 @@ projeto-lipedia/
 │   ├── notice.css              # Estilos do modal de aviso inicial ("projeto em andamento")
 │   ├── groups.css              # Botões e cards detalhados de subgrupos (Grupo Serra Geral / Grupo Etendeka)
 │   ├── drawer-kpis.css         # Estilos da seção recolhível de KPIs (métricas principais) no drawer
+│   ├── version.css             # Estilos da etiqueta de versão (.version-badge) abaixo do logotipo
 │   └── mobile.css              # Layout responsivo mobile (<= 900px / <= 440px): HUD 1 linha, popovers e bottom-sheet 3 níveis
 │
 ├── js/
@@ -167,7 +168,8 @@ Ordem de carregamento em `index.html`:
 4. `css/notice.css` — estilos específicos do modal de aviso inicial de projeto em andamento (`#wip-modal`).
 5. `css/groups.css` — estilos dos botões e painel de dados dos grupos da província (`Grupo Serra Geral` / `Grupo Etendeka`).
 6. `css/drawer-kpis.css` — estilos do botão e resumo compacto da seção recolhível de KPIs no drawer.
-7. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
+7. `css/version.css` — estilos da etiqueta de versão (`#app-version-badge`) abaixo do logotipo no cabeçalho.
+8. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
 
 ---
 
@@ -220,3 +222,4 @@ Use esta tabela para encontrar rapidamente onde editar cada parte do sistema:
 | **2026-12-02** | `1.0` | Arquitetura inicial zero-build em ES Modules + MapLibre GL JS v5 (2D/3D), 4 mapas base Esri sem API key, dados separados (`lips.geojson`, `provinces.json`, `publications.json`) com 18 LIPs e 62 publicações (destaque para Paraná–Etendeka / Grupo Serra Geral), interface bilíngue PT/EN e validador `scripts/validate_data.py`. |
 | **2026-12-03** | `1.1` | Experiência mobile dedicada via `css/mobile.css` e `js/mobile-sheet.js`: bottom-sheet em 3 níveis (`peek`/`half`/`full`) com arraste e scroll unificado, HUD em linha única com busca/camadas em popover, timeline recolhível e exclusividade entre catálogo e detalhes da LIP. |
 | **2026-12-03** | `1.2` | Renomeada a província para *Província Magmática Paraná-Etendeka (PMPE)* / *Paraná-Etendeka Magmatic Province (PEMP)* e adicionada subdivisão interativa em dois botões abaixo da descrição (`Grupo Serra Geral` e `Grupo Etendeka`) via `js/drawer-groups.js` e `css/groups.css`. |
+| **2026-12-04** | `1.3` | Adicionada etiqueta suave de versão (`v0.1.3-alpha`) abaixo do logotipo (`css/version.css`, `APP_VERSION` em `js/i18n.js`). |
