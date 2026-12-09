@@ -40,6 +40,7 @@ projeto-lipedia/
 │   ├── groups.css              # Botões e cards detalhados de subgrupos (Grupo Serra Geral / Grupo Etendeka)
 │   ├── drawer-kpis.css         # Estilos da seção recolhível de KPIs (métricas principais) no drawer
 │   ├── version.css             # Estilos da etiqueta de versão (.version-badge) abaixo do logotipo
+│   ├── general-refs.css        # Estilos das abas do modal Sobre, Referências Gerais e atalho no catálogo
 │   └── mobile.css              # Layout responsivo mobile (<= 900px / <= 440px): HUD 1 linha, popovers e bottom-sheet 3 níveis
 │
 ├── js/
@@ -48,6 +49,8 @@ projeto-lipedia/
 │   ├── i18n.js                 # Traduções PT/EN, constantes de cores/categorias e formatadores numéricos (km², km³, m/km)
 │   ├── map.js                  # Motor MapLibre GL JS: basemaps Esri, projeção 2D/3D, camadas GeoJSON, hover tooltip e fitBounds
 │   ├── controls.js             # HUD superior, busca global, sidebar esquerda, legenda interativa, timeline e controles mobile
+│   ├── publications-ui.js      # Helpers compartilhados de cards de publicações, filtros e citações APA/BibTeX
+│   ├── general-refs.js         # Controlador do modal Sobre e da seção de Referências Gerais (LIPs globais)
 │   ├── drawer.js               # Painel lateral direito: KPIs, abas (Características, Trabalhos, Comparar & Dados), APA/BibTeX e exportação
 │   ├── drawer-groups.js        # Renderizador dos botões e dados individuais dos grupos da província (Serra Geral / Etendeka)
 │   ├── drawer-kpis.js          # Seção recolhível de KPIs (área, idade, volume, espessura) com resumo compacto
@@ -56,7 +59,7 @@ projeto-lipedia/
 ├── data/
 │   ├── lips.geojson            # Geometrias (Polygon / MultiPolygon) das 18 LIPs ligadas via properties.id
 │   ├── provinces.json          # Metadados bilíngues, métricas geológicas, bboxes e subunidades estratigráficas das 18 LIPs
-│   └── publications.json       # Catálogo de 62 publicações científicas ligadas às províncias via provinceId
+│   └── publications.json       # Catálogo de publicações por provinceId (incluindo "general" para referências globais de LIPs)
 │
 └── scripts/
     ├── preview.py              # Servidor local de pré-visualização (valida dados, desativa cache, abre navegador)
@@ -172,7 +175,8 @@ Ordem de carregamento em `index.html`:
 5. `css/groups.css` — estilos dos botões e painel de dados dos grupos da província (`Grupo Serra Geral` / `Grupo Etendeka`).
 6. `css/drawer-kpis.css` — estilos do botão e resumo compacto da seção recolhível de KPIs no drawer.
 7. `css/version.css` — estilos da etiqueta de versão (`#app-version-badge`) abaixo do logotipo no cabeçalho.
-8. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
+8. `css/general-refs.css` — estilos das abas do modal *Sobre*, seção de *Referências Gerais* e atalho no catálogo.
+9. `css/mobile.css` — layout responsivo mobile (`<= 900px` e `<= 440px`): HUD em linha única, popovers de busca/camadas, timeline recolhível, backdrop e bottom-sheet em 3 níveis com `100dvh` e `safe-area-inset`.
 
 ---
 
@@ -187,7 +191,7 @@ Todos os arquivos de dados são interligados pelo slug `id` da província:
   - Campos estruturais: `featured` (boolean), `acronym`, `type` (`cfb` | `oceanic_plateau` | `volcanic_margin` | `silicic` | `intrusive_dike`), `era` (`cenozoic` | `mesozoic` | `paleozoic` | `proterozoic`), `ageMa` (`{ peak, min, max, durationMyr }`), `areaKm2`, `originalAreaKm2`, `volumeKm3`, `maxThicknessM`, `bbox`, `focusBbox` (opcional).
   - Campos bilíngues obrigatórios (`{ pt, en }`): `name`, `region`, `geologicalPeriod`, `summary`, `lithology`, `geodynamics`, `environmentalImpact`, `mineralResources`, além de `subunits[]` opcional (`{ name: {pt, en}, detail: {pt, en} }`) e `groups[]` opcional (`{ id, name, subtitle, bbox, metrics, region, summary, lithology, stratigraphy[], mineralResources }`).
 - **`data/publications.json` (`Publication[]`)**
-  - Chave primária: `id`; chave estrangeira obrigatória: `provinceId`.
+  - Chave primária: `id`; chave estrangeira obrigatória: `provinceId` (um `id` de `provinces.json` ou `"general"` para referências conceituais/globais sobre LIPs).
   - Campos: `title`, `authors[]`, `year`, `journal`, `doi` (ou `null` quando `url` for fornecida), `url` (opcional se `doi` existir), `topics[]` (lista controlada em `VALID_TOPICS`), `contribution: { pt, en }`.
 
 ### Validação Obrigatória
@@ -226,3 +230,4 @@ Use esta tabela para encontrar rapidamente onde editar cada parte do sistema:
 | **2026-12-03** | `1.1` | Experiência mobile dedicada via `css/mobile.css` e `js/mobile-sheet.js`: bottom-sheet em 3 níveis (`peek`/`half`/`full`) com arraste e scroll unificado, HUD em linha única com busca/camadas em popover, timeline recolhível e exclusividade entre catálogo e detalhes da LIP. |
 | **2026-12-03** | `1.2` | Renomeada a província para *Província Magmática Paraná-Etendeka (PMPE)* / *Paraná-Etendeka Magmatic Province (PEMP)* e adicionada subdivisão interativa em dois botões abaixo da descrição (`Grupo Serra Geral` e `Grupo Etendeka`) via `js/drawer-groups.js` e `css/groups.css`. |
 | **2026-12-04** | `1.3` | Adicionada etiqueta suave de versão (`v0.1.3-alpha`) abaixo do logotipo (`css/version.css`, `APP_VERSION` em `js/i18n.js`). |
+| **2026-12-09** | `1.4` | Adicionada seção *Referências Gerais* para trabalhos globais sobre LIPs (`provinceId: "general"`), acessível pela busca global, filtros por tema e aba no modal *Sobre*, via `js/publications-ui.js`, `js/general-refs.js` e `css/general-refs.css`. |

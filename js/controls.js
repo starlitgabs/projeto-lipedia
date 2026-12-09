@@ -14,7 +14,8 @@ import {
   formatArea,
   formatNumber,
 } from './i18n.js';
-import { getState, setState, getFilteredProvinces } from './state.js';
+import { getState, setState, getFilteredProvinces, GENERAL_PROVINCE_ID } from './state.js';
+import { bindMobileControls } from './mobile-sheet.js';
 
 const ERA_RANGES = {
   all: [0, 2100],
@@ -54,12 +55,6 @@ export function applyStaticI18n() {
   if (versionBadge) versionBadge.textContent = `v${APP_VERSION}`;
   document.getElementById('lang-pt')?.classList.toggle('is-active', lang === 'pt');
   document.getElementById('lang-en')?.classList.toggle('is-active', lang === 'en');
-
-  // Update about modal body
-  const aboutBody = document.getElementById('about-modal-body');
-  if (aboutBody) {
-    aboutBody.innerHTML = STRINGS[lang]?.aboutHtml || STRINGS.pt.aboutHtml;
-  }
 }
 
 export function renderExplorer() {
@@ -79,6 +74,9 @@ export function renderExplorer() {
   if (statProv) statProv.textContent = String(filtered.length);
   if (statArea) statArea.textContent = formatNumber(totalAreaKm2 / 1_000_000, lang, 1);
   if (statPubs) statPubs.textContent = String(totalPubs);
+
+  const genShortcutCount = document.getElementById('general-refs-shortcut-count');
+  if (genShortcutCount) genShortcutCount.textContent = String(state.generalPublications.length);
 
   // Color mode buttons
   document.getElementById('color-by-type')?.classList.toggle('is-active', colorMode === 'type');
@@ -216,6 +214,20 @@ export function renderTimeline() {
   }
 }
 
+function matchesPublication(pub, trimmed) {
+  const hay = [
+    pub.title,
+    pub.authors.join(' '),
+    pub.journal,
+    String(pub.year),
+    pub.contribution.pt,
+    pub.contribution.en,
+  ]
+    .join(' ')
+    .toLowerCase();
+  return hay.includes(trimmed);
+}
+
 function renderSearchDropdown(query) {
   const dropdown = document.getElementById('search-results');
   const clearBtn = document.getElementById('search-clear-btn');
@@ -230,7 +242,7 @@ function renderSearchDropdown(query) {
     return;
   }
 
-  const { provinces, publications, provincesById, lang } = getState();
+  const { provinces, publications, generalPublications, provincesById, lang } = getState();
 
   const matchingProvinces = provinces
     .filter((p) => {
@@ -250,23 +262,12 @@ function renderSearchDropdown(query) {
     })
     .slice(0, 6);
 
+  const matchingGeneral = generalPublications.filter((pub) => matchesPublication(pub, trimmed)).slice(0, 4);
   const matchingPubs = publications
-    .filter((pub) => {
-      const hay = [
-        pub.title,
-        pub.authors.join(' '),
-        pub.journal,
-        String(pub.year),
-        pub.contribution.pt,
-        pub.contribution.en,
-      ]
-        .join(' ')
-        .toLowerCase();
-      return hay.includes(trimmed);
-    })
+    .filter((pub) => pub.provinceId !== GENERAL_PROVINCE_ID && matchesPublication(pub, trimmed))
     .slice(0, 5);
 
-  if (!matchingProvinces.length && !matchingPubs.length) {
+  if (!matchingProvinces.length && !matchingGeneral.length && !matchingPubs.length) {
     dropdown.innerHTML = `<div class="empty-state">${t('searchEmpty', lang)}</div>`;
     dropdown.hidden = false;
     return;
@@ -281,6 +282,20 @@ function renderSearchDropdown(query) {
         <button type="button" class="search-item" data-search-province="${p.id}">
           <span class="search-item-title">${escapeHtml(pick(p.name, lang))}</span>
           <span class="search-item-meta">~${p.ageMa.peak} Ma • ${escapeHtml(pick(p.region, lang))}</span>
+        </button>
+      `
+      )
+      .join('');
+  }
+
+  if (matchingGeneral.length) {
+    html += `<div class="search-group-title">${t('searchGroupGeneral', lang)}</div>`;
+    html += matchingGeneral
+      .map(
+        (pub) => `
+        <button type="button" class="search-item" data-search-general-pub="${pub.id}">
+          <span class="search-item-title">${escapeHtml(pub.title)}</span>
+          <span class="search-item-meta">${escapeHtml(pub.authors[0])} (${pub.year}) • ${escapeHtml(pub.journal)}</span>
         </button>
       `
       )
@@ -306,7 +321,13 @@ function renderSearchDropdown(query) {
   dropdown.hidden = false;
 }
 
-export function bindControls({ onSelectProvince, onBasemapChange, onProjectionChange, onResetView }) {
+export function bindControls({
+  onSelectProvince,
+  onOpenGeneralRef,
+  onBasemapChange,
+  onProjectionChange,
+  onResetView,
+}) {
   onSelectProvinceFn = onSelectProvince;
 
   // Legend / Filter Chips click delegation
@@ -441,6 +462,13 @@ export function bindControls({ onSelectProvince, onBasemapChange, onProjectionCh
       onSelectProvinceFn?.(pid);
       return;
     }
+    const genBtn = e.target.closest('[data-search-general-pub]');
+    if (genBtn) {
+      const pubId = genBtn.getAttribute('data-search-general-pub');
+      searchDropdown.hidden = true;
+      onOpenGeneralRef?.(pubId);
+      return;
+    }
     const pubBtn = e.target.closest('[data-search-pub-province]');
     if (pubBtn) {
       const pid = pubBtn.getAttribute('data-search-pub-province');
@@ -503,65 +531,5 @@ export function bindControls({ onSelectProvince, onBasemapChange, onProjectionCh
   document.getElementById('brand-reset')?.addEventListener('click', (e) => {
     e.preventDefault();
     onResetView?.();
-  });
-
-  // About Modal
-  const aboutModal = document.getElementById('about-modal');
-  document.getElementById('about-btn')?.addEventListener('click', () => {
-    if (aboutModal) aboutModal.hidden = false;
-  });
-  document.getElementById('about-close-btn')?.addEventListener('click', () => {
-    if (aboutModal) aboutModal.hidden = true;
-  });
-  aboutModal?.addEventListener('click', (e) => {
-    if (e.target === aboutModal) aboutModal.hidden = true;
-  });
-}
-
-function bindMobileControls({ onResetView }) {
-  const searchInput = document.getElementById('global-search');
-
-  document.getElementById('mobile-search-btn')?.addEventListener('click', () => {
-    const next = !getState().mobileSearchOpen;
-    setState({ mobileSearchOpen: next, mobileLayersOpen: false, mobileTimelineOpen: false }, 'mobile-hud');
-    if (next) setTimeout(() => searchInput?.focus(), 40);
-  });
-
-  document.getElementById('mobile-layers-btn')?.addEventListener('click', () => {
-    const next = !getState().mobileLayersOpen;
-    setState({ mobileLayersOpen: next, mobileSearchOpen: false, mobileTimelineOpen: false }, 'mobile-hud');
-  });
-
-  document.getElementById('mobile-reset-btn')?.addEventListener('click', () => {
-    setState({ mobileLayersOpen: false }, 'mobile-hud');
-    onResetView?.();
-  });
-
-  document.getElementById('explorer-close-btn')?.addEventListener('click', () => {
-    setState({ explorerOpen: false }, 'layout');
-  });
-
-  document.getElementById('mobile-timeline-toggle')?.addEventListener('click', () => {
-    const next = !getState().mobileTimelineOpen;
-    setState({ mobileTimelineOpen: next, mobileSearchOpen: false, mobileLayersOpen: false }, 'mobile-timeline');
-  });
-
-  document.getElementById('mobile-backdrop')?.addEventListener('click', () => {
-    setState(
-      {
-        explorerOpen: false,
-        mobileSearchOpen: false,
-        mobileLayersOpen: false,
-        mobileTimelineOpen: false,
-      },
-      'mobile-backdrop'
-    );
-  });
-
-  document.addEventListener('click', (e) => {
-    if (window.innerWidth > 900) return;
-    if (!e.target.closest('#basemap-popover') && !e.target.closest('#mobile-layers-btn')) {
-      if (getState().mobileLayersOpen) setState({ mobileLayersOpen: false }, 'mobile-hud');
-    }
   });
 }

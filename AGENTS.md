@@ -25,7 +25,7 @@
 ## 3. Regras de Dados e Curadoria (`data/`)
 
 - **Integridade 1:1:** todo `id` em `data/provinces.json` deve existir em `data/lips.geojson` (`properties.id`) e vice-versa.
-- **Publicações obrigatórias:** toda província precisa ter ao menos 1 registro vinculado via `provinceId` em `data/publications.json`, com `doi` ou `url` válido e `topics` dentro de `VALID_TOPICS`.
+- **Publicações obrigatórias:** toda província precisa ter ao menos 1 registro vinculado via `provinceId` em `data/publications.json`, com `doi` ou `url` válido e `topics` dentro de `VALID_TOPICS`. Referências globais/conceituais sobre LIPs usam `"provinceId": "general"`.
 - **Bilíngue obrigatório (`pt` e `en`):** todos os campos descritivos de `provinces.json`, `subunits` e `contribution` em `publications.json` devem conter `{ "pt": "...", "en": "..." }` não vazios.
 - **Geometria válida:** apenas `Polygon` ou `MultiPolygon` com anéis fechados (primeiro ponto == último ponto) e coordenadas `[lon, lat]` válidas.
 - **Destaque editorial:** preservar rigor científico e estratigráfico de `parana-etendeka` (Grupo Serra Geral) como província em destaque.

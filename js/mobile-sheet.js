@@ -68,3 +68,51 @@ export function initMobileSheet({ onClose, onSnapChange }) {
     dragStartY = null;
   });
 }
+
+export function bindMobileControls({ onResetView }) {
+  const searchInput = document.getElementById('global-search');
+
+  document.getElementById('mobile-search-btn')?.addEventListener('click', () => {
+    const next = !getState().mobileSearchOpen;
+    setState({ mobileSearchOpen: next, mobileLayersOpen: false, mobileTimelineOpen: false }, 'mobile-hud');
+    if (next) setTimeout(() => searchInput?.focus(), 40);
+  });
+
+  document.getElementById('mobile-layers-btn')?.addEventListener('click', () => {
+    const next = !getState().mobileLayersOpen;
+    setState({ mobileLayersOpen: next, mobileSearchOpen: false, mobileTimelineOpen: false }, 'mobile-hud');
+  });
+
+  document.getElementById('mobile-reset-btn')?.addEventListener('click', () => {
+    setState({ mobileLayersOpen: false }, 'mobile-hud');
+    onResetView?.();
+  });
+
+  document.getElementById('explorer-close-btn')?.addEventListener('click', () => {
+    setState({ explorerOpen: false }, 'layout');
+  });
+
+  document.getElementById('mobile-timeline-toggle')?.addEventListener('click', () => {
+    const next = !getState().mobileTimelineOpen;
+    setState({ mobileTimelineOpen: next, mobileSearchOpen: false, mobileLayersOpen: false }, 'mobile-timeline');
+  });
+
+  document.getElementById('mobile-backdrop')?.addEventListener('click', () => {
+    setState(
+      {
+        explorerOpen: false,
+        mobileSearchOpen: false,
+        mobileLayersOpen: false,
+        mobileTimelineOpen: false,
+      },
+      'mobile-backdrop'
+    );
+  });
+
+  document.addEventListener('click', (e) => {
+    if (window.innerWidth > 900) return;
+    if (!e.target.closest('#basemap-popover') && !e.target.closest('#mobile-layers-btn')) {
+      if (getState().mobileLayersOpen) setState({ mobileLayersOpen: false }, 'mobile-hud');
+    }
+  });
+}

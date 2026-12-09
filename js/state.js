@@ -5,6 +5,7 @@
 import { LIP_TYPES, ERAS } from './i18n.js';
 
 const STORAGE_LANG_KEY = 'lipedia_lang';
+export const GENERAL_PROVINCE_ID = 'general';
 
 const initialLang = (() => {
   try {
@@ -20,6 +21,7 @@ const state = {
   geojson: null,
   publications: [],
   publicationsByProvince: new Map(),
+  generalPublications: [],
 
   lang: initialLang,
   basemap: 'dark',
@@ -45,6 +47,12 @@ const state = {
   mobileTimelineOpen: false,
   mobileSearchOpen: false,
   mobileLayersOpen: false,
+
+  aboutModalOpen: false,
+  aboutModalTab: 'about', // 'about' | 'references'
+  generalTopicFilter: 'all',
+  generalSearchQuery: '',
+  highlightedGeneralPubId: null,
 };
 
 const listeners = new Set();
@@ -74,17 +82,23 @@ export function initData({ provinces, geojson, publications }) {
   provinces.forEach((p) => provincesById.set(p.id, p));
 
   const publicationsByProvince = new Map();
+  const generalPublications = [];
   provinces.forEach((p) => publicationsByProvince.set(p.id, []));
   publications.forEach((pub) => {
+    if (pub.provinceId === GENERAL_PROVINCE_ID) {
+      generalPublications.push(pub);
+      return;
+    }
     const list = publicationsByProvince.get(pub.provinceId) || [];
     list.push(pub);
     publicationsByProvince.set(pub.provinceId, list);
   });
 
-  // Sort each province's publications newest first
+  // Sort publications newest first
   publicationsByProvince.forEach((list) => {
     list.sort((a, b) => b.year - a.year);
   });
+  generalPublications.sort((a, b) => b.year - a.year);
 
   setState(
     {
@@ -93,6 +107,7 @@ export function initData({ provinces, geojson, publications }) {
       geojson,
       publications,
       publicationsByProvince,
+      generalPublications,
     },
     'data-loaded'
   );

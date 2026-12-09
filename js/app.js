@@ -13,6 +13,7 @@ import {
 } from './map.js';
 import { applyStaticI18n, renderExplorer, renderTimeline, bindControls } from './controls.js';
 import { renderDrawer, bindDrawerEvents } from './drawer.js';
+import { renderAboutModal, bindGeneralRefs, openAboutModal, closeAboutModal } from './general-refs.js';
 import { initMobileSheet } from './mobile-sheet.js';
 
 let toastTimer = null;
@@ -123,6 +124,7 @@ async function bootstrap() {
 
   bindControls({
     onSelectProvince: selectProvince,
+    onOpenGeneralRef: (pubId) => openAboutModal('references', { highlightPubId: pubId }),
     onBasemapChange: (bm) => setBasemap(bm),
     onProjectionChange: (proj) => applyProjection(proj),
     onResetView: () => {
@@ -130,6 +132,8 @@ async function bootstrap() {
       resetGlobalView();
     },
   });
+
+  bindGeneralRefs({ onToast: showToast });
 
   bindDrawerEvents({
     onClose: closeDrawer,
@@ -152,10 +156,15 @@ async function bootstrap() {
     syncShellClasses();
     if (
       reason === 'drawer-pub-search' ||
+      reason === 'general-pub-search' ||
       reason === 'sheet-snap' ||
       reason === 'mobile-hud' ||
       reason === 'mobile-backdrop'
     ) {
+      return;
+    }
+    if (reason === 'about-modal') {
+      renderAboutModal();
       return;
     }
     if (reason === 'mobile-timeline') {
@@ -172,6 +181,7 @@ async function bootstrap() {
     renderExplorer();
     renderTimeline();
     renderDrawer();
+    renderAboutModal();
     syncMapData();
   });
 
@@ -183,9 +193,8 @@ async function bootstrap() {
       wipModal.hidden = true;
       return;
     }
-    const aboutModal = document.getElementById('about-modal');
-    if (aboutModal && !aboutModal.hidden) {
-      aboutModal.hidden = true;
+    if (getState().aboutModalOpen) {
+      closeAboutModal();
       return;
     }
     if (getState().selectedProvinceId) {

@@ -34,6 +34,11 @@ export const STRINGS = {
     resetView: 'Resetar visão global',
     aboutTitle: 'Sobre o LIPedia',
     aboutModalTitle: 'Sobre o LIPedia — Atlas de Grandes Províncias Ígneas',
+    aboutTabInfo: 'Sobre o LIPedia',
+    aboutTabGeneralRefs: 'Referências Gerais',
+    generalRefsIntro: 'Literatura conceitual, metodológica e revisões globais sobre Grandes Províncias Ígneas (LIPs), não restritas a uma única província.',
+    generalSearchPlaceholder: 'Filtrar referências gerais por título, autor ou ano...',
+    generalRefsShortcut: 'Referências Gerais (LIPs)',
     mobileSearchLabel: 'Buscar',
     mobileLayersLabel: 'Camadas do mapa',
     mobileCatalogHeader: 'Filtros & Províncias',
@@ -156,7 +161,8 @@ export const STRINGS = {
     exportGeojson: 'Baixar Polígono (GeoJSON)',
 
     searchGroupProvinces: 'Províncias Ígneas',
-    searchGroupPubs: 'Trabalhos Científicos',
+    searchGroupPubs: 'Trabalhos por Província',
+    searchGroupGeneral: 'Referências Gerais (LIPs)',
     searchEmpty: 'Nenhum resultado encontrado.',
     listEmpty: 'Nenhuma província corresponde aos filtros atuais.',
 
@@ -196,6 +202,11 @@ export const STRINGS = {
     resetView: 'Reset global view',
     aboutTitle: 'About LIPedia',
     aboutModalTitle: 'About LIPedia — Large Igneous Provinces Atlas',
+    aboutTabInfo: 'About LIPedia',
+    aboutTabGeneralRefs: 'General References',
+    generalRefsIntro: 'Global conceptual, methodological, and synthesis literature on Large Igneous Provinces (LIPs), not restricted to a single province.',
+    generalSearchPlaceholder: 'Filter general references by title, author, or year...',
+    generalRefsShortcut: 'General References (LIPs)',
     mobileSearchLabel: 'Search',
     mobileLayersLabel: 'Map layers',
     mobileCatalogHeader: 'Filters & Provinces',
@@ -318,7 +329,8 @@ export const STRINGS = {
     exportGeojson: 'Download Polygon (GeoJSON)',
 
     searchGroupProvinces: 'Igneous Provinces',
-    searchGroupPubs: 'Scientific Studies',
+    searchGroupPubs: 'Province Studies',
+    searchGroupGeneral: 'General References (LIPs)',
     searchEmpty: 'No matching results found.',
     listEmpty: 'No provinces match the active filters.',
 

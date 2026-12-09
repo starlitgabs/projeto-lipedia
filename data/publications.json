@@ -867,21 +867,6 @@
     }
   },
   {
-    "id": "ws-bryan-2008",
-    "provinceId": "whitsunday",
-    "title": "Revised definition of Large Igneous Provinces (LIPs)",
-    "authors": ["Bryan, S. E.", "Ernst, R. E."],
-    "year": 2008,
-    "journal": "Earth-Science Reviews, 86(1–4), 175–202",
-    "doi": null,
-    "url": "https://scholar.google.com/scholar?q=Revised+definition+of+Large+Igneous+Provinces+Bryan+Ernst+2008",
-    "topics": ["review"],
-    "contribution": {
-      "pt": "Marco conceitual que redefine formalmente os critérios de área, volume e duração das LIPs globais e incorpora oficialmente as Silicic LIPs (usando Whitsunday e Chon Aike como casos-tipo).",
-      "en": "Conceptual milestone redefining area, volume, and duration criteria for global LIPs and formally integrating Silicic LIPs (with Whitsunday and Chon Aike as type examples)."
-    }
-  },
-  {
     "id": "mk-lechemainant-1989",
     "provinceId": "mackenzie",
     "title": "The 1267 Ma Mackenzie igneous events, Canada: evidence for a mantle plume origin",
@@ -1010,6 +995,90 @@
     "contribution": {
       "pt": "Trabalho clássico que utilizou a rápida transição de lavas submarinas para subaéreas em Wrangellia (~5 Ma) como modelo de referência para a iniciação de cabeças de pluma mantélica em platôs oceânicos.",
       "en": "Classic paper using Wrangellia's rapid submarine-to-subaerial emergence (~5 Myr) as a foundational model for mantle plume-head initiation of oceanic plateaus."
+    }
+  },
+  {
+    "id": "gen-coffin-1994",
+    "provinceId": "general",
+    "title": "Large igneous provinces: Crustal structure, dimensions, and external consequences",
+    "authors": ["Coffin, M. F.", "Eldholm, O."],
+    "year": 1994,
+    "journal": "Reviews of Geophysics, 32(1), 1–36",
+    "doi": "10.1029/93RG02508",
+    "topics": ["review", "geodynamics", "tectonics"],
+    "contribution": {
+      "pt": "Obra fundadora que consolidou o conceito moderno de Grandes Províncias Ígneas (LIPs), sintetizando estrutura crustal sísmica, dimensões volumétricas e consequências ambientais globais em ambientes continentais e oceânicos.",
+      "en": "Foundational synthesis establishing the modern Large Igneous Province (LIP) paradigm, integrating seismic crustal architecture, volumetric dimensions, and global environmental consequences across continental and oceanic settings."
+    }
+  },
+  {
+    "id": "gen-courtillot-2003",
+    "provinceId": "general",
+    "title": "On the ages of flood basalt events",
+    "authors": ["Courtillot, V. E.", "Renne, P. R."],
+    "year": 2003,
+    "journal": "Comptes Rendus Geoscience, 335(1), 113–140",
+    "doi": "10.1016/S1631-0713(03)00006-3",
+    "topics": ["geochronology", "climate_extinction", "review"],
+    "contribution": {
+      "pt": "Síntese geocronológica clássica demonstrando o sincronismo recorrente entre grandes derrames basálticos fanerozoicos, fases de rifteamento continental e as principais extinções em massa e crises oceânicas.",
+      "en": "Classic geochronological synthesis demonstrating recurring synchronism between major Phanerozoic flood basalt events, continental breakup phases, and major mass extinctions and oceanic crises."
+    }
+  },
+  {
+    "id": "gen-bryan-2008",
+    "provinceId": "general",
+    "title": "Revised definition of Large Igneous Provinces (LIPs)",
+    "authors": ["Bryan, S. E.", "Ernst, R. E."],
+    "year": 2008,
+    "journal": "Earth-Science Reviews, 86(1–4), 175–202",
+    "doi": "10.1016/j.earscirev.2007.08.008",
+    "topics": ["review", "geodynamics"],
+    "contribution": {
+      "pt": "Marco conceitual que redefine formalmente os critérios de classificação das LIPs (>100.000 km², >100.000 km³, pulsos curtos), incorporando Províncias Ígneas Silicosas (SLIPs) e sistemas intrusivos em escala global.",
+      "en": "Conceptual milestone formally redefining LIP classification criteria (>100,000 km², >100,000 km³, short pulses), integrating Silicic LIPs (SLIPs) and intrusive plumbing systems globally."
+    }
+  },
+  {
+    "id": "gen-ernst-2014",
+    "provinceId": "general",
+    "title": "Large Igneous Provinces",
+    "authors": ["Ernst, R. E."],
+    "year": 2014,
+    "journal": "Cambridge University Press",
+    "doi": "10.1017/CBO9781139025300",
+    "topics": ["review", "geodynamics", "tectonics", "mineralization"],
+    "contribution": {
+      "pt": "Livro-texto de referência global sobre LIPs, abrangendo sistemas vulcânicos e plutônicos (enxames de diques, soleiras, intrusões acamadadas), reconstruções de supercontinentes, metalogenia e impactos climáticos desde o Arqueano.",
+      "en": "Comprehensive global reference textbook on LIPs, covering volcanic and plumbing systems (dike swarms, sills, layered intrusions), supercontinent reconstructions, metallogeny, and climatic impacts since the Archean."
+    }
+  },
+  {
+    "id": "gen-ernst-2017",
+    "provinceId": "general",
+    "title": "How Large Igneous Provinces affect global climate, sometimes cause mass extinctions, and represent natural markers in the geological record",
+    "authors": ["Ernst, R. E.", "Youbi, N."],
+    "year": 2017,
+    "journal": "Palaeogeography, Palaeoclimatology, Palaeoecology, 478, 30–52",
+    "doi": "10.1016/j.palaeo.2017.03.014",
+    "topics": ["climate_extinction", "review"],
+    "contribution": {
+      "pt": "Revisão global detalhando os mecanismos físicos e químicos pelos quais LIPs desencadeiam aquecimento, anoxia oceânica, acidificação e extinções, além do uso de LIPs como marcos estratigráficos globais.",
+      "en": "Global review detailing the physical and chemical mechanisms by which LIPs drive global warming, ocean anoxia, acidification, and extinctions, as well as their role as global stratigraphic markers."
+    }
+  },
+  {
+    "id": "gen-kasbohm-2021",
+    "provinceId": "general",
+    "title": "Radiometric constraints on the timing, tempo, and effects of large igneous province emplacement",
+    "authors": ["Kasbohm, J.", "Schoene, B.", "Burgess, S. D."],
+    "year": 2021,
+    "journal": "AGU Geophysical Monograph Series, 255, 27–82",
+    "doi": "10.1002/9781119507444.ch2",
+    "topics": ["geochronology", "climate_extinction", "review"],
+    "contribution": {
+      "pt": "Síntese metodológica e comparativa dos avanços em geocronologia U–Pb (CA-ID-TIMS) e ⁴⁰Ar/³⁹Ar aplicadas a LIPs globais, refinando taxas de erupção e relações causais com eventos climáticos e bióticos.",
+      "en": "Methodological and comparative synthesis of U–Pb (CA-ID-TIMS) and ⁴⁰Ar/³⁹Ar advances across global LIPs, refining eruption tempos and causal links to climatic and biotic crises."
     }
   }
 ]

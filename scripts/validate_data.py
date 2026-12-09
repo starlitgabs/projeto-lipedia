@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+GENERAL_PROVINCE_ID = "general"
 
 VALID_TYPES = {"cfb", "oceanic_plateau", "volcanic_margin", "silicic", "intrusive_dike"}
 VALID_ERAS = {"cenozoic", "mesozoic", "paleozoic", "proterozoic"}
@@ -186,6 +187,7 @@ def main() -> int:
     # 3. Validar publications.json
     pub_ids: set[str] = set()
     pubs_per_province: dict[str, int] = {pid: 0 for pid in province_ids}
+    general_count = 0
     if not isinstance(publications, list) or not publications:
         errors.append("publications.json deve ser uma lista não vazia")
     else:
@@ -199,7 +201,9 @@ def main() -> int:
             pub_ids.add(pub_id)
 
             pid = pub.get("provinceId")
-            if pid not in province_ids:
+            if pid == GENERAL_PROVINCE_ID:
+                general_count += 1
+            elif pid not in province_ids:
                 errors.append(f"publication '{pub_id}': provinceId '{pid}' inexistente")
             else:
                 pubs_per_province[pid] += 1
@@ -232,7 +236,7 @@ def main() -> int:
         if count == 0:
             errors.append(f"Província '{pid}' não possui nenhuma publicação associada")
 
-    return report(errors, len(province_ids), len(geo_ids), len(pub_ids), pubs_per_province)
+    return report(errors, len(province_ids), len(geo_ids), len(pub_ids), pubs_per_province, general_count)
 
 
 def report(
@@ -241,6 +245,7 @@ def report(
     n_geo: int,
     n_pub: int,
     pubs_per_province: dict[str, int] | None = None,
+    n_general: int = 0,
 ) -> int:
     if errors:
         print(f"[FALHA] Encontrados {len(errors)} erro(s) de validação:", file=sys.stderr)
@@ -251,7 +256,7 @@ def report(
     print("[OK] Todos os dados do LIPedia estão válidos e consistentes!")
     print(f"  - Províncias (provinces.json): {n_prov}")
     print(f"  - Geometrias (lips.geojson):   {n_geo}")
-    print(f"  - Publicações:                 {n_pub}")
+    print(f"  - Publicações:                 {n_pub} ({n_general} referências gerais)")
     if pubs_per_province:
         pe_count = pubs_per_province.get("parana-etendeka", 0)
         print(f"  - Destaque Paraná–Etendeka (Grupo Serra Geral): {pe_count} trabalhos catalogados")

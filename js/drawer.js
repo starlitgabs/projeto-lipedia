@@ -13,34 +13,19 @@ import {
 import { getState, setState } from './state.js';
 import { renderGroupsSection } from './drawer-groups.js';
 import { renderKpiSection, escapeHtml } from './drawer-kpis.js';
+import {
+  filterPublications,
+  buildTopicPillsHtml,
+  buildPublicationCardsHtml,
+  copyToClipboard,
+  copyPublicationCitation,
+} from './publications-ui.js';
 
 let callbacks = {};
 
-function formatApa(pub) {
-  const authors = pub.authors.join(', ');
-  const link = pub.doi ? ` https://doi.org/${pub.doi}` : pub.url ? ` ${pub.url}` : '';
-  return `${authors} (${pub.year}). ${pub.title}. ${pub.journal}.${link}`;
-}
-
-function formatBibtex(pub) {
-  const key = pub.id.replace(/[^a-zA-Z0-9_]/g, '_');
-  const authors = pub.authors.join(' and ');
-  const doiLine = pub.doi ? `,\n  doi = {${pub.doi}}` : '';
-  return `@article{${key},\n  author = {${authors}},\n  title = {${pub.title}},\n  journal = {${pub.journal}},\n  year = {${pub.year}}${doiLine}\n}`;
-}
-
-async function copyText(text, toastKey) {
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch (_) {
-    const ta = document.createElement('textarea');
-    ta.value = text;
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand('copy');
-    ta.remove();
-  }
-  callbacks.onToast?.(t(toastKey, getState().lang));
+async function copyShareLink(text) {
+  await copyToClipboard(text);
+  callbacks.onToast?.(t('toastLinkCopied', getState().lang));
 }
 
 function downloadBlob(filename, content, mimeType) {
@@ -138,67 +123,16 @@ function renderOverviewTab(prov, lang) {
   `;
 }
 
-function buildPublicationsCardsHtml(provId) {
+function buildProvincePubCards(provId) {
   const { publicationsByProvince, pubTopicFilter, pubSearchQuery, lang } = getState();
   const allPubs = publicationsByProvince.get(provId) || [];
-  const q = pubSearchQuery.trim().toLowerCase();
-
-  const filtered = allPubs.filter((pub) => {
-    if (pubTopicFilter !== 'all' && !pub.topics.includes(pubTopicFilter)) return false;
-    if (q) {
-      const hay = [
-        pub.title,
-        pub.authors.join(' '),
-        pub.journal,
-        String(pub.year),
-        pick(pub.contribution, lang),
-      ]
-        .join(' ')
-        .toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  if (!filtered.length) {
-    return `<div class="empty-state">${t('pubEmpty', lang)}</div>`;
-  }
-
-  return filtered
-    .map((pub) => {
-      const href = pub.doi ? `https://doi.org/${pub.doi}` : pub.url;
-      const linkLabel = pub.doi ? `${t('openDoi', lang)}: ${pub.doi}` : t('openScholar', lang);
-      return `
-        <article class="pub-card">
-          <div class="pub-meta-top">
-            <span class="pub-year">${pub.year}</span>
-            <span class="pub-journal">${escapeHtml(pub.journal)}</span>
-          </div>
-          <h4 class="pub-title">${escapeHtml(pub.title)}</h4>
-          <div class="pub-authors">${escapeHtml(pub.authors.join('; '))}</div>
-          <p class="pub-contribution">${escapeHtml(pick(pub.contribution, lang))}</p>
-          <div class="pub-tags">
-            ${pub.topics.map((topic) => `<span class="pub-tag">${escapeHtml(t(`topic_${topic}`, lang))}</span>`).join('')}
-          </div>
-          <div class="pub-actions">
-            <a class="pub-link-btn" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
-              ${escapeHtml(linkLabel)} ↗
-            </a>
-            <button type="button" class="pub-copy-btn" data-copy-apa="${pub.id}">${t('copyApa', lang)}</button>
-            <button type="button" class="pub-copy-btn" data-copy-bibtex="${pub.id}">${t('copyBibtex', lang)}</button>
-          </div>
-        </article>
-      `;
-    })
-    .join('');
+  const filtered = filterPublications(allPubs, pubTopicFilter, pubSearchQuery, lang);
+  return buildPublicationCardsHtml(filtered, lang);
 }
 
 function renderPublicationsTab(prov, lang) {
   const { publicationsByProvince, pubTopicFilter, pubSearchQuery } = getState();
   const pubs = publicationsByProvince.get(prov.id) || [];
-  const topicSet = new Set();
-  pubs.forEach((p) => p.topics.forEach((topic) => topicSet.add(topic)));
-  const topics = ['all', ...Array.from(topicSet)];
 
   return `
     <div class="pub-toolbar">
@@ -210,21 +144,11 @@ function renderPublicationsTab(prov, lang) {
         placeholder="${escapeHtml(t('pubSearchPlaceholder', lang))}"
       />
       <div class="topic-pills" id="pub-topic-pills">
-        ${topics
-          .map(
-            (topic) => `
-            <button
-              type="button"
-              class="topic-pill ${pubTopicFilter === topic ? 'is-active' : ''}"
-              data-pub-topic="${topic}"
-            >${escapeHtml(t(`topic_${topic}`, lang))}</button>
-          `
-          )
-          .join('')}
+        ${buildTopicPillsHtml(pubs, pubTopicFilter, 'data-pub-topic', lang)}
       </div>
     </div>
     <div class="pub-list" id="pub-cards-list">
-      ${buildPublicationsCardsHtml(prov.id)}
+      ${buildProvincePubCards(prov.id)}
     </div>
   `;
 }
@@ -456,7 +380,7 @@ export function bindDrawerEvents(cbs) {
 
     if (e.target.closest('#share-province-btn')) {
       const shareUrl = `${window.location.origin}${window.location.pathname}#province=${prov.id}`;
-      copyText(shareUrl, 'toastLinkCopied');
+      copyShareLink(shareUrl);
       return;
     }
 
@@ -494,15 +418,25 @@ export function bindDrawerEvents(cbs) {
 
     const apaBtn = e.target.closest('[data-copy-apa]');
     if (apaBtn) {
-      const pub = state.publications.find((p) => p.id === apaBtn.getAttribute('data-copy-apa'));
-      if (pub) copyText(formatApa(pub), 'toastApaCopied');
+      copyPublicationCitation(
+        apaBtn.getAttribute('data-copy-apa'),
+        'apa',
+        state.publications,
+        state.lang,
+        callbacks.onToast
+      );
       return;
     }
 
     const bibBtn = e.target.closest('[data-copy-bibtex]');
     if (bibBtn) {
-      const pub = state.publications.find((p) => p.id === bibBtn.getAttribute('data-copy-bibtex'));
-      if (pub) copyText(formatBibtex(pub), 'toastBibtexCopied');
+      copyPublicationCitation(
+        bibBtn.getAttribute('data-copy-bibtex'),
+        'bibtex',
+        state.publications,
+        state.lang,
+        callbacks.onToast
+      );
       return;
     }
 
@@ -534,7 +468,7 @@ export function bindDrawerEvents(cbs) {
       const state = getState();
       const listEl = document.getElementById('pub-cards-list');
       if (listEl && state.selectedProvinceId) {
-        listEl.innerHTML = buildPublicationsCardsHtml(state.selectedProvinceId);
+        listEl.innerHTML = buildProvincePubCards(state.selectedProvinceId);
       }
     }
   });
