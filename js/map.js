@@ -118,6 +118,10 @@ function addLipLayers() {
     type: 'line',
     source: 'lips-source',
     filter: ['==', ['get', 'visible'], 1],
+    layout: {
+      'line-join': 'round',
+      'line-cap': 'round',
+    },
     paint: {
       'line-color': ['get', 'color'],
       'line-width': [
@@ -171,6 +175,10 @@ function addLipLayers() {
     type: 'line',
     source: 'lips-source',
     filter: ['==', ['get', 'visible'], 1],
+    layout: {
+      'line-join': 'round',
+      'line-cap': 'round',
+    },
     paint: {
       'line-color': [
         'case',
