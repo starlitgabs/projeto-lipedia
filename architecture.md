@@ -59,6 +59,9 @@ projeto-lipedia/
 │   └── publications.json       # Catálogo de 62 publicações científicas ligadas às províncias via provinceId
 │
 └── scripts/
+    ├── preview.py              # Servidor local de pré-visualização (valida dados, desativa cache, abre navegador)
+    ├── preview.bat             # Atalho Windows (detecta py/python/python3) para executar scripts/preview.py
+    ├── preview.sh              # Atalho macOS/Linux (detecta python3/python) para executar scripts/preview.py
     └── validate_data.py        # Validador automatizado de integridade referencial, schema, coordenadas GeoJSON e traduções PT/EN
 ```
 

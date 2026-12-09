@@ -20,10 +20,12 @@ Para entender a arquitetura completa do projeto, o fluxo de dados/estado e onde 
 Não é necessário instalar Node.js nem dependências externas. Basta usar o Python instalado na máquina:
 
 ```bash
-python -m http.server 8000
+python scripts/preview.py
 ```
 
-Depois, abra no navegador: [http://localhost:8000](http://localhost:8000)
+- **Windows:** dê duplo clique em `scripts/preview.bat` (detecta automaticamente `py`, `python` ou `python3`).
+- **macOS / Linux:** execute `sh scripts/preview.sh` (ou `python3 scripts/preview.py`).
+- O script valida os dados, inicia um servidor local sem cache e abre automaticamente `http://127.0.0.1:8000/`. (Se preferir o servidor básico do Python, use `python -m http.server 8000`.)
 
 ## Como Adicionar Novas Províncias ou Trabalhos Científicos
 
