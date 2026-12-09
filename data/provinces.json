@@ -30,24 +30,24 @@
       "en": "Early Cretaceous (Valanginian–Hauterivian)"
     },
     "summary": {
-      "pt": "Uma das maiores e mais bem preservadas províncias de derrames basálticos continentais do Fanerozoico, dividida pela abertura do Oceano Atlântico Sul. Cerca de 95% do volume preservado ocorre na América do Sul como o Grupo Serra Geral (Bacia do Paraná), alcançando até 1.750 m de espessura no centro-norte da bacia, enquanto o segmento conjugado de Etendeka aflora na Namíbia e sudoeste de Angola. Destaca-se pela clássica província bimodal (basaltos toleíticos de baixo e alto TiO₂ e expressivos derrames/domos silicáticos tipo Palmas e Chapecó) e pelos grandes enxames de diques de Ponta Grossa, Serra do Mar e Florianópolis.",
-      "en": "One of the largest and best-preserved Phanerozoic continental flood basalt provinces, rifted apart during the opening of the South Atlantic Ocean. Roughly 95% of its preserved volume lies in South America as the Serra Geral Group (Paraná Basin), reaching up to 1,750 m thick in the basin depocenter, whereas the conjugate Etendeka segment crops out in Namibia and southwestern Angola. It is renowned for its bimodal volcanism (low-Ti and high-Ti tholeiitic basalts plus voluminous Palmas and Chapecó silicic units) and major dike swarms (Ponta Grossa, Serra do Mar, Florianópolis)."
+      "pt": "Uma das maiores e mais bem preservadas províncias de derrames basálticos continentais do Fanerozoico, dividida pela abertura do Oceano Atlântico Sul (também integrada ao magmatismo de ruptura da Província Ígnea do Atlântico Sul — SAIP). Cerca de 95% do volume preservado em terra ocorre na América do Sul como o Grupo Serra Geral (Bacia do Paraná), alcançando até 1.750 m de espessura em superfície e subsuperfície, enquanto o segmento conjugado de Etendeka aflora na Namíbia e sudoeste de Angola. Sínteses geológicas, geofísicas e de poços destacam sua arquitetura vulcânica bimodal (basaltos toleíticos de baixo e alto TiO₂ e expressivos derrames/domos silicáticos tipo Palmas e Chapecó), extensão continental revisada, correlação estratigráfica formal até o norte da bacia e grandes enxames de diques (Ponta Grossa, Serra do Mar e Florianópolis).",
+      "en": "One of the largest and best-preserved Phanerozoic continental flood basalt provinces, rifted apart during the opening of the South Atlantic Ocean (also linked to breakup magmatism of the South Atlantic Igneous Province — SAIP). Roughly 95% of its onshore preserved volume lies in South America as the Serra Geral Group (Paraná Basin), reaching up to 1,750 m thick across outcrop and subsurface records, whereas the conjugate Etendeka segment crops out in Namibia and southwestern Angola. Geological, geophysical, and borehole syntheses highlight its bimodal volcanic architecture (low-Ti and high-Ti tholeiitic basalts plus voluminous Palmas and Chapecó silicic units), updated areal/volume benchmarks, formal stratigraphic extension to the northern basin, and major dike swarms (Ponta Grossa, Serra do Mar, Florianópolis)."
     },
     "lithology": {
-      "pt": "Predomínio de basaltos e andesitos basálticos toleíticos (~97% em volume), subdivididos em magmatipos de Baixo-Ti (Gramado, Esmeralda, Ribeira — dominantes no sul) e Alto-Ti (Pitanga, Paranapanema, Urubici — dominantes no norte e centro-norte), além de ~3% de rochas ácidas (riolitos e dacitos das suítes Palmas/baixo-Ti e Chapecó/alto-Ti), intercalações areníticas eólicas da Formação Botucatu, soleiras de diabásio e enxames de diques máficos.",
-      "en": "Dominated by tholeiitic basalts and basaltic andesites (~97% by volume), classified into Low-Ti magma types (Gramado, Esmeralda, Ribeira — dominant in the south) and High-Ti magma types (Pitanga, Paranapanema, Urubici — dominant in the north), accompanied by ~3% silicic volcanic rocks (Palmas low-Ti and Chapecó high-Ti rhyolites/dacites), interbedded Botucatu aeolian sandstones, diabase sills, and mafic dike swarms."
+      "pt": "Predomínio de basaltos e andesitos basálticos toleíticos (~97% em volume), classificados nos seis magmatipos clássicos de Baixo-Ti (Gramado, Esmeralda, Ribeira — dominantes no sul) e Alto-Ti (Pitanga, Paranapanema, Urubici — dominantes no norte e centro-norte), e refinados por modelo quimio-crono-estratigráfico 4D em 16 tipos químicos (tipos 1–16). A arquitetura vulcânica integra fácies pahoehoe compostas, rubbly pahoehoe e espessos derrames tabulares correlacionados em superfície e em poços exploratórios, além de ~3% de rochas ácidas de alta temperatura (riolitos e dacitos Palmas/baixo-Ti e Chapecó/alto-Ti, correlatos aos quartz-latitos de Etendeka), diferenciação magmática em níveis rasos, intercalações areníticas eólicas da Formação Botucatu, soleiras de diabásio e enxames de diques máficos.",
+      "en": "Dominated by tholeiitic basalts and basaltic andesites (~97% by volume), classically grouped into six magma types—Low-Ti (Gramado, Esmeralda, Ribeira, dominant in the south) and High-Ti (Pitanga, Paranapanema, Urubici, dominant in the north)—and refined by a revised 4-D chemo-chrono-stratigraphic framework into 16 chemical types (types 1–16). Volcanic architecture integrates compound pahoehoe, rubbly pahoehoe, and thick tabular flows correlated across outcrop and exploratory boreholes, plus ~3% high-temperature silicic rocks (Palmas low-Ti and Chapecó high-Ti rhyolites/dacites correlated with Etendeka quartz latites), shallow-level differentiation products, interbedded Botucatu aeolian sandstones, diabase sills, and mafic dike swarms."
     },
     "geodynamics": {
-      "pt": "Associada à ruptura do supercontinente Gondwana Ocidental e à abertura do Atlântico Sul, envolvendo a interação entre o manto litosférico subcontinental enriquecido (SCLM) e a anomalia térmica atribuída à pluma de Tristão da Cunha / Gough. A extrusão principal do Grupo Serra Geral ocorreu em pulso extremamente rápido (~1–2 Myr por volta de 134,5 Ma), com propagação fissural alimentada por enxames de diques como o Arco de Ponta Grossa.",
-      "en": "Linked to the breakup of Western Gondwana and opening of the South Atlantic, driven by interaction between enriched subcontinental lithospheric mantle (SCLM) and the thermal anomaly attributed to the Tristan da Cunha / Gough plume. Peak extrusion of the Serra Geral Group occurred rapidly (~1–2 Myr around 134.5 Ma), largely fed by fissure eruptions and dike swarms such as the Ponta Grossa Arch."
+      "pt": "Associada à ruptura do Gondwana Ocidental, formação de margens passivas vulcânicas e abertura do Atlântico Sul, envolvendo a interação entre o manto litosférico subcontinental (SCLM) heterogêneo e enriquecido — evidenciado por elementos-traço e isótopos de Sr–Nd–Pb — e a anomalia térmica da pluma de Tristão da Cunha / Gough. Sínteses magnetostratigráficas, ⁴⁰Ar/³⁹Ar e U–Pb mostram que o pulso basáltico principal ocorreu de forma extremamente rápida (~1,2 Myr centrado em ~134,7 Ma em plagioclásio), ancorado em U–Pb em 134,3 ± 0,8 Ma nos dacitos Chapecó do norte da bacia e sucedido pela extrusão ácida rápida entre 133,8 e 133,2 Ma (CA-ID-TIMS em zircão), com alimentação fissural por enxames de diques e continuidade tectono-magmática para o magmatismo de ruptura offshore.",
+      "en": "Linked to Western Gondwana breakup, volcanic passive margin development, and South Atlantic opening, driven by interaction between heterogeneous enriched subcontinental lithospheric mantle (SCLM)—demonstrated by trace-element and Sr–Nd–Pb isotope geochemistry—and the Tristan da Cunha / Gough thermal anomaly. Integrated magnetostratigraphic, ⁴⁰Ar/³⁹Ar, and U–Pb syntheses show rapid main flood-basalt extrusion (~1.2 Myr centered at ~134.7 Ma in plagioclase), anchored by a 134.3 ± 0.8 Ma U–Pb baddeleyite/zircon age on northern Chapecó dacites and followed by rapid silicic emplacement at 133.8–133.2 Ma (CA-ID-TIMS zircon), fed by dike swarms and extending into offshore breakup magmatism."
     },
     "environmentalImpact": {
-      "pt": "Embora contemporânea ou ligeiramente posterior à perturbação isotópica de carbono do Evento Weissert (Valanginiano), datações U-Pb de alta precisão em zircões das unidades ácidas do Grupo Serra Geral indicam que o clímax magmático (134,5–133,5 Ma) não disparou diretamente o início do Weissert, mas influenciou perturbações climáticas regionais, desertificação do paleo-deserto Botucatu e anomalias hidrotermais.",
-      "en": "Although broadly close to the Valanginian Weissert carbon isotope excursion, high-precision U–Pb zircon dating of Serra Geral silicic units demonstrates that peak volcanism (134.5–133.5 Ma) postdated the onset of the Weissert Event, while still driving regional atmospheric perturbations, burial of the Botucatu erg, and widespread hydrothermal activity."
+      "pt": "Embora próxima à excursão isotópica de carbono do Evento Weissert (Valanginiano), datações CA-ID-TIMS U–Pb de alta precisão em zircão das unidades ácidas Palmas e Chapecó (133,8–133,2 Ma) demonstram que esse vulcanismo ocorreu após o início do Evento Weissert, descartando a PMPE como seu gatilho inicial. Ainda assim, revisões tectono-magmáticas recentes da PMPE/SAIP discutem implicações climáticas no Valanginiano, perturbações atmosféricas regionais, soterramento e intercalação com o paleo-deserto Botucatu e intensa atividade hidrotermal.",
+      "en": "Although close in age to the Valanginian Weissert carbon-isotope excursion, high-precision CA-ID-TIMS U–Pb zircon ages from Palmas and Chapecó silicic units (133.8–133.2 Ma) demonstrate rapid emplacement after the onset of the Weissert Event, ruling out Paraná silicic volcanism as its initial trigger. Recent tectono-magmatic reviews of the PEMP/SAIP nevertheless evaluate Valanginian climatic links, regional atmospheric perturbations, burial/interbedding of the Botucatu erg, and widespread hydrothermal activity."
     },
     "mineralResources": {
-      "pt": "Mundialmente famosa pelos depósitos de geodos de ametista e ágata (região de Ametista do Sul/RS e Artigas/Uruguai) formados em derrames pahoehoe e rubbly pahoehoe das formações inferiores do Grupo Serra Geral; também abriga o Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos, brita/rochas ornamentais e o manto protetor do Aquífero Guarani.",
-      "en": "World-famous for amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) hosted within lower Serra Geral pahoehoe and rubbly pahoehoe lava flows; also hosts the fractured Serra Geral Aquifer System, native copper occurrences, construction aggregates, and forms the confining cap rock over the Guarani Aquifer."
+      "pt": "Mundialmente famosa pelos depósitos de geodos de ametista e ágata (região de Ametista do Sul/RS e Artigas/Uruguai) hospedados em derrames pahoehoe e rubbly pahoehoe das formações basais do Grupo Serra Geral; também abriga o Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos, brita/rochas ornamentais, o manto selante sobre o Aquífero Guarani e elevado potencial para armazenamento geológico de CO₂ (CCS / carbonatação mineral) em horizontes vesiculares e brechados caracterizados em subsuperfície.",
+      "en": "World-famous for amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) hosted within lower Serra Geral pahoehoe and rubbly pahoehoe lava flows; also hosts the fractured Serra Geral Aquifer System, native copper occurrences, construction aggregates, the confining cap rock over the Guarani Aquifer, and promising reservoirs for geological CO₂ storage (CCS / mineral carbonation) identified in subsurface vesicular and brecciated volcanic facies."
     },
     "subunits": [
       {
@@ -56,8 +56,8 @@
           "en": "Serra Geral Group — Torres & Vale do Sol Fms (Low-Ti / Gramado)"
         },
         "detail": {
-          "pt": "Derrames pahoehoe compostos e tabulares na base sul da bacia, interagindo com dunas eólicas da Fm. Botucatu; principais hospedeiros dos geodos de ametista.",
-          "en": "Compound pahoehoe and tabular flows at the southern base, interacting with Botucatu aeolian dunes; primary hosts of amethyst geodes."
+          "pt": "Derrames pahoehoe compostos, rubbly pahoehoe e tabulares na base sul da bacia, interagindo com dunas eólicas da Fm. Botucatu; principais hospedeiros dos geodos de ametista.",
+          "en": "Compound pahoehoe, rubbly pahoehoe, and tabular flows at the southern base, interacting with Botucatu aeolian dunes; primary hosts of amethyst geodes."
         }
       },
       {
@@ -66,8 +66,8 @@
           "en": "Serra Geral Group — Pitanga & Paranapanema Fms (High-Ti)"
         },
         "detail": {
-          "pt": "Espessos derrames basálticos tabulares enriquecidos em TiO₂ (>2%) e elementos incompatíveis, predominantes no norte do PR, SP, MS, MG, GO e Paraguai.",
-          "en": "Thick tabular flood basalts enriched in TiO₂ (>2%) and incompatible elements, dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay."
+          "pt": "Espessos derrames basálticos tabulares enriquecidos em TiO₂ (>2%) e elementos incompatíveis, dominantes no norte do PR, SP, MS, MG, GO e Paraguai, com correlação estratigráfica expandida em poços exploratórios do setor norte (2-TL-1-MS e 2-PE-1-SP) via geoquímica, petrografia e petrofísica.",
+          "en": "Thick tabular flood basalts enriched in TiO₂ (>2%) and incompatible elements, dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay, with stratigraphy formally extended across northern exploratory boreholes (2-TL-1-MS and 2-PE-1-SP) via geochemistry, petrography, and petrophysics."
         }
       },
       {
@@ -86,8 +86,8 @@
           "en": "Silicic Units — Palmas (Low-Ti) & Chapecó (High-Ti)"
         },
         "detail": {
-          "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura (reomórficos/efusivos) no topo da pilha vulcânica; correlatos diretos aos quartz-latitos de Etendeka.",
-          "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile; direct trans-Atlantic correlates of the Etendeka quartz latites."
+          "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura no topo da pilha vulcânica (134,3 ± 0,8 Ma U–Pb em dacitos Chapecó no norte; 133,8–133,2 Ma CA-ID-TIMS U–Pb em Palmas/Chapecó); correlatos diretos aos quartz-latitos de Etendeka.",
+          "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile (134.3 ± 0.8 Ma U–Pb for northern Chapecó dacites; 133.8–133.2 Ma CA-ID-TIMS U–Pb for Palmas/Chapecó); direct trans-Atlantic correlates of the Etendeka quartz latites."
         }
       },
       {
@@ -96,8 +96,8 @@
           "en": "Etendeka Segment (Namibia & Angola)"
         },
         "detail": {
-          "pt": "Basaltos Tafelkop/Awahab, quartz-latitos Goboboseb/Springbok e complexos anelares anorogênicos (Brandberg, Messum, Erongo) na margem africana conjugada.",
-          "en": "Tafelkop/Awahab basalts, Goboboseb/Springbok quartz latites, and anorogenic ring complexes (Brandberg, Messum, Erongo) along the conjugate African margin."
+          "pt": "Basaltos Tafelkop/Awahab e Khumib, quartz-latitos Goboboseb/Springbok/Sarusas e complexos anelares anorogênicos (Brandberg, Messum, Erongo) na margem africana conjugada.",
+          "en": "Tafelkop/Awahab and Khumib basalts, Goboboseb/Springbok/Sarusas quartz latites, and anorogenic ring complexes (Brandberg, Messum, Erongo) along the conjugate African margin."
         }
       }
     ],
@@ -124,16 +124,16 @@
           "en": "Southern & Central-West Brazil (RS, SC, PR, SP, MS, MG, GO, MT), eastern Paraguay, northern Uruguay, and NE Argentina"
         },
         "summary": {
-          "pt": "Reúne cerca de 95% de toda a Província Magmática Paraná-Etendeka, formando um dos maiores pacotes de derrames continentais preservados do planeta. Recobre os arenitos eólicos da Formação Botucatu em toda a Bacia do Paraná e atinge até 1.750 m de espessura no depocentro norte.",
-          "en": "Comprises ~95% of the entire Paraná-Etendeka Magmatic Province, forming one of Earth's largest preserved continental flood basalt successions. It blankets the Botucatu aeolian sandstones across the Paraná Basin and reaches up to 1,750 m thick in the northern depocenter."
+          "pt": "Reúne cerca de 95% de toda a Província Magmática Paraná-Etendeka, formando um dos maiores pacotes de derrames continentais preservados do planeta. Elevado formalmente à categoria de Grupo com base na arquitetura de fácies vulcânicas do sul do Brasil e estendido em subsuperfície por poços e geofísica até o setor norte da Bacia do Paraná, recobre os arenitos eólicos da Formação Botucatu e atinge até 1.750 m de espessura.",
+          "en": "Comprises ~95% of the entire Paraná-Etendeka Magmatic Province, forming one of Earth's largest preserved continental flood basalt successions. Formally elevated to Group rank based on southern volcanic facies architecture and extended in subsurface boreholes and geophysics across the northern Paraná Basin, it blankets Botucatu aeolian sandstones and reaches up to 1,750 m thick."
         },
         "lithology": {
-          "pt": "Basaltos e andesitos basálticos toleíticos (~97%) divididos nos magmatipos Baixo-Ti (Gramado, Esmeralda, Ribeira — sul) e Alto-Ti (Pitanga, Paranapanema, Urubici — norte/centro-norte), além de ~3% de riolitos e dacitos das suítes Palmas (Baixo-Ti) e Chapecó (Alto-Ti), soleiras de diabásio e enxames de diques.",
-          "en": "Tholeiitic basalts and basaltic andesites (~97%) grouped into Low-Ti (Gramado, Esmeralda, Ribeira — south) and High-Ti (Pitanga, Paranapanema, Urubici — north/central) magma types, plus ~3% Palmas (Low-Ti) and Chapecó (High-Ti) rhyolites/dacites, diabase sills, and dike swarms."
+          "pt": "Basaltos e andesitos basálticos toleíticos (~97%) em fácies pahoehoe, rubbly pahoehoe e tabulares, subdivididos nos magmatipos Baixo-Ti (Gramado, Esmeralda, Ribeira) e Alto-Ti (Pitanga, Paranapanema, Urubici) e em 16 tipos químicos do modelo 4D quimio-crono-estratigráfico (com fontes mantélicas litosféricas evidenciadas por Sr–Nd–Pb), além de ~3% de riolitos e dacitos Palmas e Chapecó, soleiras e enxames de diques.",
+          "en": "Tholeiitic basalts and basaltic andesites (~97%) in pahoehoe, rubbly pahoehoe, and tabular facies, grouped into Low-Ti (Gramado, Esmeralda, Ribeira) and High-Ti (Pitanga, Paranapanema, Urubici) magma types and 16 chemical types in the revised 4-D chemo-chrono-stratigraphic model (with Sr–Nd–Pb evidence for SCLM sources), plus ~3% Palmas and Chapecó rhyolites/dacites, sills, and dike swarms."
         },
         "mineralResources": {
-          "pt": "Principais depósitos mundiais de geodos de ametista e ágata (Ametista do Sul/RS e Artigas/Uruguai) em derrames basais, Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos e rocha selante sobre o Aquífero Guarani.",
-          "en": "World-premier amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) in basal lava flows, the fractured Serra Geral Aquifer System, native copper occurrences, and the confining cap over the Guarani Aquifer."
+          "pt": "Principais depósitos mundiais de geodos de ametista e ágata (Ametista do Sul/RS e Artigas/Uruguai) em derrames basais, Sistema Aquífero Serra Geral (fraturado), cobre nativo em basaltos, rocha selante sobre o Aquífero Guarani e horizontes vulcânicos em subsuperfície com potencial para armazenamento geológico de CO₂ (CCS).",
+          "en": "World-premier amethyst and agate geode deposits (Ametista do Sul, Brazil, and Artigas, Uruguay) in basal lava flows, the fractured Serra Geral Aquifer System, native copper occurrences, the confining cap over the Guarani Aquifer, and subsurface volcanic reservoir horizons with potential for geological CO₂ storage (CCS)."
         },
         "stratigraphy": [
           {
@@ -142,8 +142,8 @@
               "en": "Torres & Vale do Sol Fms (Low-Ti / Gramado)"
             },
             "detail": {
-              "pt": "Derrames pahoehoe compostos e tabulares na base sul da bacia em interação com dunas da Fm. Botucatu; principais hospedeiros de geodos de ametista.",
-              "en": "Compound pahoehoe and tabular flows at the southern base interacting with Botucatu dunes; primary amethyst geode hosts."
+              "pt": "Derrames pahoehoe compostos, rubbly pahoehoe e tabulares na base sul da bacia em interação com dunas da Fm. Botucatu; principais hospedeiros de geodos de ametista.",
+              "en": "Compound pahoehoe, rubbly pahoehoe, and tabular flows at the southern base interacting with Botucatu dunes; primary amethyst geode hosts."
             }
           },
           {
@@ -152,8 +152,8 @@
               "en": "Pitanga & Paranapanema Fms (High-Ti)"
             },
             "detail": {
-              "pt": "Espessos derrames tabulares enriquecidos em TiO₂ (>2%) dominantes no norte do PR, SP, MS, MG, GO e Paraguai.",
-              "en": "Thick TiO₂-enriched (>2%) tabular flows dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay."
+              "pt": "Espessos derrames tabulares enriquecidos em TiO₂ (>2%) dominantes no norte do PR, SP, MS, MG, GO e Paraguai, correlacionados em subsuperfície nos poços 2-TL-1-MS e 2-PE-1-SP por geoquímica, petrografia e petrofísica.",
+              "en": "Thick TiO₂-enriched (>2%) tabular flows dominating northern Paraná, São Paulo, MS, MG, GO, and Paraguay, correlated in subsurface boreholes 2-TL-1-MS and 2-PE-1-SP via geochemistry, petrography, and petrophysics."
             }
           },
           {
@@ -172,8 +172,8 @@
               "en": "Palmas & Chapecó Silicic Units"
             },
             "detail": {
-              "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura no topo da sequência vulcânica (133,8–133,2 Ma U-Pb).",
-              "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile (133.8–133.2 Ma U–Pb)."
+              "pt": "Extensos lençóis riolíticos e dacíticos de alta temperatura no topo da sequência vulcânica (134,3 ± 0,8 Ma em dacitos Chapecó no norte; 133,8–133,2 Ma CA-ID-TIMS U–Pb), correlacionados aos quartz-latitos de Etendeka.",
+              "en": "Extensive high-temperature rhyolitic and dacitic sheets capping the volcanic pile (134.3 ± 0.8 Ma for northern Chapecó dacites; 133.8–133.2 Ma CA-ID-TIMS U–Pb), correlated with Etendeka quartz latites."
             }
           },
           {
@@ -210,8 +210,8 @@
           "en": "Northwestern Namibia (Huab Basin / Damaraland & Etendeka Plateau) and southwestern Angola (Namibe Basin)"
         },
         "summary": {
-          "pt": "Representa a contraparte africana conjugada da PMPE, separada da Bacia do Paraná durante a abertura do Oceano Atlântico Sul. Embora corresponda a ~5% do volume preservado em terra, possui exposição excepcional em clima árido, exibindo claramente o contato com dunas eólicas (Arenito Twyfelfontein), correlações transatlânticas camada-a-camada e mais de 20 complexos intrusivos anelares.",
-          "en": "Represents the conjugate African counterpart of the PEMP, rifted away from the Paraná Basin during South Atlantic opening. Although accounting for ~5% of onshore preserved volume, arid exposures reveal exceptional contacts with aeolian dunes (Twyfelfontein Sandstone), bed-by-bed trans-Atlantic correlations, and >20 anorogenic ring complexes."
+          "pt": "Representa a contraparte africana conjugada da PMPE, separada da Bacia do Paraná durante a abertura do Oceano Atlântico Sul e conectada às margens vulcânicas passivas sul-atlânticas. Embora corresponda a ~5% do volume preservado em terra, possui exposição excepcional em clima árido, exibindo claramente o contato com dunas eólicas (Arenito Twyfelfontein), correlações transatlânticas camada-a-camada com o Grupo Serra Geral e mais de 20 complexos intrusivos anelares.",
+          "en": "Represents the conjugate African counterpart of the PEMP, rifted away from the Paraná Basin during South Atlantic opening and linked to South Atlantic volcanic passive margins. Although accounting for ~5% of onshore preserved volume, arid exposures reveal exceptional contacts with aeolian dunes (Twyfelfontein Sandstone), bed-by-bed trans-Atlantic correlations with the Serra Geral Group, and >20 anorogenic ring complexes."
         },
         "lithology": {
           "pt": "Basaltos toleíticos de Baixo-Ti (Tafelkop, Awahab — correlatos ao magmatipo Gramado) e Alto-Ti (Khumib — correlato ao Urubici), volumosos quartz-latitos de alta temperatura (Goboboseb, Springbok, Sarusas — equivalentes às unidades Palmas e Chapecó), além de picritos/ferropicritos e complexos plutônicos alcalino-carbonatíticos e graníticos.",
